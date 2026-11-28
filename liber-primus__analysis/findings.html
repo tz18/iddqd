@@ -124,6 +124,7 @@ footer { border-top: 1px solid var(--line); padding-top: 18px; font-size: 14px; 
         <tr><td><strong>Fixed word rearrangements within clauses</strong> (reverse, rail fence, columnar, riffles, sorting)</td><td>None restores English word-length order.</td></tr>
         <tr><td><strong>Per-word 5-cycle shift or Beaufort key</strong></td><td>Rejected only if the plaintext's long words are mostly in a Blake/LP vocabulary (dictionary grind finds 0.01 extra matches per word; the method gives 0.45–0.55 on known text). Survives for unusual vocabulary or keyed tables.</td></tr>
         <tr><td><strong>Within- vs across-clause word reordering</strong></td><td>Inconclusive: clause makeup 1.12, between random (1.00) and Blake-like (~1.25).</td></tr>
+        <tr><td><strong>Reversed repeats</strong> (a b c d later as d c b a), reversed isomorphs, palindromes</td><td>At or below chance: 114 reversed 4-rune repeats vs 128 ± 11, 2 of 5 runes vs 4.3, none longer.</td></tr>
         <tr><td><strong>Verbatim quotation</strong> of Blake's Marriage of Heaven and Hell, solved LP or signed messages</td><td>Word-length windows at chance.</td></tr>
       </tbody>
     </table></div>
