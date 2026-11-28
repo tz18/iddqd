@@ -1,0 +1,8 @@
+ k |                  forward repeats |                 reversed repeats
+ 4 | real  129, null  128.0 +/- 11.5, p 0.51 | real  114, null  127.7 +/- 10.9, p 0.91
+ 5 | real    6, null    4.5 +/-  2.2, p 0.31 | real    2, null    4.3 +/-  2.2, p 0.92
+      p17 ᛁᚳᛈᛟᛞ (I-C-P-OE-D)  ...  p59 ᛞᛟᛈᚳᛁ  gap 10155
+      p22 ᛟᛡᚫᚦᚹ (OE-IA-AE-TH-W)  ...  p35 ᚹᚦᚫᛡᛟ  gap 3337
+ 6 | real    1, null    0.2 +/-  0.4, p 0.19 | real    0, null    0.2 +/-  0.4, p 1.00
+ 7 | real    0, null    0.0 +/-  0.1, p 1.00 | real    0, null    0.0 +/-  0.0, p 1.00
+ 8 | real    0, null    0.0 +/-  0.0, p 1.00 | real    0, null    0.0 +/-  0.0, p 1.00

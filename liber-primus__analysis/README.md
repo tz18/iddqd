@@ -314,3 +314,9 @@ Within- vs across-clause reordering, tested on clause composition (order-free). 
 signal), unsolved 1.12 (156 clauses, z +1.1 vs random; a Blake-sized effect would be ~1.25, about z -1.2 from that):
 inconclusive. Short-word dispersion is not consistent even across English spellings. Consecutive clause means: Blake +0.31
 (topic persistence), solved LP +0.04, unsolved -0.03. The data cannot tell within-clause from across-clause reordering.
+
+## reverse_repeats.py (results/reverse_repeats.txt)
+Exact reversed repeats (a b c d ... later d c b a, non-overlapping), lengths 4-8, vs 300 shuffles keeping the doublet
+shortage. Reversed: 114 of length 4 (null 128 +/- 11), 2 of length 5 (null 4.3), none longer - at or below chance.
+Forward repeats for comparison: at chance except the known 6-rune DJU BEI. (Reversed isomorphs and palindromes were
+already covered by palindromes.py.)
