@@ -70,3 +70,4 @@ A cipher counts only if an intended solver could decrypt it with information Cic
 ## Game log
 
 - Round 1: prime-multiplier + ciphertext autokey, letter-by-letter spelling. Broken blind by the Solver; Mr Annoying: acceptable with complaints.
+- Round 2: LP spelling; running GP sum of the solved LP as multiplier key, EA as zero rune, ciphertext autokey, key-sorted word-length transposition within clauses. Not broken by the Solver (key weakens in the last quarter: IoC 1.097 over the final ~550 runes). Mr Annoying: rejected as submitted (Cicada swapped in its own plaintext; the fake word breaks erase the real pages' within-word lag-5 effect; the 'doublets must be one letter' claim is wrong for key-chosen zero runes).
