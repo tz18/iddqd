@@ -336,3 +336,9 @@ vs 0.452 text-wide, z +1.0), in prime and non-prime ones alike, and its spread a
 0.67-1.37). Words and lines show no mod-3 avoidance. So the short-clause sums' avoidance of multiples of 3 comes from the
 exact combination, not from the rune mix: it looks like a by-product of the sums themselves being steered, not of a
 composition bias. Aside: prime short clauses contain only 3 U runes in 301 (10.4 expected, P 0.01), post hoc.
+
+## fixup_power.py (results/fixup_power.txt)
+Power of the fix-up footprint test: simulated short clauses tuned (just enough to reach 18 primes) by changing the last
+rune. Rule "lowest rune index that makes it prime": detected 35% of the time; rule "random prime-making rune": 8%
+(about the 5% false-positive rate). So the null footprint results cannot rule out a fix-up. The U shortage in prime short
+clauses (3 of 301) does not recur in prime-sum words (82 vs 85.7), lines (56 vs 57.7) or long clauses (44 vs 46.3).

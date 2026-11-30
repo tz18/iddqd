@@ -1,0 +1,7 @@
+(1) fix-up at the last rune, rule "lowest index": detected in 71/200 simulations (power 0.35)
+(1) fix-up at the last rune, rule "random choice": detected in 16/200 simulations (power 0.08)
+
+(2) U share in prime vs non-prime units (units not used to spot it)
+   word       : prime units  604, U 82/2467 = 0.0332 (expected 85.7, P(<=) 0.371) | non-prime U share 0.0351
+   line       : prime units   76, U 56/1660 = 0.0337 (expected 57.7, P(<=) 0.448) | non-prime U share 0.0349
+   long clause: prime units   13, U 44/1333 = 0.0330 (expected 46.3, P(<=) 0.405) | non-prime U share 0.0356
