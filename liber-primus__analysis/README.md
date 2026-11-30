@@ -348,3 +348,10 @@ Within-word same-rune lags 2-15 per section and for pages 69-70, raw and autokey
 |z| >= 2.5 (3.5 expected by chance): no section has its own within-word period. The lag-5 excess is spread across
 sections (raw z: seg 9 +2.5, 11 +2.4, 15 +1.7, 14 +1.5, 7 +1.0, 12 +0.9, 13 +0.2, 8 -0.6) rather than coming from one.
 Pages 69-70 show nothing inside words (their period 13 is longer than most words).
+
+## gp_autokey.py (results/gp_autokey.txt)
+Running GP sums as keys on the real unsolved pages. Autokey in GP-value space (key = running sum, or previous rune's GP
+value, of earlier ciphertext or decoded plaintext runes; restarts never/section/page/clause; plus or minus): IoC
+0.999-1.001 everywhere, equal to controls. Solved-LP running GP sum as key at offsets 0-2999 (add/sub/div, raw and
+autokey-removed): control level; the 1.026 for "div" on the autokey-removed stream is an artifact (dividing keeps the
+stream's rare zero rare, and a near-missing symbol lifts IoC towards 29/28).
