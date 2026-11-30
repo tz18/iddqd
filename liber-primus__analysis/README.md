@@ -328,3 +328,11 @@ prime and non-prime short clauses (permutation p 0.34-0.93). (B) Short-clause su
 expected, z -2.6), not of 2, 5 or 7; long clauses are normal. (C) Prime short clauses are not unusually "deep" (share of
 one-rune substitutions keeping them prime 0.300 vs 0.306). (D) Conditioned on 18 prime clauses, multiples of 3 are
 still low (9 vs ~14.6, p ~0.05): weak sign of a mod-3 effect beyond the primes.
+
+## prime_clause_mechanism2.py (results/prime_clause_mechanism2.txt)
+Fix-up footprint at every position of short clauses (1st-4th, middle, last four, five relative bins): nothing (best:
+middle rune p 0.11, among 14 looks). Mod-3 mix: the share of runes with value 1 mod 3 is normal in short clauses (0.468
+vs 0.452 text-wide, z +1.0), in prime and non-prime ones alike, and its spread across clauses is binomial (0.85, null
+0.67-1.37). Words and lines show no mod-3 avoidance. So the short-clause sums' avoidance of multiples of 3 comes from the
+exact combination, not from the rune mix: it looks like a by-product of the sums themselves being steered, not of a
+composition bias. Aside: prime short clauses contain only 3 U runes in 301 (10.4 expected, P 0.01), post hoc.

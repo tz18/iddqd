@@ -1,0 +1,28 @@
+A. fix-up footprint, 54 short clauses (18 prime)
+   1st       chi2  2.96  permutation p 0.380
+   2nd       chi2  0.28  permutation p 0.980
+   3rd       chi2  0.67  permutation p 0.866
+   4th       chi2  2.80  permutation p 0.393
+   middle    chi2  5.45  permutation p 0.114
+   4th-last  chi2  4.40  permutation p 0.186
+   3rd-last  chi2  3.83  permutation p 0.263
+   2nd-last  chi2  3.12  permutation p 0.348
+   last      chi2  3.64  permutation p 0.281
+   relative-position bins (all runes in the bin pooled per clause: share of class-1 runes, prime vs non-prime):
+     bin 0 (0-20%): class-1 share prime 0.386 vs non-prime 0.466, two-sided p 0.420
+     bin 1 (20-40%): class-1 share prime 0.449 vs non-prime 0.462, two-sided p 0.884
+     bin 2 (40-60%): class-1 share prime 0.547 vs non-prime 0.423, two-sided p 0.130
+     bin 3 (60-80%): class-1 share prime 0.559 vs non-prime 0.489, two-sided p 0.480
+     bin 4 (80-100%): class-1 share prime 0.317 vs non-prime 0.438, two-sided p 0.108
+
+B. mod-3 mix
+   whole text: class-1 share 0.4520 (13/29 = 0.4483 if flat), U share 0.0347
+   short clauses    runes   889  class-1 share 0.4679  (z vs text +0.96)  U share 0.0270
+   long clauses     runes 12067  class-1 share 0.4508  (z vs text -0.26)  U share 0.0353
+   prime short      runes   301  class-1 share 0.4718  (z vs text +0.69)  U share 0.0100
+   non-prime short  runes   588  class-1 share 0.4660  (z vs text +0.68)  U share 0.0357
+   short clauses: dispersion of class-1 counts 0.85 (1.00 = binomial; null 95% range 0.67-1.37)
+   long  clauses: dispersion of class-1 counts 0.85 (1.00 = binomial; null 95% range 0.76-1.28)
+   short clauses: (n1 - n2) mod 3 counts [9, 21, 24] | sum mod 3 counts [9, 21, 24]
+   words: share of sums divisible by 3 0.3325 (null 0.3352 +/- 0.0092)
+   lines: share of sums divisible by 3 0.3300 (null 0.3343 +/- 0.0197)
