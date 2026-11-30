@@ -362,3 +362,10 @@ through with the key paused; period-13 columns as shift, Beaufort/atbash-like or
 solved by hill-climbing a rune-pair English model. All 10 variants at the shuffled-control level (z -2.0 to +1.1; best
 LL/rune -3.81 vs English -2.62). Every 13-rune LP/Blake word as keyword (157 words x 13 phases x 2 ops x 2 zero
 letters) and totient/prime streams with the skip (24,000 settings): best results at the level expected from search size.
+
+## cicada_periods.py (results/cicada_periods.txt)
+Periodical-cicada periods: column IoC at 13, 17, 26, 34, 221 (= 13 x 17, two combined keys) and 442, raw and autokey-
+removed, whole text, each section and pages 69-70, against a shuffle null of each stream (an earlier version compared
+the autokey-removed stream with a 29-symbol baseline and produced spurious z at every period). Only pages 69-70 at
+period 13 stands out (z +4.3, zeros kept). Period 17 nowhere; 221 nowhere beyond chance (seg 12 raw z +3.5 among ~150
+cells). Whole-text scan of periods 2-400: maximum z 3.0 (period 256), the size expected from the search.
