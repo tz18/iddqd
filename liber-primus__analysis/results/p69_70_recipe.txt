@@ -1,0 +1,18 @@
+pages 69-70: 308 runes, 3 zeros in the difference stream, 304 nonzero
+zero=F  shift    mod 29: LL/rune -3.858 | shuffled -3.891 +/- 0.062 | z +0.53
+zero=F  shift    mod 28: LL/rune -3.940 | shuffled -3.894 +/- 0.049 | z -0.94
+zero=F  beaufort mod 29: LL/rune -3.862 | shuffled -3.889 +/- 0.054 | z +0.49
+zero=F  beaufort mod 28: LL/rune -3.902 | shuffled -3.924 +/- 0.049 | z +0.45
+zero=F  mult     mod 29: LL/rune -3.983 | shuffled -3.884 +/- 0.050 | z -1.97
+zero=EA shift    mod 29: LL/rune -3.906 | shuffled -3.892 +/- 0.051 | z -0.28
+zero=EA shift    mod 28: LL/rune -3.874 | shuffled -3.851 +/- 0.064 | z -0.36
+zero=EA beaufort mod 29: LL/rune -3.901 | shuffled -3.899 +/- 0.061 | z -0.04
+zero=EA beaufort mod 28: LL/rune -3.810 | shuffled -3.882 +/- 0.069 | z +1.05
+zero=EA mult     mod 29: LL/rune -3.873 | shuffled -3.863 +/- 0.037 | z -0.28
+
+best by z: zero=EA beaufort mod 28, key ['Y', 'G', 'A', 'C', 'IA', 'AE', 'F', 'X', 'P', 'D', 'IA', 'Y', 'NG']
+  decryption: OCDTHAXRGGIANMPNGEUHLFEAMECTGAEYWEPATHINUMISWAEUNNGMRGLYDHAHTRTIGUPLTHPSAMYBUGRLIFRRNYENBRSAYGHTHRJTHDFCWYPYRLTHETSEERHXCFOEMMMIELOEHANTRSTOXSATHOEHRNNGWEHPTBTHWNGLNGHADBTOEJDEANCUNIAMYYTHUEDRHHCLHAEEOATWPRNACEHLEYDRNGSDCREOPTHU
+English pair-model LL/rune on solved text for reference: -2.620
+
+13-rune keywords (157 words x 13 phases x 2 ops x 2 zero letters): best LL/rune -4.333 (MISCELLANEOUS); random 13-rune keys: mean -4.782, max of 300 -4.422
+totient/prime streams with the skip (offsets 0-2999, add/sub, zero F or EA): best LL/rune -4.360 ('totient', 28, 1700, 'add'); random streams: max of 200 -4.452 (the stream search tries 24,000 settings)

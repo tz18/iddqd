@@ -355,3 +355,10 @@ value, of earlier ciphertext or decoded plaintext runes; restarts never/section/
 0.999-1.001 everywhere, equal to controls. Solved-LP running GP sum as key at offsets 0-2999 (add/sub/div, raw and
 autokey-removed): control level; the 1.026 for "div" on the autokey-removed stream is an artifact (dividing keeps the
 stream's rare zero rare, and a near-missing symbol lifts IoC towards 29/28).
+
+## p69_70_recipe.py (results/p69_70_recipe.txt)
+The solved pages' full recipe on pages 69-70 (308 runes, period 13 after autokey removal): zero letter F or EA passing
+through with the key paused; period-13 columns as shift, Beaufort/atbash-like or multiplicative, mod 29 or 28; keys
+solved by hill-climbing a rune-pair English model. All 10 variants at the shuffled-control level (z -2.0 to +1.1; best
+LL/rune -3.81 vs English -2.62). Every 13-rune LP/Blake word as keyword (157 words x 13 phases x 2 ops x 2 zero
+letters) and totient/prime streams with the skip (24,000 settings): best results at the level expected from search size.
