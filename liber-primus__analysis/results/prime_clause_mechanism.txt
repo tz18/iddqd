@@ -1,0 +1,22 @@
+short clauses 54, prime 18; long clauses 114
+
+A. rune at a fixed position, prime vs non-prime short clauses (values grouped by GP value mod 6 class and by size)
+   first rune        chi2  2.84  permutation p 0.418   counts [prime, non-prime] by group [[6, 11], [7, 7], [2, 7], [3, 11]]
+   second rune       chi2  0.46  permutation p 0.925   counts [prime, non-prime] by group [[8, 15], [4, 7], [3, 5], [3, 9]]
+   second-last rune  chi2  2.49  permutation p 0.452   counts [prime, non-prime] by group [[9, 11], [3, 8], [5, 10], [1, 7]]
+   last rune         chi2  3.18  permutation p 0.340   counts [prime, non-prime] by group [[8, 9], [3, 13], [3, 4], [4, 10]]
+
+B. sum residues vs null (same clause lengths, runes drawn from the unsolved text)
+   short mod 2: real [24, 30] | null mean [26.8, 27.2] | multiples of 2: z -0.83
+   short mod 3: real [9, 21, 24] | null mean [17.9, 18.0, 18.1] | multiples of 3: z -2.60
+   short mod 5: real [14, 8, 17, 7, 8] | null mean [10.9, 10.8, 10.8, 10.8, 10.7] | multiples of 5: z +1.06
+   short mod 7: real [5, 9, 8, 7, 13, 6, 6] | null mean [7.7, 7.7, 7.8, 7.7, 7.8, 7.7, 7.7] | multiples of 7: z -1.06
+   long  mod 2: real [62, 52] | null mean [57.1, 56.9] | multiples of 2: z +0.91
+   long  mod 3: real [40, 39, 35] | null mean [38.1, 38.0, 37.9] | multiples of 3: z +0.38
+   long  mod 5: real [23, 23, 23, 22, 23] | null mean [22.8, 22.7, 22.9, 22.8, 22.8] | multiples of 5: z +0.05
+   long  mod 7: real [17, 13, 5, 16, 19, 18, 26] | null mean [16.3, 16.3, 16.3, 16.2, 16.4, 16.3, 16.3] | multiples of 7: z +0.20
+
+C. depth: share of single-rune substitutions that keep a prime sum prime
+   real prime short clauses: mean 0.300 (n 18); chance-prime null: 0.306 +/- 0.014 (sd of a mean of 18)
+
+D. null with exactly 18 prime short clauses (82 draws): multiples of 3 13.9 +/- 2.8; real 9 -> z -1.75, p(<=9) 0.024

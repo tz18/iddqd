@@ -320,3 +320,11 @@ Exact reversed repeats (a b c d ... later d c b a, non-overlapping), lengths 4-8
 shortage. Reversed: 114 of length 4 (null 128 +/- 11), 2 of length 5 (null 4.3), none longer - at or below chance.
 Forward repeats for comparison: at chance except the known 6-rune DJU BEI. (Reversed isomorphs and palindromes were
 already covered by palindromes.py.)
+
+## prime_clause_mechanism.py (results/prime_clause_mechanism.txt)
+How could short clauses be prime more often under a flat-rune cipher? Independent flat runes cannot do it; it needs
+dependence within clauses. (A) No fix-up footprint: first, second, second-last and last runes are distributed alike in
+prime and non-prime short clauses (permutation p 0.34-0.93). (B) Short-clause sums avoid multiples of 3 (9 vs 17.9
+expected, z -2.6), not of 2, 5 or 7; long clauses are normal. (C) Prime short clauses are not unusually "deep" (share of
+one-rune substitutions keeping them prime 0.300 vs 0.306). (D) Conditioned on 18 prime clauses, multiples of 3 are
+still low (9 vs ~14.6, p ~0.05): weak sign of a mod-3 effect beyond the primes.
