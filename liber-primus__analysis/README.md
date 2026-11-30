@@ -342,3 +342,9 @@ Power of the fix-up footprint test: simulated short clauses tuned (just enough t
 rune. Rule "lowest rune index that makes it prime": detected 35% of the time; rule "random prime-making rune": 8%
 (about the 5% false-positive rate). So the null footprint results cannot rule out a fix-up. The U shortage in prime short
 clauses (3 of 301) does not recur in prime-sum words (82 vs 85.7), lines (56 vs 57.7) or long clauses (44 vs 46.3).
+
+## nlets_by_section.py (results/nlets_by_section.txt)
+Within-word same-rune lags 2-15 per section and for pages 69-70, raw and autokey-removed. Only 2 cells of ~280 reach
+|z| >= 2.5 (3.5 expected by chance): no section has its own within-word period. The lag-5 excess is spread across
+sections (raw z: seg 9 +2.5, 11 +2.4, 15 +1.7, 14 +1.5, 7 +1.0, 12 +0.9, 13 +0.2, 8 -0.6) rather than coming from one.
+Pages 69-70 show nothing inside words (their period 13 is longer than most words).
