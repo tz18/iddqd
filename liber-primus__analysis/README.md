@@ -369,3 +369,11 @@ removed, whole text, each section and pages 69-70, against a shuffle null of eac
 the autokey-removed stream with a 29-symbol baseline and produced spurious z at every period). Only pages 69-70 at
 period 13 stands out (z +4.3, zeros kept). Period 17 nowhere; 221 nowhere beyond chance (seg 12 raw z +3.5 among ~150
 cells). Whole-text scan of periods 2-400: maximum z 3.0 (period 256), the size expected from the search.
+
+## split_shares.py (results/split_shares.txt)
+Split/share theory, from aligning the two DJU BEI copies (p42/p70 = unsolved-folder 27/55, the last pages of each half
+of the folder) and subtracting: the 9 runes before give G D T R U TH E B X. Extended back 40 and 120 runes the difference
+is gibberish (IoC 1.115, 1.024). Every lag of the text against itself (difference and sum): no lag reaches English
+(best non-trivial IoC 1.02; z maxima 4.8 and 5.3 vs ~4.3 expected from ~12,655 lags; lag 6395, the DJU BEI gap: z +1.8
+and +0.6). Pairing folder page k with k+27/28/29, aligned at page start or end: IoC 0.998-1.003. A random 9-rune string
+read three ways contains a 4+ rune dictionary word (Blake vocabulary) 4% of the time.

@@ -1,0 +1,23 @@
+DJU BEI at rune 6555 (page 42) and 12950 (page 70); gap 6395
+   last  15 runes  A-B: IoC 4.143  D-G-P-AE-EA-IA-J-EO-S-F-F-F-F-F-F
+   last  15 runes  B-A: IoC 4.143  G-D-T-R-U-TH-E-B-X-F-F-F-F-F-F
+   last  15 runes  A+B: IoC 0.552  A-I-EA-G-Y-E-L-OE-X-B-OE-TH-C-W-L
+   last  40 runes  A-B: IoC 1.115  NG-L-OE-D-IA-NG-TH-C-X-S-O-X-AE-W-IA-X-R-G-A-U-C-H-P-O-A-D-G-P-AE-EA-IA-J-EO-S-F-F-F-F-F-F
+   last  40 runes  B-A: IoC 1.115  H-N-W-G-TH-H-IA-A-S-X-Y-S-R-OE-TH-S-AE-D-C-EA-A-NG-T-Y-C-G-D-T-R-U-TH-E-B-X-F-F-F-F-F-F
+   last  40 runes  A+B: IoC 0.855  U-NG-I-M-A-NG-W-NG-N-AE-IA-NG-D-X-E-Y-O-E-AE-H-G-O-B-W-TH-A-I-EA-G-Y-E-L-OE-X-B-OE-TH-C-W-L
+   last 120 runes  A-B: IoC 1.024  NG-L-OE-D-IA-NG-TH-C-X-S-O-X-AE-W-IA-X-R-G-A-U-C-H-P-O-A-D-G-P-AE-EA-IA-J-EO-S-F-F-F-F-F-F
+   last 120 runes  B-A: IoC 1.024  H-N-W-G-TH-H-IA-A-S-X-Y-S-R-OE-TH-S-AE-D-C-EA-A-NG-T-Y-C-G-D-T-R-U-TH-E-B-X-F-F-F-F-F-F
+   last 120 runes  A+B: IoC 0.910  U-NG-I-M-A-NG-W-NG-N-AE-IA-NG-D-X-E-Y-O-E-AE-H-G-O-B-W-TH-A-I-EA-G-Y-E-L-OE-X-B-OE-TH-C-W-L
+
+(2) lag scan: IoC of c[i+L] - c[i] and c[i+L] + c[i], overlap >= 300 runes
+   difference: top lags [(1, 1.0244, 42.26), (9337, 1.0098, 4.76), (11082, 1.0182, 4.55), (6002, 1.0047, 4.4), (11376, 1.0206, 4.36), (4475, 1.0038, 4.3)]; lag 6395: IoC 1.0020, z +1.77
+   sum: top lags [(11248, 1.0233, 5.32), (11214, 1.0207, 4.82), (10646, 1.0149, 4.61), (3595, 1.0036, 4.54), (8420, 1.0074, 4.48), (9201, 1.0087, 4.36)]; lag 6395: IoC 1.0006, z +0.57
+   (about 12655 lags per scan: the largest z expected by chance is about +4.3; English over the overlap would be IoC ~1.7)
+
+(3) page pairing (unsolved-folder page k = page - 15)
+   page k with k+27, aligned at page start: difference IoC 1.0005, sum IoC 0.9987  (5938 runes)
+   page k with k+27, aligned at page end: difference IoC 1.0028, sum IoC 0.9993  (5938 runes)
+   page k with k+28, aligned at page start: difference IoC 0.9995, sum IoC 0.9981  (5663 runes)
+   page k with k+28, aligned at page end: difference IoC 1.0004, sum IoC 0.9992  (5663 runes)
+   page k with k+29, aligned at page start: difference IoC 0.9997, sum IoC 1.0004  (5408 runes)
+   page k with k+29, aligned at page end: difference IoC 1.0019, sum IoC 0.9996  (5408 runes)
