@@ -1,0 +1,20 @@
+86 doublets in 12956 runes
+
+best offsets (doublets landing on rune X of the key text; an exact key would put all 86 there):
+   Blake, all works                           X=AE  best  4/86 at offset  741023 (chance 0.01 per offset, 1113936 offsets; P(max >= this) 0.00)
+   Blake: Vala__or_The_Four_Zoas_Night_the_Ei X=Y   best 10/86 at offset    2443 (chance 1.15 per offset, 22985 offsets; P(max >= this) 0.01)
+   Blake: Satiric_verses_and_epigrams_from_Bl X=AE  best  4/86 at offset    6925 (chance 0.07 per offset, 32859 offsets; P(max >= this) 0.04)
+   Blake: A_Father_s_Memoirs_of_his_Child     X=OE  best  4/86 at offset   17213 (chance 0.08 per offset, 42154 offsets; P(max >= this) 0.06)
+   Blake: A_Father_s_Memoirs_of_his_Child_Int X=OE  best  4/86 at offset   17213 (chance 0.08 per offset, 42154 offsets; P(max >= this) 0.06)
+   Blake: Descriptive_Catalogue               X=EO  best  3/86 at offset   25666 (chance 0.03 per offset, 52603 offsets; P(max >= this) 0.14)
+   Blake, all works                           X=X   best  5/86 at offset  244684 (chance 0.12 per offset, 1113936 offsets; P(max >= this) 0.16)
+   Blake, all works                           X=OE  best  4/86 at offset   18461 (chance 0.04 per offset, 1113936 offsets; P(max >= this) 0.16)
+   Blake: Descriptive_Catalogue               X=NG  best  7/86 at offset   21522 (chance 0.62 per offset, 52603 offsets; P(max >= this) 0.20)
+   Blake: A_Father_s_Memoirs_of_his_Child_Mem X=EA  best  7/86 at offset   67987 (chance 0.56 per offset, 119306 offsets; P(max >= this) 0.22)
+   Blake: A_Father_s_Memoirs_of_his_Child_Mem X=OE  best  3/86 at offset   41840 (chance 0.03 per offset, 119306 offsets; P(max >= this) 0.26)
+   Blake: Vala__or_The_Four_Zoas_Night_the_Se X=OE  best  3/86 at offset     913 (chance 0.04 per offset, 47282 offsets; P(max >= this) 0.39)
+   Blake: A_Father_s_Memoirs_of_his_Child_Mem X=EO  best  3/86 at offset   59812 (chance 0.04 per offset, 119306 offsets; P(max >= this) 0.58)
+   Blake: Songs_and_Ballads                   X=EO  best  2/86 at offset    6567 (chance 0.01 per offset, 38343 offsets; P(max >= this) 0.58)
+   Blake: Notebook                            X=NG  best  6/86 at offset   -1328 (chance 0.64 per offset, 19544 offsets; P(max >= this) 0.65)
+
+key texts x rare runes tested: 371; overall best match count: 10 of 86

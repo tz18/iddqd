@@ -402,3 +402,12 @@ Words as base-29 numbers (digits 0-28 or 1-29, either direction). Prime share of
 rune strings of the same lengths 0.087-0.089 (solved plaintext 0.073-0.093): nothing. Words equal to notable numbers
 are all short (2-rune words take values below 841, so 503, 761, 126, 288, 109 turn up by chance); none is 3301 or 1033.
 DJU, BEI and DJUBEI are not prime in any reading (e.g. 19663, 14829, 479575736).
+
+## key_zero_scan.py (results/key_zero_scan.txt)
+The doublet shortage under a key-side zero. An English running key ADDED under ciphertext autokey (doublet iff
+p + k = r) gives at least ~2.1% doublets for every offset r, far above 0.66%: no independent-letter key does it. A key
+MULTIPLIED in with one rare key rune numbered 0 (c_i = c_{i-1} + p_i * k_i, key EA = 0) gives doublets exactly where the
+key text has EA: rate ~0.67% and positions unrelated to the plaintext's words, matching both facts. The 86 doublet
+positions are then a fingerprint of the key text. Scan: Blake (all works and each work), solved LP plaintext and the
+unsolved text itself, every offset, every rune under 1.5%: best 10 of 86 doublets on the key rune (an exact key puts all
+86 there). None of these texts is the key under this model.
