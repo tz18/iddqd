@@ -1,0 +1,37 @@
+text                   unit           n  rune-factorable  nearby integers
+unsolved ciphertext    word        2896            0.797            0.745
+unsolved ciphertext    clause       168            0.423            0.456
+unsolved ciphertext    line         594            0.557            0.556
+unsolved ciphertext    page          55            0.273            0.282
+unsolved ciphertext    paragraph     15            0.267            0.244
+unsolved ciphertext    section        9            0.222            0.204
+solved plaintext       word         739            0.823            0.756
+solved plaintext       clause        94            0.394            0.560
+solved plaintext       line         157            0.631            0.603
+solved plaintext       page          17            0.353            0.330
+solved plaintext       paragraph     16            0.500            0.395
+solved plaintext       section        9            0.222            0.305
+solved ciphertext      word         739            0.850            0.751
+solved ciphertext      clause        94            0.457            0.544
+solved ciphertext      line         157            0.605            0.585
+solved ciphertext      page          17            0.059            0.320
+solved ciphertext      paragraph     16            0.562            0.387
+solved ciphertext      section        9            0.111            0.297
+
+rune-factorable paragraph and section sums (runes in ascending order of value):
+   unsolved  paragraph (8, 24)    sum   17762 -> F-OE-IA
+   unsolved  paragraph (10, 28)   sum     638 -> F-R-N
+   unsolved  paragraph (13, 34)   sum   74431 -> O-O-O-O-I
+   unsolved  paragraph (15, 43)   sum   15876 -> F-F-U-U-U-U-O-O
+   unsolved  section   10         sum     638 -> F-R-N
+   unsolved  section   15         sum  171457 -> R-R-C-EA
+   solved pt paragraph (2, 5)     sum    3597 -> U-R-EA
+   solved pt paragraph (2, 6)     sum    3431 -> X-L
+   solved pt paragraph (3, 8)     sum   34542 -> F-U-U-W-AE
+   solved pt paragraph (3, 9)     sum    1749 -> U-R-S
+   solved pt paragraph (4, 12)    sum    4223 -> EO-Y
+   solved pt paragraph (4, 13)    sum    1764 -> F-F-U-U-O-O
+   solved pt paragraph (6, 17)    sum    3172 -> F-F-C-B
+   solved pt paragraph (17, 49)   sum    3968 -> F-F-F-F-F-F-F-I
+   solved pt section   16         sum    3920 -> F-F-F-F-TH-O-O
+   solved pt section   17         sum    3968 -> F-F-F-F-F-F-F-I

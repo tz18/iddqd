@@ -389,3 +389,10 @@ vs 9.0, 0 vs 1.9). Look-elsewhere is large: many sums, many "interesting" number
 Perfect-square paragraph sums across the book: solved 1 of 16 (The Loss of Divinity's last paragraph, 1764 = 42^2,
 unencrypted so plaintext = ciphertext; 0.15 expected), unsolved 1 of 15 (the final paragraph, pages 69-70, 15876 =
 126^2; 0.07 expected). Whole book: 2 squares vs 0.22 expected, Poisson P(>= 2) = 0.02.
+
+## gp_factor_runes.py (results/gp_factor_runes.txt)
+GP sums factored into rune primes (109-smooth = every factor is a rune value). The share of rune-factorable sums matches
+nearby integers for every unit (words 0.80 vs 0.75 - sums of primes lean slightly smooth - clauses 0.42 vs 0.46, lines,
+pages, paragraphs and sections all within noise), in the unsolved text and in the solved plaintext and ciphertext. The
+factorable paragraph and section sums read as rune multisets such as F-OE-IA, F-R-N, O-O-O-O-I, R-R-C-EA: no words.
+The two square paragraphs give F-F-U-U-O-O (42^2) and F-F-U-U-U-U-O-O (126^2).
