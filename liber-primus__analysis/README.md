@@ -411,3 +411,10 @@ key text has EA: rate ~0.67% and positions unrelated to the plaintext's words, m
 positions are then a fingerprint of the key text. Scan: Blake (all works and each work), solved LP plaintext and the
 unsolved text itself, every offset, every rune under 1.5%: best 10 of 86 doublets on the key rune (an exact key puts all
 86 there). None of these texts is the key under this model.
+
+## key_zero_fuzzy.py, key_zero_books.py (results/key_zero_fuzzy.txt, results/key_zero_books.txt; texts in sources/books/)
+Fuzzy (drift-tolerant) key-zero matching: anchor a doublet on a rare key rune, walk forward accepting the nearest rare
+rune within max(2, 2% of the gap) runes. Blake (EA, IA, AE, OE, X) and solved LP: best 5-25 of 86, all equal to the
+shuffled-gap controls. 'First book' / 'the Way' candidates from Wikisource - Genesis (KJV), Liber AL, the Tao Te Ching
+(Legge; Giles), Agrippa's Occult Philosophy Book 1: exact best 1-10 of 86 (one P = 0.01 among ~45 tests, Tao/Legge
+rune G), fuzzy EA/IA equal to controls. None is the key under the key-side-zero model with a continuous key.

@@ -1,0 +1,6 @@
+solved LP plaintext    X=EA  (    20 in key, 20 anchors): best  5/86 matched | shuffled-gap control 4.5 +/- 0.7 (max 6)
+Blake, all works       X=EA  (  9439 in key, 3000 anchors): best 25/86 matched | shuffled-gap control 24.7 +/- 0.9 (max 27)
+Blake, all works       X=IA  (  7047 in key, 3000 anchors): best 23/86 matched | shuffled-gap control 23.7 +/- 0.8 (max 26)
+Blake, all works       X=AE  (    75 in key, 75 anchors): best  6/86 matched | shuffled-gap control 5.2 +/- 0.5 (max 6)
+Blake, all works       X=OE  (   568 in key, 568 anchors): best 12/86 matched | shuffled-gap control 10.9 +/- 0.5 (max 12)
+Blake, all works       X=X   (  1476 in key, 1476 anchors): best 13/86 matched | shuffled-gap control 14.4 +/- 0.8 (max 16)
