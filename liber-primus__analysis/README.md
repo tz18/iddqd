@@ -377,3 +377,10 @@ is gibberish (IoC 1.115, 1.024). Every lag of the text against itself (differenc
 (best non-trivial IoC 1.02; z maxima 4.8 and 5.3 vs ~4.3 expected from ~12,655 lags; lag 6395, the DJU BEI gap: z +1.8
 and +0.6). Pairing folder page k with k+27/28/29, aligned at page start or end: IoC 0.998-1.003. A random 9-rune string
 read three ways contains a 4+ rune dictionary word (Blake vocabulary) 4% of the time.
+
+## djubei_sums.py (results/djubei_sums.txt)
+GP sums around DJU BEI. DJU 129 = 3*43, BEI 159 = 3*53, together 288 = 2^5*3^2. The final paragraph of the unsolved text
+is exactly pages 69-70 (308 runes, the period-13 pages) and sums to 15876 = 126^2 (perfect squares among the 15
+paragraph sums: 0.07 expected). The first copy's paragraph sums to 74431 = 7^4*31; its line to 673 (prime); page 43, the
+page after it, to 14161 = 119^2 (0.26 square page sums expected of 55). Lines and clauses have no excess of squares (4
+vs 9.0, 0 vs 1.9). Look-elsewhere is large: many sums, many "interesting" number types.

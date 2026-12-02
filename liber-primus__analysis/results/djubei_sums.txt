@@ -1,0 +1,38 @@
+
+== page 42, section 13, paragraph 34
+   DJU BEI    runes     6 sum     288 = 2*2*2*2*2*3*3
+   clause     runes   125 sum    6230 = 2*5*7*89
+   line       runes    17 sum     673 = 673  PRIME
+   page       runes   234 sum   12093 = 3*29*139
+   paragraph  runes  1433 sum   74431 = 7*7*7*7*31
+   section    runes  1524 sum   79149 = 3*7*3769
+
+== page 70, section 15, paragraph 43
+   DJU BEI    runes     6 sum     288 = 2*2*2*2*2*3*3
+   clause     runes   299 sum   15279 = 3*11*463
+   line       runes     8 sum     348 = 2*2*3*29
+   page       runes    76 sum    3651 = 3*1217
+   paragraph  runes   308 sum   15876 = 2*2*3*3*3*3*7*7  SQUARE 126^2
+   section    runes  3316 sum  171457 = 11*11*13*109
+
+paragraph: 15 units, square sums [(15876, 126)] (expected 0.07)
+page     : 55 units, square sums [(14161, 119)] (expected 0.26)
+line     : 594 units, square sums [(1024, 32), (1024, 32), (1225, 35), (1225, 35)] (expected 9.02)
+clause   : 168 units, square sums [] (expected 1.91)
+
+paragraphs (section, paragraph, pages, runes, sum):
+   (7, 20) 15-17 729 36781
+   (8, 22) 18-18 119 6585
+   (8, 23) 18-21 693 36328
+   (8, 24) 21-22 333 17762
+   (9, 26) 23-29 1729 88311
+   (10, 28) 30-30 9 638
+   (11, 30) 30-37 1894 96969
+   (12, 32) 38-41 1021 52024
+   (13, 34) 42-47 1433 74431
+   (13, 35) 48-48 91 4718
+   (14, 37) 48-54 1468 76179
+   (14, 38) 54-54 121 5999
+   (15, 40) 55-64 2474 127804
+   (15, 42) 66-68 534 27777
+   (15, 43) 69-70 308 15876
