@@ -1,0 +1,7 @@
+Blake, all works                      265750 words | best probe 18/30, mean of per-probe best 15.8 | shuffled probes: max 20, mean 16.0 | probes >= 20/30: 0
+solved LP plaintext (translation)        727 words | best probe 16/30, mean of per-probe best 12.4 | shuffled probes: max 16, mean 12.5 | probes >= 20/30: 0
+agrippa_book1                          80648 words | best probe 18/30, mean of per-probe best 15.4 | shuffled probes: max 20, mean 15.4 | probes >= 20/30: 0
+genesis_kjv                            41973 words | best probe 18/30, mean of per-probe best 15.4 | shuffled probes: max 20, mean 15.6 | probes >= 20/30: 0
+liber_al_book_of_the_law                6339 words | best probe 17/30, mean of per-probe best 14.3 | shuffled probes: max 18, mean 14.4 | probes >= 20/30: 0
+tao_legge                              10743 words | best probe 18/30, mean of per-probe best 14.8 | shuffled probes: max 19, mean 14.7 | probes >= 20/30: 0
+tao_sayings_giles                      14842 words | best probe 18/30, mean of per-probe best 14.4 | shuffled probes: max 18, mean 14.5 | probes >= 20/30: 0

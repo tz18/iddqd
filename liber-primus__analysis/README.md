@@ -424,3 +424,11 @@ The Tao Te Ching (Legge; Giles) as a key, LP spelling and letter by letter: full
 3.9-5.2 vs random keys 1.0020 / 4.5 (max 5.1); key-bucket test raw 1.000-1.006 and autokey-removed 1.021-1.028 vs random
 0.998 / 1.025. Nothing. (A key repeating chapter 1 is excluded by the period scan to 400; the Tao also failed the
 doublet fingerprint in key_zero_books.py.)
+
+## wordlen_key_scan.py (results/wordlen_key_scan.txt)
+Do the unsolved word breaks come from a key text read in order? 96 probes of 30 consecutive unsolved word lengths, each
+slid along each text at every word offset; a key word matches if its rune length (LP spelling or letter by letter) equals
+the unsolved word's. Best probe per text 16-18/30 against shuffled-probe controls of 16-20/30 (best-of-many-offsets
+chance is ~15-16/30); no probe reaches 20. None of Blake, the solved LP, Genesis, Liber AL, the Tao (Legge, Giles) or
+Agrippa Book 1 supplies the word lengths. (An English prose key would also carry English word-length rhythm, which the
+unsolved breaks lack.)
