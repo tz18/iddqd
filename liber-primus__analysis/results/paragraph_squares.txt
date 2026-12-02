@@ -1,0 +1,38 @@
+section                        para   pages runes   pt sum   ct sum
+A Warning                         0   0-0     184     7409    11417
+Welcome                           2   1-2     394    17539    20032
+Welcome                           3   2-2     121     5473     5988
+Some Wisdom                       5   3-3      74     3597     3597
+Some Wisdom                       6   3-3      83     3431     3431
+A Koan                            8   4-7     740    34542    42128
+A Koan                            9   7-7      38     1749     2035
+The Loss of Divinity             11   8-11    630    26824    26824
+The Loss of Divinity             12  11-11     85     4223     4223
+The Loss of Divinity             13  11-11     40     1764     1764 pt=42^2 ct=42^2
+A Koan (the Circumference)       15  12-13    319    15331    17358
+An Instruction                   17  14-14     82     3172     3172
+An Instruction                   18  14-14      7      157      157
+Unsolved 1                       20  15-17    729             36781
+Unsolved 2                       22  18-18    119              6585
+Unsolved 2                       23  18-21    693             36328
+Unsolved 2                       24  21-22    333             17762
+Unsolved 3                       26  23-29   1729             88311
+Unsolved 4                       28  30-30      9               638
+Unsolved 5                       30  30-37   1894             96969
+Unsolved 6                       32  38-41   1021             52024
+Unsolved 7                       34  42-47   1433             74431
+Unsolved 7                       35  48-48     91              4718
+Unsolved 8                       37  48-54   1468             76179
+Unsolved 8                       38  54-54    121              5999
+Unsolved 9                       40  55-64   2474            127804
+Unsolved 9                       42  66-68    534             27777
+Unsolved 9                       43  69-70    308             15876 ct=126^2
+An End                           45  71-71     45     2235     2312
+An End                           47  71-71     40     1685     1872
+Parable                          49  72-72     95     3968     3968
+
+solved, plaintext                          paragraphs  16  squares 1  expected 0.15  P(>= obs) 0.143
+solved, ciphertext                         paragraphs  16  squares 1  expected 0.15  P(>= obs) 0.139
+unsolved, ciphertext                       paragraphs  15  squares 1  expected 0.07  P(>= obs) 0.064
+whole book as it appears (ciphertext)      paragraphs  31  squares 2  expected 0.22  P(>= obs) 0.020
+whole book, plaintext where known          paragraphs  31  squares 2  expected 0.22  P(>= obs) 0.021

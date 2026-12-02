@@ -384,3 +384,8 @@ is exactly pages 69-70 (308 runes, the period-13 pages) and sums to 15876 = 126^
 paragraph sums: 0.07 expected). The first copy's paragraph sums to 74431 = 7^4*31; its line to 673 (prime); page 43, the
 page after it, to 14161 = 119^2 (0.26 square page sums expected of 55). Lines and clauses have no excess of squares (4
 vs 9.0, 0 vs 1.9). Look-elsewhere is large: many sums, many "interesting" number types.
+
+## paragraph_squares.py (results/paragraph_squares.txt)
+Perfect-square paragraph sums across the book: solved 1 of 16 (The Loss of Divinity's last paragraph, 1764 = 42^2,
+unencrypted so plaintext = ciphertext; 0.15 expected), unsolved 1 of 15 (the final paragraph, pages 69-70, 15876 =
+126^2; 0.07 expected). Whole book: 2 squares vs 0.22 expected, Poisson P(>= 2) = 0.02.
