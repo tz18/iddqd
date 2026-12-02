@@ -396,3 +396,9 @@ nearby integers for every unit (words 0.80 vs 0.75 - sums of primes lean slightl
 pages, paragraphs and sections all within noise), in the unsolved text and in the solved plaintext and ciphertext. The
 factorable paragraph and section sums read as rune multisets such as F-OE-IA, F-R-N, O-O-O-O-I, R-R-C-EA: no words.
 The two square paragraphs give F-F-U-U-O-O (42^2) and F-F-U-U-U-U-O-O (126^2).
+
+## base29_words.py (results/base29_words.txt)
+Words as base-29 numbers (digits 0-28 or 1-29, either direction). Prime share of unsolved words 0.081-0.087 vs random
+rune strings of the same lengths 0.087-0.089 (solved plaintext 0.073-0.093): nothing. Words equal to notable numbers
+are all short (2-rune words take values below 841, so 503, 761, 126, 288, 109 turn up by chance); none is 3301 or 1033.
+DJU, BEI and DJUBEI are not prime in any reading (e.g. 19663, 14829, 479575736).

@@ -1,0 +1,8 @@
+big    digits 0..28: prime share unsolved 0.087 (random runes 0.089 +/- 0.005) | solved plaintext 0.073 | notable values in unsolved: [('ᚦ', 2), ('ᚩ', 3), ('ᚠᛒᛁ', 503), ('ᛒᛁ', 503), ('ᚱᛁ', 126), ('ᛈ', 13), ('ᚠᚩ', 3), ('ᚦ', 2), ('ᛈ', 13), ('ᚩ', 3), ('ᛈ', 13), ('ᛈ', 13), ('ᚦ', 2), ('ᚩ', 3), ('ᛈ', 13)]
+big    digits 1..29: prime share unsolved 0.084 (random runes 0.087 +/- 0.006) | solved plaintext 0.090 | notable values in unsolved: [('ᛠ', 29), ('ᚢ', 2), ('ᚦ', 3), ('ᚢ', 2), ('ᛠ', 29), ('ᚦ', 3), ('ᛠ', 29), ('ᛇ', 13), ('ᚦ', 3), ('ᚩᚾ', 126), ('ᚢ', 2), ('ᛠ', 29)]
+little digits 0..28: prime share unsolved 0.087 (random runes 0.089 +/- 0.004) | solved plaintext 0.093 | notable values in unsolved: [('ᚦ', 2), ('ᚩ', 3), ('ᛈ', 13), ('ᚦ', 2), ('ᛈ', 13), ('ᚩ', 3), ('ᚩᚠ', 3), ('ᛈ', 13), ('ᛈ', 13), ('ᛁᚱ', 126), ('ᚦ', 2), ('ᚠᚢ', 29), ('ᚩ', 3), ('ᚹᚣ', 761), ('ᛈ', 13)]
+little digits 1..29: prime share unsolved 0.081 (random runes 0.088 +/- 0.005) | solved plaintext 0.086 | notable values in unsolved: [('ᚣᚻ', 288), ('ᛠ', 29), ('ᚢ', 2), ('ᚦ', 3), ('ᚢ', 2), ('ᛠ', 29), ('ᚦ', 3), ('ᛝᚦ', 109), ('ᛠ', 29), ('ᛇ', 13), ('ᚦ', 3), ('ᚾᛏ', 503), ('ᚢ', 2), ('ᛠ', 29)]
+DJU / BEI / DJUBEI (big, digits from 0): 19663  / 14829  / 479575736 
+DJU / BEI / DJUBEI (big, digits from 1): 20534  / 15700  / 500819426 
+DJU / BEI / DJUBEI (little, digits from 0): 1183  / 8949  / 218258344 
+DJU / BEI / DJUBEI (little, digits from 1): 2054  / 9820  / 239502034 
