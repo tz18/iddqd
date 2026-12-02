@@ -418,3 +418,9 @@ rune within max(2, 2% of the gap) runes. Blake (EA, IA, AE, OE, X) and solved LP
 shuffled-gap controls. 'First book' / 'the Way' candidates from Wikisource - Genesis (KJV), Liber AL, the Tao Te Ching
 (Legge; Giles), Agrippa's Occult Philosophy Book 1: exact best 1-10 of 86 (one P = 0.01 among ~45 tests, Tao/Legge
 rune G), fuzzy EA/IA equal to controls. None is the key under the key-side-zero model with a continuous key.
+
+## tao_keys.py (results/tao_keys.txt)
+The Tao Te Ching (Legge; Giles) as a key, LP spelling and letter by letter: full model IoC 1.0015-1.0021 / structure
+3.9-5.2 vs random keys 1.0020 / 4.5 (max 5.1); key-bucket test raw 1.000-1.006 and autokey-removed 1.021-1.028 vs random
+0.998 / 1.025. Nothing. (A key repeating chapter 1 is excluded by the period scan to 400; the Tao also failed the
+doublet fingerprint in key_zero_books.py.)
