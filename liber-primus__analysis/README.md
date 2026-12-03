@@ -440,3 +440,12 @@ orders (x,y)/(y,x): 3,248 tests, on the whole unsolved text and on folder pages 
 Pass criterion: on-curve rate far above #points/841 (a real point stream would be 100% on the curve).
 Result (results/ec_pairs.txt): max z 3.6 (whole text) and 4.1 (pages 40-55) against ~4.0 expected for the best of
 3,248 tests; best rates 4.4% and 5.3% on curve vs 100% needed. y^2 = x^3 + 7 (secp256k1 form) at chance.
+
+### ec_points.py — GP sums and the base-60 block as elliptic-curve points
+Part 1 model: consecutive values (non-overlapping pairs, both phases) are points (x, y) on one curve
+y^2 = x^3 + a x + b over F_p; exact search over all non-singular (a, b) for p in {29, 59, 61, 109, 251, 257, 937, 1033, 3301}
+(word, clause and paragraph GP sums; base-60 digit pairs over F_59/F_61; block bytes over F_251/F_257).
+Statistic: most points on one curve; null: y's shuffled, same search. 58 tests; lowest p 0.035 (paragraph sums mod 29,
+4 of 7 pairs) - expected ~2 tests below 0.05 by chance. Nothing.
+Part 2: the 256-byte block as 8 x 32-byte chunks: secp256k1/P-256 x-coordinates valid 2-5 of 8 (chance 4);
+(X, Y) points on curve 0/4 for both curves and both byte orders; Curve25519 u / Ed25519 decompression at chance.
