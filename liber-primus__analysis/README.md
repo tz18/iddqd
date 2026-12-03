@@ -432,3 +432,11 @@ the unsolved word's. Best probe per text 16-18/30 against shuffled-probe control
 chance is ~15-16/30); no probe reaches 20. None of Blake, the solved LP, Genesis, Liber AL, the Tao (Legge, Giles) or
 Agrippa Book 1 supplies the word lengths. (An English prose key would also carry English word-length rhythm, which the
 unsolved breaks lack.)
+
+### ec_pairs.py — rune pairs as elliptic-curve points over F_29
+Model: the ciphertext is a stream of points (x,y) on one curve y^2 = x^3 + a x + b over F_29 (rune index = field element),
+written as non-overlapping rune pairs that never cross a page. All 812 non-singular (a,b), both pairing phases, both
+orders (x,y)/(y,x): 3,248 tests, on the whole unsolved text and on folder pages 40-55 (transcription 55-70).
+Pass criterion: on-curve rate far above #points/841 (a real point stream would be 100% on the curve).
+Result (results/ec_pairs.txt): max z 3.6 (whole text) and 4.1 (pages 40-55) against ~4.0 expected for the best of
+3,248 tests; best rates 4.4% and 5.3% on curve vs 100% needed. y^2 = x^3 + 7 (secp256k1 form) at chance.

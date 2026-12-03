@@ -1,0 +1,18 @@
+all unsolved curves x phases x orders tested: 3248
+  top 5 (z, on-curve, pairs, expected, a, b, phase, flip):
+   (np.float64(3.59), np.int64(284), 6462, 230.5, 8, 23, 0, 1)
+   (np.float64(3.5), np.int64(324), 6439, 268.0, 14, 19, 1, 0)
+   (np.float64(3.22), np.int64(219), 6462, 176.7, 23, 21, 0, 0)
+   (np.float64(3.18), np.int64(277), 6439, 229.7, 13, 20, 1, 1)
+   (np.float64(3.16), np.int64(201), 6462, 161.4, 9, 17, 0, 1)
+  max z 3.59; expected max of 3248 ~N(0,1) draws ~4.0
+  secp256k1 form y^2=x^3+7: [(np.float64(0.97), np.int64(237), 222.8), (np.float64(0.56), np.int64(231), 222.8), (np.float64(-0.14), np.int64(220), 222.0), (np.float64(-0.28), np.int64(218), 222.0)]
+folder pages 40-55 curves x phases x orders tested: 3248
+  top 5 (z, on-curve, pairs, expected, a, b, phase, flip):
+   (np.float64(4.09), np.int64(87), 1646, 56.8, 11, 25, 1, 0)
+   (np.float64(3.71), np.int64(87), 1655, 59.0, 8, 23, 0, 1)
+   (np.float64(3.41), np.int64(63), 1655, 41.3, 9, 17, 0, 1)
+   (np.float64(3.36), np.int64(82), 1655, 57.1, 10, 14, 0, 1)
+   (np.float64(3.34), np.int64(89), 1655, 63.0, 17, 4, 0, 0)
+  max z 4.09; expected max of 3248 ~N(0,1) draws ~4.0
+  secp256k1 form y^2=x^3+7: [(np.float64(0.93), np.int64(64), 57.1), (np.float64(0.44), np.int64(60), 56.8), (np.float64(-0.14), np.int64(56), 57.1), (np.float64(-0.37), np.int64(54), 56.8)]
