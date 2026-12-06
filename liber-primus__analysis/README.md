@@ -489,3 +489,11 @@ Do the 86 unsolved doublet positions map onto LP1's EA positions? Key model: LP1
 every non-EA rune written m times and EA once (m = 1..8), any rotation, forward or backward; also any affine stretch
 s in [0.5, 8] with +/-3 tolerance. Sources: EA in the LP1 plaintext (20) and in the LP1 ciphertext (131). Every case
 equals the null with the same number of EAs at random positions (T1 p 0.24-1.0; T2 23 hits vs random mean 22.4).
+
+## clause_end_profile.py (results/clause_end_profile.txt)
+Mean word length by position in clauses of >= 4 words, z vs within-clause shuffles. English (Blake, 600-clause
+samples): first word short (z -8.5), last word long (+14) and rarely 1-2 runes (5-7% vs 20-28% overall, z -8.5 to -12.6).
+Solved LP as written (70 clauses): last 5.39 vs 3.96 (z +5.3), last <= 2 runes 4.3% (z -4.5) - the transcription's
+clause marks behave like sentence ends on the solved pages. Unsolved (145 clauses): every position at the shuffle
+null (1st +0.3, 2nd +2.3, 3rd +1.1, 3rd-last +0.3, 2nd-last -0.2, last -1.0), 21.4% of last words are 1-2 runes
+(18.3% overall). Present in no section. No shifted bump (a long word at 2nd-last or at a clause start).
