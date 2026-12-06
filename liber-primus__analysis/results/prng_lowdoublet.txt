@@ -1,0 +1,17 @@
+Lemma: minimum over d of P(plaintext difference = d) = floor on doublets for any independent additive key
+  Blake, LP spelling     min P(dp) = 1.79%  (target 0.66%)  | rune shares: IA 0.64%  EA 0.86%  X 0.13%  J 0.21%
+  solved LP plaintext    min P(dp) = 1.31%  (target 0.66%)  | rune shares: IA 0.54%  EA 0.67%  X 0.17%  J 0.10%
+
+Unsolved pages (target):
+  unsolved                                     doublets 0.66% (in word 0.63%, across gap 0.79%) | chi2 26 | mean GP 51.6 | F 3.5% | doublet pos {'first': 12, 'mid': 33, 'last': 18} | max IoC p2-100 1.041
+
+Variant A: PRNG keystream, q = 0.0055 (0.66% minus the plaintext X share), z = X; Blake plaintext 12208 runes
+  seed 1 (lost runes 59)                       doublets 0.59% (in word 0.68%, across gap 0.31%) | chi2 23 | mean GP 50.9 | F 3.4% | doublet pos {'first': 24, 'mid': 30, 'last': 9} | max IoC p2-100 1.041
+  seed 2 (lost runes 72)                       doublets 0.70% (in word 0.76%, across gap 0.48%) | chi2 49 | mean GP 51.1 | F 3.5% | doublet pos {'first': 20, 'mid': 36, 'last': 15} | max IoC p2-100 1.039
+  seed 3 (lost runes 66)                       doublets 0.65% (in word 0.61%, across gap 0.76%) | chi2 24 | mean GP 51.4 | F 3.3% | doublet pos {'first': 19, 'mid': 21, 'last': 17} | max IoC p2-100 1.037
+  20 seeds: doublet rate 0.66% +/- 0.05%
+  control: same plaintext, additive PRNG key   doublets 3.50% (in word 3.33%, across gap 4.04%) | chi2 44 | mean GP 51.6 | F 3.4% | doublet pos {'first': 89, 'mid': 141, 'last': 80} | max IoC p2-100 1.012
+
+Variant B: key = English text in LP spelling with IA rotated to 0 (Blake from word 200k), z = X
+  key text, IA=0 (key IA share 0.34%)          doublets 0.44% (in word 0.50%, across gap 0.24%) | chi2 21 | mean GP 51.2 | F 3.4% | doublet pos {'first': 14, 'mid': 21, 'last': 12} | max IoC p2-100 1.055
+  Variant A on solved LP plaintext (2977 runes) doublets 0.47% (in word 0.58%, across gap 0.14%) | chi2 27 | mean GP 51.3 | F 3.2% | doublet pos {'first': 9, 'mid': 3, 'last': 1} | max IoC p2-100 1.074

@@ -449,3 +449,14 @@ Statistic: most points on one curve; null: y's shuffled, same search. 58 tests; 
 4 of 7 pairs) - expected ~2 tests below 0.05 by chance. Nothing.
 Part 2: the 256-byte block as 8 x 32-byte chunks: secp256k1/P-256 x-coordinates valid 2-5 of 8 (chance 4);
 (X, Y) points on curve 0/4 for both curves and both byte orders; Curve25519 u / Ed25519 decompression at chance.
+
+## prng_lowdoublet.py (results/prng_lowdoublet.txt)
+A generator + cipher that reproduces the doublet shortage. Lemma: with any key independent of the plaintext and an
+additive cipher (PRNG, periodic or running key), the doublet rate is at least min_d P(plaintext difference = d):
+1.79% for Blake in LP spelling, 1.31% for the solved LP plaintext - above the 0.66% target, so a chained cipher is needed.
+Construction: xorshift32 keystream with k = 0 at rate q (else uniform 1..28); c_i = c_{i-1} + (p_i - X)*k_i mod 29.
+Doublets fall exactly at key zeros (random positions) and plaintext X. On 12,208 runes of Blake: 0.66% +/- 0.05%
+(20 seeds), flat (chi2 23-49), mean GP ~51, F 3.4%, doublet positions spread over first/middle/last, no period
+(max IoC 1.04 over periods 2-100, unsolved 1.04). Cost: plaintext at key zeros is lost (~0.55% of runes).
+Variant B (key = English text in LP spelling with IA rotated to 0) gives 0.44% (IA share of that key text 0.34%).
+Not reproduced by this construction: within-word lag-5 excess, short-clause prime sums, word-length order.
