@@ -1,0 +1,20 @@
+== MT19937
+  no-repeat, correct (while)                     doublets  0.00% | chi2 (scaled to 12,956 runes)      2 | min residue p (k 2-12) nan
+  bug: "if" instead of "while" (reroll once)     doublets  0.12% | chi2 (scaled to 12,956 runes)      2 | min residue p (k 2-12) 0.253
+  bug: step 1 + r%29 (intended r%28)             doublets  3.43% | chi2 (scaled to 12,956 runes)      3 | min residue p (k 2-12) 0.181
+  bug: step 1 + r%28 with signed r (C)           doublets  1.76% | chi2 (scaled to 12,956 runes)      2 | min residue p (k 2-12) 0.0873
+  no-repeat on 5-bit values, folded mod 29       doublets  0.60% | chi2 (scaled to 12,956 runes)    982 | min residue p (k 2-12) 0.0461
+  bug: no-repeat memory reset every 5 runes      doublets  0.70% | chi2 (scaled to 12,956 runes)      1 | min residue p (k 2-12) 0
+  no bug (plain)                                 doublets  3.39% | chi2 (scaled to 12,956 runes)      1 | min residue p (k 2-12) 0.17
+== Blum Blum Shub
+  no-repeat, correct (while)                     doublets  0.00% | chi2 (scaled to 12,956 runes)      2 | min residue p (k 2-12) nan
+  bug: "if" instead of "while" (reroll once)     doublets  0.12% | chi2 (scaled to 12,956 runes)      1 | min residue p (k 2-12) 0.151
+  bug: step 1 + r%29 (intended r%28)             doublets  3.45% | chi2 (scaled to 12,956 runes)      2 | min residue p (k 2-12) 0.185
+  bug: step 1 + r%28 with signed r (C)           doublets  1.78% | chi2 (scaled to 12,956 runes)      1 | min residue p (k 2-12) 0.00968
+  no-repeat on 5-bit values, folded mod 29       doublets  0.63% | chi2 (scaled to 12,956 runes)    968 | min residue p (k 2-12) 0.047
+  bug: no-repeat memory reset every 5 runes      doublets  0.71% | chi2 (scaled to 12,956 runes)      2 | min residue p (k 2-12) 0
+  no bug (plain)                                 doublets  3.55% | chi2 (scaled to 12,956 runes)      2 | min residue p (k 2-12) 0.442
+
+Unsolved doublet positions (86):
+  gaps mean 150.8, sd 142.4 (memoryless: sd ~ mean); KS vs exponential p 0.68
+  residues mod 2-12 in stream / page / line: 2 of 33 tests p < 0.05 (chance ~1.7); lowest 0.028

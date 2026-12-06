@@ -465,3 +465,12 @@ Not reproduced by this construction: within-word lag-5 excess, short-clause prim
 Pseudo-random rune generator whose output has the unsolved doublet rate: x_i = x_{i-1} + s_i mod 29, step s_i = 0
 with probability q = 0.0066 else uniform 1..28 (xorshift32 underneath). On 12,956 runes: doublets 0.66% +/- 0.05%
 (20 seeds), same-rune rates at lags 2-6 at the flat 3.45% level (unsolved: 3.39-3.70%), chi2 24-35, mean GP ~51.
+
+## prng_bugs.py (results/prng_bugs.txt)
+One-bug variants of PRNG pipelines (MT19937 and Blum Blum Shub, 200k runes each) against the unsolved doublet rate
+(0.66%, 95% range 0.52-0.81%), flatness and memoryless doublet positions. Correct no-repeat 0%; "if" instead of
+"while" (one reroll) 0.12%; step 1 + r%29 off-by-one 3.45%; C signed modulo in the step 1.77%; no-repeat on 5-bit
+values folded onto 29 runes 0.60-0.63% but not flat (chi2 ~970 at the unsolved length); no-repeat memory reset every
+5 runes 0.70% but doublets all at block starts (residue p = 0). Unsolved doublets are memoryless: gaps exponential
+(mean 151, sd 142, KS p 0.68), no residue structure mod 2-12 in stream, page or line (2 of 33 tests p < 0.05).
+No single bug tried gives 0.66% with flat output and memoryless positions.
