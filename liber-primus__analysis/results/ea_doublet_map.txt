@@ -1,0 +1,39 @@
+unsolved: 12956 runes, 86 doublets; LP1 solved text 2977 runes
+
+== LP1 plaintext EA: 20 EAs
+  T1 m=1 period   2977 predicted EAs in text ~   87 | exact: best rotation hits   5 | random EAs: mean 5.0, max 6 | p 0.831
+  T1 m=1 period   2977 predicted EAs in text ~   87 | +/-2 : best rotation hits  10 | random EAs: mean 10.2, max 13 | p 0.854
+  T1 m=2 period   5934 predicted EAs in text ~   44 | exact: best rotation hits   4 | random EAs: mean 3.9, max 5 | p 0.836
+  T1 m=2 period   5934 predicted EAs in text ~   44 | +/-2 : best rotation hits   7 | random EAs: mean 7.2, max 9 | p 0.805
+  T1 m=3 period   8891 predicted EAs in text ~   29 | exact: best rotation hits   3 | random EAs: mean 3.4, max 5 | p 1.000
+  T1 m=3 period   8891 predicted EAs in text ~   29 | +/-2 : best rotation hits   6 | random EAs: mean 6.4, max 9 | p 0.976
+  T1 m=4 period  11848 predicted EAs in text ~   22 | exact: best rotation hits   3 | random EAs: mean 3.2, max 5 | p 1.000
+  T1 m=4 period  11848 predicted EAs in text ~   22 | +/-2 : best rotation hits   5 | random EAs: mean 5.7, max 7 | p 1.000
+  T1 m=5 period  14805 predicted EAs in text ~   18 | exact: best rotation hits   3 | random EAs: mean 3.2, max 5 | p 0.995
+  T1 m=5 period  14805 predicted EAs in text ~   18 | +/-2 : best rotation hits   6 | random EAs: mean 5.5, max 7 | p 0.439
+  T1 m=6 period  17762 predicted EAs in text ~   15 | exact: best rotation hits   3 | random EAs: mean 3.1, max 4 | p 0.970
+  T1 m=6 period  17762 predicted EAs in text ~   15 | +/-2 : best rotation hits   5 | random EAs: mean 5.1, max 6 | p 0.854
+  T1 m=7 period  20719 predicted EAs in text ~   13 | exact: best rotation hits   3 | random EAs: mean 3.0, max 4 | p 0.920
+  T1 m=7 period  20719 predicted EAs in text ~   13 | +/-2 : best rotation hits   4 | random EAs: mean 4.7, max 6 | p 1.000
+  T1 m=8 period  23676 predicted EAs in text ~   11 | exact: best rotation hits   3 | random EAs: mean 2.8, max 4 | p 0.821
+  T1 m=8 period  23676 predicted EAs in text ~   11 | +/-2 : best rotation hits   5 | random EAs: mean 4.5, max 6 | p 0.463
+  T2 affine s in [0.5, 8], tol 3: best 23 doublets at s = 0.5191 | random EAs: mean 22.4, max 26
+
+== LP1 ciphertext EA: 131 EAs
+  T1 m=1 period   2977 predicted EAs in text ~  570 | exact: best rotation hits  13 | random EAs: mean 12.5, max 16 | p 0.433
+  T1 m=1 period   2977 predicted EAs in text ~  570 | +/-2 : best rotation hits  35 | random EAs: mean 35.0, max 38 | p 0.585
+  T1 m=2 period   5823 predicted EAs in text ~  291 | exact: best rotation hits   9 | random EAs: mean 9.1, max 13 | p 0.821
+  T1 m=2 period   5823 predicted EAs in text ~  291 | +/-2 : best rotation hits  25 | random EAs: mean 23.5, max 27 | p 0.244
+  T1 m=3 period   8669 predicted EAs in text ~  196 | exact: best rotation hits   8 | random EAs: mean 7.6, max 9 | p 0.552
+  T1 m=3 period   8669 predicted EAs in text ~  196 | +/-2 : best rotation hits  17 | random EAs: mean 17.9, max 20 | p 0.976
+  T1 m=4 period  11515 predicted EAs in text ~  147 | exact: best rotation hits   6 | random EAs: mean 6.8, max 9 | p 1.000
+  T1 m=4 period  11515 predicted EAs in text ~  147 | +/-2 : best rotation hits  16 | random EAs: mean 15.8, max 19 | p 0.561
+  T1 m=5 period  14361 predicted EAs in text ~  118 | exact: best rotation hits   6 | random EAs: mean 6.4, max 8 | p 0.990
+  T1 m=5 period  14361 predicted EAs in text ~  118 | +/-2 : best rotation hits  13 | random EAs: mean 13.9, max 17 | p 0.976
+  T1 m=6 period  17207 predicted EAs in text ~   99 | exact: best rotation hits   6 | random EAs: mean 6.0, max 8 | p 0.836
+  T1 m=6 period  17207 predicted EAs in text ~   99 | +/-2 : best rotation hits  13 | random EAs: mean 12.7, max 15 | p 0.561
+  T1 m=7 period  20053 predicted EAs in text ~   85 | exact: best rotation hits   6 | random EAs: mean 5.5, max 7 | p 0.502
+  T1 m=7 period  20053 predicted EAs in text ~   85 | +/-2 : best rotation hits  12 | random EAs: mean 11.9, max 14 | p 0.683
+  T1 m=8 period  22899 predicted EAs in text ~   74 | exact: best rotation hits   6 | random EAs: mean 5.4, max 8 | p 0.358
+  T1 m=8 period  22899 predicted EAs in text ~   74 | +/-2 : best rotation hits  12 | random EAs: mean 11.3, max 13 | p 0.390
+  T2 affine s in [0.5, 8], tol 3: best 86 doublets at s = 0.5216 | random EAs: mean 84.3, max 90

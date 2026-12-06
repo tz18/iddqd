@@ -483,3 +483,9 @@ then Swedish (0.10), Icelandic and English LP spelling (0.12); Latin is far (TV 
 No language has the unsolved pages' flat order: lag-1 within clauses -0.01 (German -0.01, Swedish -0.03, Latin +0.07 come
 close) together with clause-final words no longer than others (unsolved -0.28; every language +0.45 to +2.3; Latin
 +0.1 to +2.4 by book). No language fits the distribution and the order at once.
+
+## ea_doublet_map.py (results/ea_doublet_map.txt)
+Do the 86 unsolved doublet positions map onto LP1's EA positions? Key model: LP1 (solved pages, book order, cycled),
+every non-EA rune written m times and EA once (m = 1..8), any rotation, forward or backward; also any affine stretch
+s in [0.5, 8] with +/-3 tolerance. Sources: EA in the LP1 plaintext (20) and in the LP1 ciphertext (131). Every case
+equals the null with the same number of EAs at random positions (T1 p 0.24-1.0; T2 23 hits vs random mean 22.4).
