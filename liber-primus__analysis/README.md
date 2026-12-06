@@ -497,3 +497,10 @@ Solved LP as written (70 clauses): last 5.39 vs 3.96 (z +5.3), last <= 2 runes 4
 clause marks behave like sentence ends on the solved pages. Unsolved (145 clauses): every position at the shuffle
 null (1st +0.3, 2nd +2.3, 3rd +1.1, 3rd-last +0.3, 2nd-last -0.2, last -1.0), 21.4% of last words are 1-2 runes
 (18.3% overall). Present in no section. No shifted bump (a long word at 2nd-last or at a clause start).
+
+## clause_mix.py (results/clause_mix.txt)
+Per-clause mix of short (<= 3 runes) and long words, clauses >= 4 words, vs dealing the same words at random into
+clauses of the same sizes. Unsolved: short-word dispersion 1.15 (z +1.4), clauses with no short word 0.7% (null 1.3%),
+mean-length dispersion 1.15 (z +1.4), within-clause sd 2.11 (z -1.0). English at the same size (Blake, 145 size-matched
+clauses, 5 samples): z -0.4 / -0.4 / +1.5 / -0.1 (letters). The mix is English-like, but English itself is barely
+distinguishable from random dealing at this size, so the test cannot tell within-clause from across-clause reordering.
