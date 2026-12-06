@@ -474,3 +474,12 @@ values folded onto 29 runes 0.60-0.63% but not flat (chi2 ~970 at the unsolved l
 5 runes 0.70% but doublets all at block starts (residue p = 0). Unsolved doublets are memoryless: gaps exponential
 (mean 151, sd 142, KS p 0.68), no residue structure mod 2-12 in stream, page or line (2 of 33 tests p < 0.05).
 No single bug tried gives 0.66% with flat output and memoryless positions.
+
+## lang_wordlen.py (results/lang_wordlen.txt)
+Unsolved word-length profile vs other languages (Project Gutenberg texts in sources/lang/: Latin x4, German, French,
+Italian, Spanish, Welsh, Finnish, Swedish, Icelandic, Esperanto; English lines dropped from bilingual books),
+transliterated to runes letter by letter or in LP spelling. Closest distribution: English letter by letter (TV 0.060),
+then Swedish (0.10), Icelandic and English LP spelling (0.12); Latin is far (TV 0.20-0.22, mean 5.4-5.8 runes vs 4.47).
+No language has the unsolved pages' flat order: lag-1 within clauses -0.01 (German -0.01, Swedish -0.03, Latin +0.07 come
+close) together with clause-final words no longer than others (unsolved -0.28; every language +0.45 to +2.3; Latin
++0.1 to +2.4 by book). No language fits the distribution and the order at once.
