@@ -460,3 +460,8 @@ Doublets fall exactly at key zeros (random positions) and plaintext X. On 12,208
 (max IoC 1.04 over periods 2-100, unsolved 1.04). Cost: plaintext at key zeros is lost (~0.55% of runes).
 Variant B (key = English text in LP spelling with IA rotated to 0) gives 0.44% (IA share of that key text 0.34%).
 Not reproduced by this construction: within-word lag-5 excess, short-clause prime sums, word-length order.
+
+## rune_prng.py (results/rune_prng.txt)
+Pseudo-random rune generator whose output has the unsolved doublet rate: x_i = x_{i-1} + s_i mod 29, step s_i = 0
+with probability q = 0.0066 else uniform 1..28 (xorshift32 underneath). On 12,956 runes: doublets 0.66% +/- 0.05%
+(20 seeds), same-rune rates at lags 2-6 at the flat 3.45% level (unsolved: 3.39-3.70%), chi2 24-35, mean GP ~51.

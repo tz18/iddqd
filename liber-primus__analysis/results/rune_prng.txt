@@ -1,0 +1,6 @@
+unsolved pages (12956 runes):  doublets 0.66% | same rune at lag 2-6: 3.40 3.39 3.54 3.70 3.51 | chi2 26 | mean GP 51.6
+flat random (expected):      doublets 3.45% | lag 2-6: 3.45 each | chi2 ~28 | mean GP 51.6
+RunePRNG seed  1:            doublets 0.58% | same rune at lag 2-6: 3.76 3.59 3.44 3.40 3.58 | chi2 24 | mean GP 50.9
+RunePRNG seed  2:            doublets 0.73% | same rune at lag 2-6: 3.33 3.63 3.62 3.53 3.45 | chi2 35 | mean GP 51.2
+RunePRNG seed  3:            doublets 0.65% | same rune at lag 2-6: 3.61 3.60 3.35 3.15 3.31 | chi2 27 | mean GP 51.3
+RunePRNG, 20 seeds: doublets 0.66% +/- 0.05%
