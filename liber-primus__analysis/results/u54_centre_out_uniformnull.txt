@@ -1,0 +1,5 @@
+LM: 1043974 training runes; held-out Blake -2.64 bits/rune (uniform 4.86)
+records (centre u, pairs): [(11, 10), (61, 25), (111, 25), (161, 25), (211, 25), (261, 25)]
+A1 centre-out (c, c-1, c+1, ...)     u61: z +0.6 (planted -0.7, 0% >2) | u111: z +5.3 (planted +1.5, 50% >2) | u161: z +1.6 (planted +1.1, 0% >2) | u211: z +0.6 (planted -0.0, 17% >2) | u261: z +5.6 (planted +0.9, 17% >2) || combined z +6.1
+A2 centre-out (c, c+1, c-1, ...)     u61: z +0.8 (planted +0.3, 0% >2) | u111: z +3.0 (planted -0.0, 17% >2) | u161: z +1.4 (planted +0.1, 17% >2) | u211: z +1.2 (planted +0.6, 0% >2) | u261: z +4.7 (planted -0.3, 33% >2) || combined z +4.9
+B two texts, both outward            u61: z +1.2 (planted -0.2, 33% >2) | u111: z +1.7 (planted +0.1, 0% >2) | u161: z +1.5 (planted +0.8, 17% >2) | u211: z +1.7 (planted +1.6, 33% >2) | u261: z +7.4 (planted +2.4, 67% >2) || combined z +6.1

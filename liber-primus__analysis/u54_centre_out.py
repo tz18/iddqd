@@ -47,7 +47,7 @@ BEAM = 3000
 def prune(keys, sc, ctxs):
     o = np.argsort(-sc); keys, sc = keys[o], sc[o]
     _, first = np.unique(keys, return_index=True); first = np.sort(first)[:BEAM]
-    return first
+    return o[first]     # indices into the caller's (unsorted) arrays; returning `first` was a bug
 def beam_interleaved(v, order):      # order 'A1': src then tgt within a pair; 'A2': tgt then src
     ctx = np.arange(Q, dtype=np.int64); sc = LOGP[ctx].astype(np.float64); hist = [ctx.copy()]; back = []
     letters = ctx.copy()
