@@ -1,0 +1,12 @@
+vocabulary: 3666 words (4..16 runes)
+PLANTED #1: true cribs among top 50 hits (>= 6 runes): 13
+== PLANTED #1
+   crib length 4-5: real 3103, within-run shuffles mean 3017.1 sd 105.8 -> z +0.8, rank 6 of 20
+   crib length 6-7: real 301, within-run shuffles mean 305.9 sd 17.2 -> z -0.3, rank 12 of 20
+   crib length 8+: real 11, within-run shuffles mean 9.2 sd 2.8 -> z +0.6, rank 5 of 20
+PLANTED #2: true cribs among top 50 hits (>= 6 runes): 20
+== PLANTED #2
+   crib length 4-5: real 3132, within-run shuffles mean 3094.0 sd 152.8 -> z +0.2, rank 5 of 20
+   crib length 6-7: real 333, within-run shuffles mean 311.3 sd 30.2 -> z +0.7, rank 4 of 20
+   crib length 8+: real 13, within-run shuffles mean 10.5 sd 3.8 -> z +0.7, rank 7 of 20
+(stopped before the real-U15 pass: count statistic shown to have no power on planted text; see u15_crib_shuffle2.py)
