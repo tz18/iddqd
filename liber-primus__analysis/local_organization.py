@@ -114,3 +114,15 @@ G = [v for v in gw.values() if len(v) >= 4]
 real = A(G); null = np.array([A([list(rng.permutation(x)) for x in G]) for _ in range(NS)])
 row('variance of tau (word GP sum vs position)', real[0], null[:, 0])
 row('share of clauses perfectly sorted by word GP sum', real[2], null[:, 2])
+
+print('\nE2. Same as E on the autokey-removed stream d_i = c_i - c_(i-1) (where pages 69-70 showed period 13)')
+c_raw = c.copy(); c = np.concatenate([[0], (c_raw[1:] - c_raw[:-1]) % 29])
+Ex = expected(); real = lagcounts(c)
+null = [lagcounts(np.concatenate([rng.permutation(c[ix]) for ix in pages])) for _ in range(100)]
+rd = disp(real); nd = np.array([disp(m) for m in null]); zk = (rd - nd.mean(0)) / nd.std(0)
+print('  per-k dispersion z: ' + ' '.join(f'{k}:{v:+.1f}' for k, v in zip(range(2, 41), zk) if abs(v) > 2) + f'   | max z {zk.max():+.1f} at k={2 + zk.argmax()}')
+cell = (real - Ex)[:, 2:] / np.sqrt(np.maximum(Ex[:, 2:], 1))
+ncell = np.array([((m - Ex)[:, 2:] / np.sqrt(np.maximum(Ex[:, 2:], 1))).max() for m in null])
+top = np.argsort(cell.ravel())[::-1][:5]
+print('  top page/lag cells: ' + ', '.join(f'page {np.unique(lay["page"])[i // cell.shape[1]]} k={i % cell.shape[1] + 2} z {cell.ravel()[i]:.1f}' for i in top)
+      + f'  (null best mean {ncell.mean():.1f}, 95% {np.percentile(ncell, 95):.1f})')

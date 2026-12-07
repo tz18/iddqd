@@ -504,3 +504,13 @@ clauses of the same sizes. Unsolved: short-word dispersion 1.15 (z +1.4), clause
 mean-length dispersion 1.15 (z +1.4), within-clause sd 2.11 (z -1.0). English at the same size (Blake, 145 size-matched
 clauses, 5 samples): z -0.4 / -0.4 / +1.5 / -0.1 (letters). The mix is English-like, but English itself is barely
 distinguishable from random dealing at this size, so the test cannot tell within-clause from across-clause reordering.
+
+## local_organization.py (results/local_organization.txt)
+Local organisation that averages out globally shows up as excess dispersion of a per-unit statistic. Tests (nulls:
+within-unit shuffles, or a circular shift of the rune stream against the layout): clauses sorted by word length or
+word GP sum (variance of Kendall tau z -1.4 / -1.2, no perfectly sorted clause); runes sorted inside words (z -0.4;
+monotone words 3.2% vs 2.5%, p 0.04, one of ~20 tests); rune composition by section/page/paragraph/line/clause
+(z -1.8 to +0.2); rune vs position in word (z -0.7); first/last rune links (z +1.0, +1.1); word-length lag-1 per
+paragraph (z +0.9); per-page same-rune repeats at distance 2-40, raw and autokey-removed (best cells z 3.8 and 4.1 vs
+null best 4.0; cells over z 3: 8 vs 8). Nothing. The per-page scan does not recover the known period 13 of pages 69-70
+(page 70 has 76 runes; that signal needs the two pages together), so short or cross-page structure can still hide.

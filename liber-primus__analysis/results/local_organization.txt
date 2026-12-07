@@ -1,0 +1,36 @@
+A. Word lengths sorted inside clauses (Kendall tau of length vs position; clauses >= 4 words, n=145)
+  variance of tau across clauses (local sorting both ways)           0.045  null     0.056  z  -1.4  p(>=) 0.930
+  mean |tau|                                                         0.158  null     0.173  z  -1.4  p(>=) 0.924
+  share of clauses perfectly sorted (either way)                     0.000  null     0.002  z  -0.6  p(>=) 1.000
+
+B. Runes sorted inside words (tau of rune index vs position; words >= 4 runes)
+  variance of tau across words                                       0.150  null     0.152  z  -0.4  p(>=) 0.624
+  share of words monotone (either way)                               0.032  null     0.025  z  +1.8  p(>=) 0.040
+
+C. Local rune composition: chi2 of unit x rune table (circular-shift null)
+  seg                                                                  194  null       203  z  -0.5  p(>=) 0.701
+  page                                                                1351  null      1408  z  -1.8  p(>=) 0.957
+  para                                                                 342  null       360  z  -0.9  p(>=) 0.807
+  line                                                                 295  null       315  z  -0.9  p(>=) 0.804
+  clause                                                              4419  null      4402  z  +0.2  p(>=) 0.402
+
+D. Runes by position in word (first / middle / last / single) - chi2 (circular-shift null)
+  rune x position-in-word                                               75  null        84  z  -0.7  p(>=) 0.748
+  first rune of a word = last rune of the previous word (rate)       0.008  null     0.007  z  +1.0  p(>=) 0.193
+  first rune = last rune within a word (words >= 3)                  0.039  null     0.035  z  +1.1  p(>=) 0.218
+
+E. Local repeats at distance k inside pages: per-page dispersion, k = 2..40 (within-page shuffle null)
+  per-k dispersion z (k=2..40): 4:-2.0 12:+2.4 26:+2.4 33:+2.9   | max z +2.9 at k=33
+  strongest single page/lag: page 31 k=5: z 3.8 (best of 2145 cells; null best mean 4.0, 95% 4.8)
+  page/lag cells with z > 3                                              8  null         8  z  +0.1  p(>=) 0.564
+
+F. Word-length order per paragraph: dispersion of lag-1 correlation (within-paragraph word shuffle)
+  variance of lag-1 across 14 paragraphs                             0.018  null     0.012  z  +0.9  p(>=) 0.179
+
+G. GP sums: clause sums sorted within paragraphs? (tau of word GP sum vs position in clause)
+  variance of tau (word GP sum vs position)                          0.051  null     0.062  z  -1.2  p(>=) 0.894
+  share of clauses perfectly sorted by word GP sum                   0.000  null     0.006  z  -0.9  p(>=) 1.000
+
+E2. Same as E on the autokey-removed stream d_i = c_i - c_(i-1) (where pages 69-70 showed period 13)
+  per-k dispersion z: 8:+2.1 23:+2.0   | max z +2.1 at k=8
+  top page/lag cells: page 44 k=20 z 4.1, page 15 k=18 z 3.8, page 63 k=35 z 3.7, page 54 k=12 z 3.5, page 17 k=19 z 3.0  (null best mean 4.0, 95% 4.9)
