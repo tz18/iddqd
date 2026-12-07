@@ -1,0 +1,3 @@
+LM: 1043974 training runes; held-out Blake -2.64 bits/rune (uniform 4.86)
+records (centre u, pairs): [(11, 10), (61, 25), (111, 25), (161, 25), (211, 25), (261, 25)]
+B two texts, both outward            u61: z -0.2 (shuffles >= real 55%; planted median +1.3) | u111: z +1.7 (shuffles >= real 5%; planted median +1.1) | u161: z +1.7 (shuffles >= real 5%; planted median +0.0) | u211: z +1.0 (shuffles >= real 20%; planted median -0.2) | u261: z -1.0 (shuffles >= real 80%; planted median +0.8) || combined z +1.5; planted median z +0.6, 10% >2

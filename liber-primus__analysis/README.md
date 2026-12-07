@@ -536,3 +536,22 @@ width 28 fixed). First half only (u < 960): winner (21, 18, 79) at LLR 10.2, ins
 the relation (the report's cell scores 6.7 there). Whole section: winner is exactly the report's (28, 24, 8) at 23.1;
 best cell on 60 shuffled sections: mean 5.1, sd 2.2, max 13.2 -> empirical p < 1/61; Gumbel extrapolation ~1e-5.
 Freeing the period and width would widen the search by roughly 10-100x (p ~1e-4 to 1e-3).
+
+### u54_centre_out.py / u54_centre_out_perm.py — U54 mirror reading test
+Under the outside report's U54 mirror (X_(c+k) = X_(c-k) + 12, centres u ≡ 11 mod 50; replicated here, z +5.3), each centre
+gives 25 letter differences v_k = GP(p_(c+k)) − GP(p_(c-k)). A beam search (5-gram LM on Blake + solved LP, 2.64 bits/rune)
+finds the best English for each reading order; the real v is compared with **shuffles of the same v within the record**,
+which keeps the English-difference distribution and breaks only the order. Power = planted held-out Blake, 10% corrupted, vs its own shuffles.
+`u54_centre_out.py` first run invalid (uniform-v control; beam prune returned sorted-order indices) — kept as
+results/u54_centre_out_uniformnull.txt for the record only.
+
+| reading | real combined z (5 records) | planted median z per record, % > 2 |
+|---|---|---|
+| A1 centre-out interleaved c, c−1, c+1, … | −0.6 | +2.8, 70% |
+| B two texts, both outward | +1.5 | +0.6, 10% |
+| C two texts, written order | −0.7 | −0.6, 5% |
+| D two texts, both inward | −0.6 | +0.4, 25% |
+
+Centre-out interleaved English is not supported (a true one would give combined z ≈ +6). The two-text readings have
+little power at 25 pairs (a two-time pad of two independent texts is weakly constrained), so B/C/D are not excluded.
+Decodes look English under every input, shuffles included; do not read them as evidence.
