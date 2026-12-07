@@ -1,0 +1,7 @@
+English prime-difference distribution: P(v) range 0.023-0.073, information 0.038 nats/pair
+claimed relation (lag 28, shift 24, u mod 80 in [8,36)): 651 pairs, LLR +23.1
+  vs other shifts:  mean -25.0 sd 16.7 -> z +2.9; rank 1 of 29: True
+  vs other phases:  mean -10.4 sd 10.4 -> z +3.2; max control +18.2
+  v histogram in zone vs English expectation (top 6 English values):
+   v=0: 41 obs / 47.4 exp (uniform 22.4), v=2: 33 obs / 29.1 exp (uniform 22.4), v=27: 30 obs / 29.1 exp (uniform 22.4), v=7: 28 obs / 28.2 exp (uniform 22.4), v=22: 33 obs / 28.2 exp (uniform 22.4), v=21: 33 obs / 27.9 exp (uniform 22.4)
+  vs uniform v (no relation): mean -23.3 sd 6.6 -> z +7.1, P(>=) 0.00000

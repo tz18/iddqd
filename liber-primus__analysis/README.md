@@ -521,3 +521,10 @@ length). Null: circular shift of the rune stream against the word layout. Solved
 +24 (first), +15 (last); solved LP ciphertext as written: z +15 / +16 / +14 (its ciphers keep the dependence).
 Unsolved: z +1.0 / +0.2 / -0.3, GP vs length +1.1, mean GP 50.4-52.4 at every length. Which runes make up a word
 says nothing about its length: the cipher erases the link that both the plaintext and the solved ciphers keep.
+
+## replicate_u15_delay.py (results/replicate_u15_delay.txt)
+Check of an outside report's headline claim: cipher c_i = c_(i-1) + GP(p_i) + X_i with X_i = X_(i-28) + 24 for
+u mod 80 in [8, 36) in section U15 (our page 30: 9-rune heading + 1,894 runes = 1,903, matching the report's count).
+On 651 claimed pairs, LLR of v = d_i - d_(i-28) - 24 under English prime differences: +23.1 (report +22.8);
+z +7.1 against uniform v (report: section z +7.0); shift 24 ranks 1 of 29 shifts; z ~3 against other shifts/phases.
+Replicates on our transcription. (Lag, shift and phase were found by search in the report.)
