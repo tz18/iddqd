@@ -555,3 +555,16 @@ results/u54_centre_out_uniformnull.txt for the record only.
 Centre-out interleaved English is not supported (a true one would give combined z ≈ +6). The two-text readings have
 little power at 25 pairs (a two-time pad of two independent texts is weakly constrained), so B/C/D are not excluded.
 Decodes look English under every input, shuffles included; do not read them as evidence.
+
+### u15_crib.py / u15_crib_shuffle.py / u15_crib_shuffle2.py — crib dragging the U15 delay line
+In each 80-rune frame the linked runes form one continuous 56-rune run (u mod 80 = 60..79, 0..35); its second half is
+tied letter-for-letter to its first (w = GP(b) − GP(a)). 23 usable runs, 644 pairs. 3,666 cribs (solved-LP words ≥2
+occurrences + 4,000 commonest Blake words, ≥4 runes) dragged at every offset in either half; partner letters scored by a
+5-gram LM. Residues 4, 6, 26, 27, 28 belong to no rune, so many placements are impossible outright.
+- Wrong-shift null (u15_crib.py): real z +3.7/+3.5 for 4–7-rune cribs, rank 1 of 29 — but planted Blake gives the same, and
+  this only re-detects the known English-difference distribution of w. Not evidence of words.
+- Order-aware null (w shuffled within each run): count above threshold has no power even on planted text (v1, stopped).
+  Mean score of the top-k hits does: planted z +2 to +3 (text 1) and +3 to +6 (text 2); 13 and 20 of the top 50 hits are true cribs.
+- **Real U15: z −1.9 … +0.2, at or below its own shuffles on every statistic.** No sign that the linked runs hold this
+  vocabulary in order. Model limits: English in LP spelling, Blake/LP vocabulary, words anywhere (separators ignored),
+  delay-line relation exactly as reported (lag 28, shift 24, zone [8,36) mod 80), F not special-cased.
