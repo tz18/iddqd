@@ -1,0 +1,8 @@
+whole-section winner: LLR 23.1 at (lag, shift, phase) = (28, np.int64(24), 8)
+  10 shuffles: max so far 6.9
+  20 shuffles: max so far 6.9
+  30 shuffles: max so far 8.6
+  40 shuffles: max so far 9.6
+  50 shuffles: max so far 13.2
+  60 shuffles: max so far 13.2
+shuffled whole sections (60): best-cell LLR mean 5.1 sd 2.2, max 13.2; real 23.1; z +8.3; p(>=) 0.016

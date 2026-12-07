@@ -528,3 +528,11 @@ u mod 80 in [8, 36) in section U15 (our page 30: 9-rune heading + 1,894 runes = 
 On 651 claimed pairs, LLR of v = d_i - d_(i-28) - 24 under English prime differences: +23.1 (report +22.8);
 z +7.1 against uniform v (report: section z +7.0); shift 24 ranks 1 of 29 shifts; z ~3 against other shifts/phases.
 Replicates on our transcription. (Lag, shift and phase were found by search in the report.)
+
+## u15_blind_search.py, u15_full_search_null.py (results/u15_blind_search.txt, u15_full_search_null.txt)
+Search-adjusted significance of the U15 relation. Search: lag 1-60, shift 0-28, phase 0-79 (period 80 and zone
+width 28 fixed). First half only (u < 960): winner (21, 18, 79) at LLR 10.2, inside the shuffled-search range
+(mean 8.7, max 12.9 of 40); it does not carry to the second half (z +1.9) - the first half alone would not have found
+the relation (the report's cell scores 6.7 there). Whole section: winner is exactly the report's (28, 24, 8) at 23.1;
+best cell on 60 shuffled sections: mean 5.1, sd 2.2, max 13.2 -> empirical p < 1/61; Gumbel extrapolation ~1e-5.
+Freeing the period and width would widen the search by roughly 10-100x (p ~1e-4 to 1e-3).
