@@ -514,3 +514,10 @@ monotone words 3.2% vs 2.5%, p 0.04, one of ~20 tests); rune composition by sect
 paragraph (z +0.9); per-page same-rune repeats at distance 2-40, raw and autokey-removed (best cells z 3.8 and 4.1 vs
 null best 4.0; cells over z 3: 8 vs 8). Nothing. The per-page scan does not recover the known period 13 of pages 69-70
 (page 70 has 76 runes; that signal needs the two pages together), so short or cross-page structure can still hide.
+
+## rune_vs_wordlen.py (results/rune_vs_wordlen.txt)
+Rune identity vs the length of its word (rune x length-class chi2; first and last runes separately; GP value vs
+length). Null: circular shift of the rune stream against the word layout. Solved LP plaintext: z +13 (all runes),
++24 (first), +15 (last); solved LP ciphertext as written: z +15 / +16 / +14 (its ciphers keep the dependence).
+Unsolved: z +1.0 / +0.2 / -0.3, GP vs length +1.1, mean GP 50.4-52.4 at every length. Which runes make up a word
+says nothing about its length: the cipher erases the link that both the plaintext and the solved ciphers keep.

@@ -1,0 +1,24 @@
+
+UNSOLVED: 12956 runes
+  all runes: chi2 rune x length                  205.212  null   186.678 +/- 17.780  z   +1.0
+  first runes: chi2 rune x length                199.416  null   196.378 +/- 18.953  z   +0.2
+  last runes: chi2 rune x length                 189.900  null   196.089 +/- 18.623  z   -0.3
+  corr(GP value of rune, length of its word)       0.009  null    -0.000 +/- 0.008  z   +1.1
+  mean GP by word length 1..8+: 51.1 52.0 50.4 51.2 52.4 52.3 52.1 51.6
+  biggest rune shifts in 1-3 rune words (share / overall): C 0.00/0.91/1.06, IA 0.33/0.86/0.79, X 0.34/1.11/1.02, F 0.34/0.82/1.00
+
+solved LP, ciphertext as written: 2977 runes
+  all runes: chi2 rune x length                  528.707  null   209.586 +/- 21.330  z  +15.0
+  first runes: chi2 rune x length                515.918  null   199.293 +/- 20.415  z  +15.5
+  last runes: chi2 rune x length                 497.216  null   200.448 +/- 21.399  z  +13.9
+  corr(GP value of rune, length of its word)      -0.002  null    -0.000 +/- 0.021  z   -0.1
+  mean GP by word length 1..8+: 48.3 49.0 51.5 52.6 46.9 50.9 48.7 51.1
+  biggest rune shifts in 1-3 rune words (share / overall): IA 0.00/0.23/1.14, AE 0.00/1.91/0.81, Y 0.00/1.24/0.76, OE 0.00/0.63/1.49
+
+solved LP, plaintext: 2977 runes
+  all runes: chi2 rune x length                 1028.582  null   180.967 +/- 65.899  z  +12.9
+  first runes: chi2 rune x length                881.176  null   175.291 +/- 29.169  z  +24.2
+  last runes: chi2 rune x length                1207.919  null   180.173 +/- 69.783  z  +14.7
+  corr(GP value of rune, length of its word)       0.023  null    -0.002 +/- 0.019  z   +1.4
+  mean GP by word length 1..8+: 77.4 39.6 45.7 42.4 45.6 45.7 47.4 44.9
+  biggest rune shifts in 1-3 rune words (share / overall): EA 0.00/0.00/2.54, IA 0.00/0.00/0.00, Y 0.00/0.32/2.00, AE 0.00/0.00/0.00
