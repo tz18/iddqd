@@ -1,0 +1,75 @@
+vocabulary: 3666 words (4..16 runes)
+
+== PLANTED Blake text #1: 23 runs, 644 linked pairs; placements with partner > -2.3 nats/letter
+   crib length 4-5: real 3103, wrong shifts mean 2174.8 sd 353.6 max 2776  -> z +2.6, rank 1 of 29
+   crib length 6-7: real 301, wrong shifts mean 193.7 sd 51.7 max 297  -> z +2.1, rank 1 of 29
+   crib length 8+: real 11, wrong shifts mean 5.7 sd 3.7 max 14  -> z +1.4, rank 5 of 29
+   top hits with crib >= 6 runes (crib | run frame, half, offset | partner):
+     -1.43  U-I-R-G-I-N              | frame  1440 A15 | E-L-I-G-H-T
+     -1.58  A-P-P-E-T-I-T-E          | frame   560 A 3 | E-H-O-L-D-TH-E-C
+     -1.65  T-A-U-G-H-T              | frame   800 A19 | Y-C-H-I-L-D
+     -1.65  H-O-N-E-S-T              | frame   720 B10 | I-G-H-T-I-N
+     -1.71  D-A-N-U-B-E              | frame  1120 B19 | T-T-O-W-A-R
+     -1.71  L-A-T-T-E-R              | frame   800 A22 | N-D-I-U-I-D
+     -1.74  H-O-N-E-S-T-Y            | frame   720 B10 | I-G-H-T-I-N-S
+     -1.74  U-I-R-G-I-N-S            | frame  1440 A15 | E-L-I-G-H-T-EO
+
+== PLANTED Blake text #2: 23 runs, 644 linked pairs; placements with partner > -2.3 nats/letter
+   crib length 4-5: real 3105, wrong shifts mean 2149.4 sd 200.5 max 2493  -> z +4.8, rank 1 of 29
+   crib length 6-7: real 372, wrong shifts mean 187.1 sd 35.0 max 259  -> z +5.3, rank 1 of 29
+   crib length 8+: real 12, wrong shifts mean 5.3 sd 1.8 max 9  -> z +3.6, rank 1 of 29
+   top hits with crib >= 6 runes (crib | run frame, half, offset | partner):
+     -1.56  S-H-A-D-O-W              | frame   240 A12 | S-T-R-E-T-C
+     -1.60  S-L-U-M-B-E-R            | frame   160 A 1 | E-O-F-L-I-G-H
+     -1.67  B-R-EA-TH-E-S            | frame  1680 B 2 | T-E-R-A-N-D
+     -1.67  B-R-O-O-D-NG             | frame    80 A21 | E-O-F-A-L-B
+     -1.67  W-I-TH-D-R-A-W           | frame   800 B12 | E-N-T-E-R-I-N
+     -1.70  AE-TH-E-R-EA-L           | frame   560 A12 | U-S-N-E-S-S
+     -1.73  A-L-T-A-R-S              | frame   400 B17 | E-L-U-E-S-O
+     -1.76  D-E-M-O-N-S              | frame   160 B12 | S-O-M-E-T-I
+
+== REAL U15: 23 runs, 644 linked pairs; placements with partner > -2.3 nats/letter
+   crib length 4-5: real 3099, wrong shifts mean 2156.7 sd 257.2 max 2689  -> z +3.7, rank 1 of 29
+   crib length 6-7: real 316, wrong shifts mean 186.1 sd 36.9 max 282  -> z +3.5, rank 1 of 29
+   crib length 8+: real 9, wrong shifts mean 5.5 sd 3.0 max 13  -> z +1.2, rank 5 of 29
+   top hits with crib >= 6 runes (crib | run frame, half, offset | partner):
+     -1.71  M-I-G-H-T-Y              | frame   240 B 8 | I-N-C-L-O-U
+     -1.72  C-O-P-I-E-D              | frame  1840 B 9 | L-L-A-G-E-S
+     -1.74  P-L-A-I-N-S              | frame   720 A11 | H-A-R-IA-T-S
+     -1.77  B-E-H-E-L-D              | frame   240 A11 | R-U-O-I-C-E
+     -1.79  C-H-A-R-I-T-Y            | frame   720 B21 | I-S-P-A-R-E-N
+     -1.80  D-A-N-U-B-E              | frame  1440 A 8 | O-U-N-D-S-O
+     -1.81  F-I-E-R-C-E              | frame  1280 B 1 | E-TH-E-R-E-I
+     -1.84  S-H-A-P-E-S              | frame   480 B12 | U-R-R-E-N-T
+     -1.86  B-E-Y-O-N-D              | frame   720 A 1 | R-O-O-T-S-T
+     -1.86  M-E-R-E-L-Y              | frame   720 A 0 | Y-G-E-N-E-R
+     -1.87  C-R-EA-T-E-D             | frame   480 A19 | R-O-F-G-O-D
+     -1.89  P-L-O-T-T-NG             | frame  1680 B15 | I-L-L-H-I-S
+     -1.90  W-I-S-H-E-D              | frame   960 B 5 | E-N-Y-EA-R-S
+     -1.90  N-E-I-TH-E-R             | frame   400 A16 | E-Y-T-A-C-E
+     -1.91  R-E-L-I-E-F              | frame   240 B11 | U-L-D-E-R-S
+     -1.91  B-I-L-L-O-W-S            | frame  1840 A 8 | C-N-O-W-NG-W-I
+     -1.91  D-I-S-M-A-Y              | frame  1680 A17 | H-E-H-A-D-N
+     -1.91  S-H-O-U-L-D              | frame   720 B 5 | N-S-T-TH-O-U
+     -1.91  P-U-B-L-I-C              | frame  1120 B 0 | A-L-L-N-E-U
+     -1.92  G-R-O-A-N-S              | frame   880 A 2 | E-M-O-O-N-A
+     -1.92  S-U-C-T-IA-N             | frame   720 A 6 | H-E-R-E-W-E
+     -1.94  D-O-U-B-L-E              | frame  1520 B12 | R-S-O-F-D-E
+     -1.94  E-L-D-E-S-T              | frame  1440 B10 | E-Y-A-R-E-N
+     -1.95  D-I-N-N-E-R              | frame   720 A 9 | A-T-E-S-A-N
+     -1.95  C-O-U-R-S-E              | frame   400 B12 | O-N-TH-E-L-I
+     -1.95  I-M-A-G-E-S              | frame  1040 A 6 | I-T-T-O-B-E
+     -1.95  O-B-T-U-S-E              | frame   560 A17 | E-A-N-D-S-T
+     -1.95  S-T-R-O-U-E              | frame   720 B 5 | N-D-TH-E-S-A
+     -1.96  M-O-R-R-O-W              | frame   640 A12 | R-S-A-C-E-N
+     -1.96  D-I-S-P-L-A-Y            | frame  1040 B17 | E-E-TH-E-E-T-E
+     -1.96  C-L-O-U-D-Y              | frame  1280 A15 | C-E-TH-A-T-TH
+     -1.96  D-E-S-I-R-E              | frame  1840 A14 | E-R-N-O-R-S
+     -1.97  T-EA-C-H-E-S             | frame  1280 B11 | E-S-I-R-E-T
+     -1.97  S-T-O-TH-A-R-D           | frame  1680 A12 | E-N-D-G-A-U-E
+     -1.97  C-R-O-M-E-C              | frame   240 B 7 | I-N-TH-E-T-W
+     -1.97  M-E-M-O-R-Y              | frame  1200 A18 | I-TH-P-I-T-Y
+     -1.97  P-L-A-N-T-NG             | frame   800 B 5 | T-C-R-E-E-P
+     -1.97  T-I-R-I-E-L              | frame  1520 B 0 | S-TH-A-T-I-S
+     -1.97  U-O-L-U-M-E              | frame  1840 B 4 | U-L-P-T-U-R
+     -1.98  M-O-T-I-U-E              | frame   960 B12 | N-D-TH-I-N-E
