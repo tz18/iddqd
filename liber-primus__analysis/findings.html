@@ -61,7 +61,7 @@ footer { border-top: 1px solid var(--line); padding-top: 18px; font-size: 14px; 
     <div class="eyebrow">Liber Primus · unsolved pages (sections 7–15, 12,956 runes, 2,896 words) · running list</div>
     <h1>Unsolved Liber Primus findings</h1>
     <p class="lede">What the statistics say about the unsolved pages, with positive findings ranked by strength and negative results kept separate. Significance is against the matching null for each test; where a test was picked after looking at the data, the search-adjusted figure is given.</p>
-    <p class="note">Last updated 2026-11-27.</p>
+    <p class="note">Last updated 2026-12-07.</p>
   </header>
 
   <section>
@@ -72,10 +72,10 @@ footer { border-top: 1px solid var(--line); padding-top: 18px; font-size: 14px; 
       <div class="table-wrap"><table>
         <thead><tr><th></th><th>Finding</th><th>Measure</th><th>Significance</th></tr></thead>
         <tbody>
-          <tr><td class="n">1</td><td><strong>Too few doublets.</strong> A rune rarely repeats its neighbour; every other rune-to-rune transition is uniform. Holds inside words and across word gaps.</td><td>86 vs ~447 expected (0.66% vs 3.45%); inside words 0.63%, across gaps 0.81%</td><td class="sig">≈ −17σ</td></tr>
+          <tr><td class="n">1</td><td><strong>Too few doublets.</strong> A rune rarely repeats its neighbour; every other rune-to-rune transition is uniform. Holds inside words and across word gaps. The doublets fall at memoryless random places: gaps exponential, no position preference mod 2–12 in stream, page or line, even across pages. A plain additive key of any kind cannot go this low on English (floor 1.3–1.8%), so the cipher chains each rune to the previous one.</td><td>86 vs ~447 expected (0.66% vs 3.45%); inside words 0.63%, across gaps 0.81%; gaps mean 151, sd 142, KS vs exponential p 0.68</td><td class="sig">≈ −17σ</td></tr>
           <tr><td class="n">2</td><td><strong>Flat rune frequencies.</strong> Each rune near 1/29, far from English.</td><td>Mean GP value per rune 51.6 ± 0.3 vs 44.7 in solved plaintext</td><td class="sig">z ≈ 10</td></tr>
           <tr><td class="n">3</td><td><strong>Word-length mix unlike English in LP spelling, like English spelled letter by letter</strong> (THE as T-H-E).</td><td>2-rune words 15.5% vs 24–26% (LP spelling) and 16.0% (letter by letter)</td><td class="sig">≈ 13 SE from LP spelling</td></tr>
-          <tr><td class="n">4</td><td><strong>No word-length rhythm.</strong> Neighbouring word lengths are uncorrelated; clause-final words are not long.</td><td>Lag-1 −0.015 vs −0.13 (English), −0.09 (solved LP); last word 4.2 vs 5.2–5.5 runes; mutual information at shuffled level</td><td class="sig">≈ 6σ vs English, 4σ vs solved LP</td></tr>
+          <tr><td class="n">4</td><td><strong>No word-length rhythm; clause-final words not long.</strong> Every clause position sits at the within-clause shuffle level, while English and the solved LP (same transcription, same clause marks) have long final words and few 1–2-rune final words. Reversing clauses does not restore it; no language tested (10, incl. Latin) lacks it. Spelling changes, nulls or padding cannot remove it, so the visible word order is not the plaintext order (or the breaks are not the plaintext's).</td><td>Lag-1 −0.015 vs −0.13 (English), −0.09 (solved LP). Last word 4.25 vs 4.48 mean (z −1.0); Blake 5.7 vs 4.4 (z +14.6); solved LP 5.4 vs 4.0 (z +5.3). Final words of 1–2 runes: 21% vs 4–7%</td><td class="sig">≈ 6σ vs English, 4σ vs solved LP</td></tr>
         </tbody>
       </table></div>
     </div>
@@ -98,8 +98,9 @@ footer { border-top: 1px solid var(--line); padding-top: 18px; font-size: 14px; 
       <div class="table-wrap"><table>
         <thead><tr><th></th><th>Finding</th><th>Measure</th><th>Significance</th></tr></thead>
         <tbody>
-          <tr><td class="n">9</td><td><strong>DJU BEI</strong> <span class="rune">ᛞᛄᚢ ᛒᛖᛁ</span> repeated (p42 and p70); the second copy ends the unsolved text.</td><td>6-rune exact repeat</td><td class="sig">~1 in 7,000</td></tr>
-          <tr><td class="n">10</td><td><strong>No persistence between consecutive clause lengths.</strong> Cicada's solved text also lacks it, so weak.</td><td>Lag-1 −0.10 vs Blake +0.16</td><td class="sig">≈ 3.6σ vs Blake</td></tr>
+          <tr><td class="n">9</td><td><strong>DJU BEI</strong> <span class="rune">ᛞᛄᚢ ᛒᛖᛁ</span> repeated (p42 and p70); the second copy ends the unsolved text.</td><td>6-rune exact repeat; any 6-rune repeat in a random text this long: 0.14 expected (14% chance of one). Rarer only with conditions chosen after seeing it (two whole words with the same break, end of the text)</td><td class="sig">p ≈ 0.14 (unconditioned)</td></tr>
+          <tr><td class="n">11</td><td><strong>Runes carry no trace of word structure.</strong> Which runes a word contains says nothing about its length or position; first runes are not special. The solved pages keep this link strongly (plaintext and ciphertext), so the cipher does not restart or reuse key state per word.</td><td>Rune × word length χ² z +1.0 (first runes +0.2, last −0.3) vs solved LP ciphertext +15, plaintext +13</td><td class="sig">absence; solved pages z 13–24</td></tr>
+          <tr><td class="n">10</td><td><strong>No persistence between consecutive clause lengths.</strong> If real, clause order is scrambled too, not only word order within clauses.</td><td>Lag-1 −0.10 (shuffle sd 0.07) vs Blake +0.16, solved LP +0.30 (77 clauses, noisy)</td><td class="sig">≈ 3.6σ vs Blake</td></tr>
         </tbody>
       </table></div>
     </div>
@@ -123,6 +124,14 @@ footer { border-top: 1px solid var(--line); padding-top: 18px; font-size: 14px; 
         <tr><td><strong>Running-key cribs</strong> (order-free, Blake/LP/signed-message phrases)</td><td>Chance (Fisher p 0.96).</td></tr>
         <tr><td><strong>Fixed word rearrangements within clauses</strong> (reverse, rail fence, columnar, riffles, sorting)</td><td>None restores English word-length order.</td></tr>
         <tr><td><strong>Per-word 5-cycle shift or Beaufort key</strong></td><td>Rejected only if the plaintext's long words are mostly in a Blake/LP vocabulary (dictionary grind finds 0.01 extra matches per word; the method gives 0.45–0.55 on known text). Survives for unusual vocabulary or keyed tables.</td></tr>
+        <tr><td><strong>English running key</strong> (an English text added as key)</td><td>Ruled out by flatness alone: predicts rune χ² ~600–800 at this length, observed 26; also cannot reach the doublet rate (floor 1.3–1.8%).</td></tr>
+        <tr><td><strong>Word lengths taken from a key text</strong> (Blake, solved LP, Agrippa, Genesis, Liber AL, Tao ×2; LP or letter spelling; any offset)</td><td>At shuffled-probe level (best 16–18 of 30 vs 16–20).</td></tr>
+        <tr><td><strong>Other languages</strong> (Latin ×4 books, German, French, Italian, Spanish, Welsh, Finnish, Swedish, Icelandic, Esperanto)</td><td>None fits: closest length mix is English letter by letter (TV 0.06); Latin far (TV 0.20–0.22, words ~1 rune longer); every language has long clause-final words.</td></tr>
+        <tr><td><strong>Doublets mapped onto LP1's EA positions</strong> (LP1 cycled, letters stretched ×1–8 with EA once, any rotation, either direction, any affine stretch)</td><td>At random-EA level for plaintext and ciphertext EAs.</td></tr>
+        <tr><td><strong>One-bug PRNGs</strong> (MT19937, Blum Blum Shub; reroll once, off-by-one step, signed modulo, folded 5-bit no-repeat, block-reset no-repeat)</td><td>None gives 0.66% with flat output and memoryless doublets (0.12%, 3.45%, 1.77%; 0.6% not flat; 0.7% periodic).</td></tr>
+        <tr><td><strong>Elliptic-curve readings</strong> (rune pairs over F<sub>29</sub>; word, clause, paragraph GP sums and base-60 block as points over F<sub>p</sub>; block as secp256k1 / P-256 / 25519 data)</td><td>All 3,306 searches at chance; 0 of 4 (X, Y) points on either curve.</td></tr>
+        <tr><td><strong>Local organisation</strong> (clauses sorted by length or GP sum, runes sorted in words, local rune bias per section/page/paragraph/line/clause, per-page periods 2–40 raw and autokey-removed)</td><td>All at the dispersion null. Caveat: the per-page scan does not recover the known period 13 of pages 69–70, so short cross-page structure can hide.</td></tr>
+        <tr><td><strong>Per-clause mix of short and long words</strong></td><td>English-like, but English itself is near random at this size: uninformative.</td></tr>
         <tr><td><strong>Within- vs across-clause word reordering</strong></td><td>Inconclusive: clause makeup 1.12, between random (1.00) and Blake-like (~1.25).</td></tr>
         <tr><td><strong>Reversed repeats</strong> (a b c d later as d c b a), reversed isomorphs, palindromes</td><td>At or below chance: 114 reversed 4-rune repeats vs 128 ± 11, 2 of 5 runes vs 4.3, none longer.</td></tr>
         <tr><td><strong>Verbatim quotation</strong> of Blake's Marriage of Heaven and Hell, solved LP or signed messages</td><td>Word-length windows at chance.</td></tr>
@@ -135,6 +144,7 @@ footer { border-top: 1px solid var(--line); padding-top: 18px; font-size: 14px; 
     <ul>
       <li>Four apostrophe words shaped like contractions (3+1 and 2+1) and nine quote marks, all omitted by the transcription.</li>
       <li>The 5-dot figure: one point set on pages 24 and 40 (unsolved, flipped top to bottom) and 73 (Parable, flipped left to right).</li>
+      <li>Folder pages 40–55 (transcription 55–70, the last 15 rune pages) hold 3,316 runes; with no pairs across pages that is 3,301 adjacent pairs. The only one of 4,620 page-range/count combinations equal to 3301; striking only if that range was chosen in advance.</li>
       <li>The base-60 block on pages 64–66: 256 bytes, every value 0–255; no RSA structure with Cicada's keys.</li>
       <li>The 31 unsolved clauses with prime ciphertext sums are listed in <span class="mono">results/prime_partitions.txt</span>.</li>
     </ul>
