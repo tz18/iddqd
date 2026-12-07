@@ -1,0 +1,8 @@
+LM: 1043974 training runes; held-out Blake -2.64 bits/rune (uniform 4.86)
+records (centre u, pairs): [(11, 10), (61, 25), (111, 25), (161, 25), (211, 25), (261, 25)]
+A1 centre-out (c, c-1, c+1, ...)     u61: z -0.7 (shuffles >= real 80%; planted median +3.1) | u111: z -0.6 (shuffles >= real 65%; planted median +3.2) | u161: z +1.4 (shuffles >= real 15%; planted median +1.0) | u211: z -0.5 (shuffles >= real 65%; planted median +1.8) | u261: z -0.8 (shuffles >= real 90%; planted median +2.9) || combined z -0.6; planted median z +2.8, 70% >2
+  best A1 decode u61 (centre-out order): A-L-S-H-O-O-T-NG-TH-Y-C-O-L-D-D-I-U-I-D-E-T-W-O-S-H-A-NG-NG-A-T-M-Y-R-IA-D-S-O-F-U-R-TH-E-R-N-O-U-E-R-TH-E-S
+  best A1 decode u111 (centre-out order): R-O-M-H-I-S-S-O-N-S-O-F-S-T-R-O-Y-D-E-G-R-E-E-A-T-W-I-L-L-C-O-N-T-R-A-Y-S-I-N-W-H-E-TH-E-R-U-I-L-L-A-C
+  best A1 decode u161 (centre-out order): R-O-M-E-D-R-A-W-Y-E-R-S-F-A-L-L-O-N-E-A-N-O-P-I-T-Y-S-O-N-S-M-I-L-Y-D-I-D-N-O-T-T-O-M-R-S-C-O-F-E-T-E
+  best A1 decode u211 (centre-out order): O-R-D-I-D-I-N-F-E-C-T-I-T-S-A-U-A-G-A-B-O-U-R-NG-T-O-H-I-S-T-O-R-E-P-R-E-S-S-NG-S-O-N-E-R-T-O-F-M-Y-H-A
+  best A1 decode u261 (centre-out order): R-O-W-N-N-I-G-H-H-E-P-O-U-R-E-F-E-R-R-O-R-S-TH-E-Y-N-O-T-TH-I-N-C-L-O-U-D-D-A-R-C-S-E-C-R-E-T-S-T-I-L-L
