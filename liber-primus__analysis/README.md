@@ -581,3 +581,11 @@ Full table: results/godel_words.tsv (2,928 unsolved words). 13 properties vs run
 kept): all within chance. Largest two, rechecked with 1,000 shuffles: G1−1 prime 216 vs 201 (P .15); '3301' in G1's digits
 14 vs 9.2 (P .08); both P ≈ 1 after 13 checks. Anagram pairs 134 vs 126. Clause numbers: 'mod 29 == 0' and '3301 in digits'
 are frequent only because the numbers are huge / contain the base 29 — trivial. Solved control differs (English structure).
+
+### doublet_shuffle_theory.py — "one shuffle per doublet" theory
+Theory: word with an internal doublet -> its runes shuffled once; doublet between words -> clause word order shuffled once.
+Simulated on uniform random runes in the exact unsolved layout (2,000 reps, both step orders):
+in-word 1.75% simulated vs 0.63% observed; between words 1.85–2.10% vs 0.81% (both P < 1/2000); across clause boundaries
+(untouched by the procedure) 3.5% vs 0.64% (1/157, P .03), across pages 3.4% vs 0/55 (P .16). One shuffle only halves the rate.
+Side effect: clause shuffling would leave most of the English clause-end effect (Blake +1.28 -> +0.95, solved LP +1.38 -> +1.09
+runes); unsolved is −0.08, ~7 sd below the prediction. Rejected as stated.
