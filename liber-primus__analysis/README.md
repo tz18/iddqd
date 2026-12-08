@@ -568,3 +568,9 @@ occurrences + 4,000 commonest Blake words, ≥4 runes) dragged at every offset i
 - **Real U15: z −1.9 … +0.2, at or below its own shuffles on every statistic.** No sign that the linked runs hold this
   vocabulary in order. Model limits: English in LP spelling, Blake/LP vocabulary, words anywhere (separators ignored),
   delay-line relation exactly as reported (lag 28, shift 24, zone [8,36) mod 80), F not special-cased.
+
+### abc_test.py — abc conjecture
+Adjacent words / clauses / lines as (a, b, c = a + b) with GP sums; quality q = log c / log rad(abc), hit = q > 1.
+Null: same units shuffled. Unsolved words: 1 hit (5 + 507 = 512 = 2^9, 507 = 3·13², q 1.046) vs 0.1 shuffled (P .14);
+mean q 0.412 vs 0.410; exact a_i + a_(i+1) = a_(i+2): 7 vs 3.3 (P .07, one of 27 tests). Clauses, lines, solved cipher and
+plaintext: no hits, all at shuffle level. Nothing.
