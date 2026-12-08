@@ -1,0 +1,18 @@
+unsolved: 2928 words; null = runes shuffled across the stream, word lengths kept (20 reps)
+  G1-1 prime                             real     216.0   null    196.9 ±   10.4   z  +1.8   P(null >= real) 0.00
+  G1+1 prime                             real     199.0   null    199.6 ±    7.0   z  -0.1   P(null >= real) 0.70
+  G1 digits contain 3301                 real      14.0   null      8.8 ±    2.1   z  +2.5   P(null >= real) 0.00
+  G1 digits contain 1033                 real       8.0   null     11.6 ±    3.9   z  -0.9   P(null >= real) 0.90
+  G2-1 prime                             real      89.0   null     91.9 ±    9.0   z  -0.3   P(null >= real) 0.50
+  G2+1 prime                             real      49.0   null     49.3 ±    5.3   z  -0.1   P(null >= real) 0.60
+  G2 digits contain 3301                 real      30.0   null     37.5 ±    6.8   z  -1.1   P(null >= real) 0.95
+  G2 digits contain 1033                 real      47.0   null     39.0 ±    7.9   z  +1.0   P(null >= real) 0.10
+  G1 mod 29 chi2                         real      23.8   null     27.3 ±    6.4   z  -0.5   P(null >= real) 0.55
+  G1 == 0 mod 3301                       real       0.0   null      0.0 ±    0.0   z  +0.0   P(null >= real) 1.00
+  G2 mod 29 chi2                         real     319.3   null    318.9 ±   17.4   z  +0.0   P(null >= real) 0.45
+  G2 == 0 mod 3301                       real       0.0   null      0.0 ±    0.0   z  +0.0   P(null >= real) 1.00
+  anagram pairs (same PI, diff order)    real     134.0   null    126.1 ±   12.5   z  +0.6   P(null >= real) 0.20
+solved cipher: 743 words: G1-1 prime 55, G1+1 prime 37, G1 digits contain 3301 1, G1 digits contain 1033 0, G2-1 prime 18, G2+1 prime 13, G2 digits contain 3301 5, G2 digits contain 1033 5, G1 mod 29 chi2 122, G1 == 0 mod 3301 0, G2 mod 29 chi2 188, G2 == 0 mod 3301 0, anagram pairs (same PI, diff order) 9
+solved plaintext: 743 words: G1-1 prime 104, G1+1 prime 41, G1 digits contain 3301 3, G1 digits contain 1033 0, G2-1 prime 27, G2+1 prime 19, G2 digits contain 3301 8, G2 digits contain 1033 5, G1 mod 29 chi2 240, G1 == 0 mod 3301 0, G2 mod 29 chi2 332, G2 == 0 mod 3301 0, anagram pairs (same PI, diff order) 6
+clause Goedel numbers (212 clauses, exponents = word GP sums): {'mod 29 == 0': 118, 'mod 3301 == 0': 0, 'digits contain 3301': 65}
+table written: results/godel_words.tsv

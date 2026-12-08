@@ -574,3 +574,10 @@ Adjacent words / clauses / lines as (a, b, c = a + b) with GP sums; quality q = 
 Null: same units shuffled. Unsolved words: 1 hit (5 + 507 = 512 = 2^9, 507 = 3·13², q 1.046) vs 0.1 shuffled (P .14);
 mean q 0.412 vs 0.410; exact a_i + a_(i+1) = a_(i+2): 7 vs 3.3 (P .07, one of 27 tests). Clauses, lines, solved cipher and
 plaintext: no hits, all at shuffle level. Nothing.
+
+### godel_numbers.py / godel_followup.py — Goedel numbers of words
+G1 = prod p_k^(index+1), G2 = prod p_k^GP, PI = prod GP (anagram signature); clause numbers with word GP sums as exponents.
+Full table: results/godel_words.tsv (2,928 unsolved words). 13 properties vs runes shuffled across the stream (word lengths
+kept): all within chance. Largest two, rechecked with 1,000 shuffles: G1−1 prime 216 vs 201 (P .15); '3301' in G1's digits
+14 vs 9.2 (P .08); both P ≈ 1 after 13 checks. Anagram pairs 134 vs 126. Clause numbers: 'mod 29 == 0' and '3301 in digits'
+are frequent only because the numbers are huge / contain the base 29 — trivial. Solved control differs (English structure).
