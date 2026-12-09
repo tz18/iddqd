@@ -589,3 +589,9 @@ in-word 1.75% simulated vs 0.63% observed; between words 1.85–2.10% vs 0.81% (
 (untouched by the procedure) 3.5% vs 0.64% (1/157, P .03), across pages 3.4% vs 0/55 (P .16). One shuffle only halves the rate.
 Side effect: clause shuffling would leave most of the English clause-end effect (Blake +1.28 -> +0.95, solved LP +1.38 -> +1.09
 runes); unsolved is −0.08, ~7 sd below the prediction. Rejected as stated.
+
+### ed448_points.py — Ed448 / Curve448 ('Goldilocks') point membership
+Base point sanity check passes. 256-byte block: 1 valid RFC 8032 57-byte encoding in 200 offsets (chance ~0.8; offset 128),
+aligned 56-byte y / u checks 1–3 of 4 (chance 2), (X, Y) pairs 0/2. Unsolved runes as 92-rune base-29 integers (140 chunks
+per alignment): Ed448 y valid mean 70.7 / Curve448 u 70.1 vs 70 expected; best of 184 alignment x curve choices 88/140
+(P .001 single, ~.27 corrected). Chance.

@@ -1,0 +1,17 @@
+sanity: RFC 8032 base point on Ed448: True | y-test says valid: True
+
+(1) 256-byte base-60 block (pages 64-66)
+  as written: RFC 8032 57-byte encodings valid at 1 of 200 offsets (chance ~0.8) [128]
+   little-endian 56-byte chunks: aligned (4 chunks) Ed448 y valid 2/4, Curve448 u on curve 1/4 (chance 2 each); all 201 offsets: y 94, u 105 (chance ~100; overlapping, not independent)
+   big   -endian 56-byte chunks: aligned (4 chunks) Ed448 y valid 2/4, Curve448 u on curve 1/4 (chance 2 each); all 201 offsets: y 99, u 109 (chance ~100; overlapping, not independent)
+   (X, Y) pairs of 56-byte coordinates on Ed448: 0/2 (chance ~2^-448)
+  reversed: RFC 8032 57-byte encodings valid at 0 of 200 offsets (chance ~0.8) []
+   little-endian 56-byte chunks: aligned (4 chunks) Ed448 y valid 1/4, Curve448 u on curve 3/4 (chance 2 each); all 201 offsets: y 99, u 109 (chance ~100; overlapping, not independent)
+   big   -endian 56-byte chunks: aligned (4 chunks) Ed448 y valid 1/4, Curve448 u on curve 1/4 (chance 2 each); all 201 offsets: y 94, u 105 (chance ~100; overlapping, not independent)
+   (X, Y) pairs of 56-byte coordinates on Ed448: 0/2 (chance ~2^-448)
+
+(2) unsolved rune stream (12956 runes) as base-29 integers of 92 runes
+  first rune most significant: 140 chunks per alignment; Ed448 y valid: mean 70.7 (chance 70.0), range 61-88; Curve448 u on curve: mean 70.1, range 55-86
+    best alignment: 88/140, one-sided P 0.001 for a single alignment (best of 184 alignment x curve choices; ~0.27 after correction)
+  first rune least significant: 140 chunks per alignment; Ed448 y valid: mean 70.6 (chance 70.0), range 59-85; Curve448 u on curve: mean 69.9, range 54-83
+    best alignment: 85/140, one-sided P 0.007 for a single alignment (best of 184 alignment x curve choices; ~1.00 after correction)
