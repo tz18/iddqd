@@ -1,0 +1,114 @@
+unsolved: 2928 words, 1124 of them >= 5 runes; total pairs 5 apart: 2073; repeats: 102 (expected 71.5)
+
+BUCKETED  (words by number of gap-5 repeats)
+  repeats  words  expected
+        0   1033    1055.6
+        1     82      65.4
+        2      7       2.9
+        3      2       0.1
+
+UNBUCKETED  (word length x repeats; observed / expected)
+  len words pairs        rep=0        rep=1        rep=2        rep=3
+    5   318     0   318/ 318.0     0/   0.0     0/   0.0     0/   0.0
+    6   252   252   244/ 243.3     8/   8.7     0/   0.0     0/   0.0
+    7   214   428   196/ 199.5    17/  14.2     1/   0.3     0/   0.0
+    8   159   477   141/ 143.1    15/  15.3     2/   0.5     1/   0.0
+    9    77   308    62/  66.9    15/   9.6     0/   0.5     0/   0.0
+   10    51   255    35/  42.8    12/   7.6     3/   0.5     1/   0.0
+   11    28   168    22/  22.7     6/   4.9     0/   0.4     0/   0.0
+   12    18   126    13/  14.1     4/   3.5     1/   0.4     0/   0.0
+   13     4    32     1/   3.0     3/   0.9     0/   0.1     0/   0.0
+   14     3    27     1/   2.2     2/   0.7     0/   0.1     0/   0.0
+
+words with a gap-5 repeat (page, word#, runes, repeated rune @ positions):
+  p16 w821 L8: S-OE-R-U-W-S-L-IA   S@0/5
+  p16 w852 L10: J-F-I-N-IA-C-Y-EA-I-IA   IA@4/9
+  p16 w857 L9: D-C-L-EA-S-X-C-G-IA   C@1/6
+  p17 w885 L7: B-EO-L-D-H-B-M   B@0/5
+  p17 w902 L9: P-T-F-H-R-D-E-F-T   F@2/7
+  p17 w908 L6: EA-X-D-W-H-EA   EA@0/5
+  p17 w912 L8: R-I-G-TH-EA-E-T-G   G@2/7
+  p18 w924 L7: Y-N-A-G-EO-NG-N   N@1/6
+  p19 w1015 L7: AE-EO-G-N-AE-S-EO   EO@1/6
+  p20 w1053 L8: TH-Y-EO-TH-J-TH-R-U   TH@0/5
+  p20 w1069 L10: U-B-G-NG-OE-U-NG-S-U-C   U@0/5
+  p21 w1087 L10: W-I-IA-S-P-L-TH-A-S-J   S@3/8
+  p23 w1202 L7: A-O-J-IA-U-A-X   A@0/5
+  p24 w1235 L11: OE-H-F-TH-X-J-OE-S-TH-Y-TH   TH@3/8
+  p24 w1274 L12: A-S-IA-TH-S-TH-S-F-M-G-D-EA   S@1/6
+  p24 w1275 L8: NG-P-O-A-Y-NG-P-S   NG@0/5, P@1/6
+  p24 w1281 L10: W-IA-EA-R-AE-W-IA-D-A-TH   W@0/5, IA@1/6
+  p25 w1314 L7: U-W-NG-H-AE-U-P   U@0/5
+  p25 w1344 L9: F-R-C-B-U-J-R-AE-NG   R@1/6
+  p26 w1353 L6: N-F-M-U-G-N   N@0/5
+  p26 w1355 L9: NG-Y-X-S-A-OE-R-X-C   X@2/7
+  p26 w1369 L11: AE-EO-F-TH-C-L-O-X-L-O-L   L@5/10
+  p26 w1395 L13: EO-P-S-U-L-A-P-U-C-E-F-D-X   P@1/6
+  p27 w1412 L9: J-I-P-H-F-X-NG-P-N   P@2/7
+  p28 w1502 L7: F-Y-D-EA-EO-F-AE   F@0/5
+  p28 w1509 L6: TH-R-AE-B-L-TH   TH@0/5
+  p28 w1512 L9: OE-E-B-J-R-J-E-I-P   E@1/6
+  p28 w1518 L14: B-G-D-X-M-B-X-C-NG-TH-Y-D-AE-EA   B@0/5
+  p31 w1625 L13: E-D-A-AE-T-O-EA-E-EA-X-C-EA-T   EA@6/11
+  p31 w1633 L6: NG-W-S-R-I-NG   NG@0/5
+  p31 w1657 L8: J-G-X-O-TH-J-C-Y   J@0/5
+  p31 w1666 L12: C-B-U-OE-C-B-L-N-OE-NG-X-O   OE@3/8
+  p31 w1680 L8: Y-G-F-NG-IA-P-G-B   G@1/6
+  p31 w1682 L6: OE-N-W-IA-P-OE   OE@0/5
+  p32 w1748 L7: OE-A-Y-I-EA-J-A   A@1/6
+  p33 w1759 L7: G-A-H-EA-L-G-O   G@0/5
+  p33 w1770 L9: EA-D-EO-X-C-EA-O-OE-E   EA@0/5
+  p33 w1811 L9: U-E-NG-EA-C-D-P-O-EA   EA@3/8
+  p35 w1916 L8: O-S-T-M-R-Y-S-X   S@1/6
+  p35 w1917 L6: I-J-L-NG-L-I   I@0/5
+  p35 w1939 L7: E-X-TH-M-A-S-X   X@1/6
+  p36 w1984 L7: AE-T-E-U-NG-AE-IA   AE@0/5
+  p37 w2003 L7: X-J-C-H-J-R-J   J@1/6
+  p37 w2012 L12: W-B-M-R-N-M-H-M-I-N-A-D   M@2/7, N@4/9
+  p38 w2063 L7: A-TH-J-R-J-N-TH   TH@1/6
+  p40 w2145 L14: EA-I-IA-TH-NG-N-E-N-F-O-M-E-Y-A   E@6/11
+  p40 w2148 L10: EA-L-U-N-TH-P-S-U-P-R   U@2/7
+  p40 w2152 L9: O-S-OE-A-R-M-TH-OE-P   OE@2/7
+  p41 w2197 L8: EA-Y-P-OE-TH-S-Y-P   Y@1/6, P@2/7
+  p41 w2231 L7: M-IA-M-U-A-M-NG   M@0/5
+  p42 w2250 L12: L-S-O-A-AE-H-L-E-EO-I-M-L   L@6/11
+  p42 w2260 L7: B-G-Y-M-EA-B-AE   B@0/5
+  p42 w2292 L10: N-A-EA-O-A-N-A-TH-G-O   N@0/5, A@1/6
+  p43 w2304 L7: T-D-X-Y-E-R-D   D@1/6
+  p43 w2337 L10: OE-M-B-I-NG-T-A-U-I-TH   I@3/8
+  p44 w2372 L11: P-OE-A-OE-D-G-OE-Y-X-G-L   OE@1/6
+  p44 w2407 L7: D-C-A-E-D-F-C   C@1/6
+  p46 w2504 L8: B-H-O-H-I-G-H-C   H@1/6
+  p49 w2645 L9: N-U-X-AE-M-T-D-T-AE   AE@3/8
+  p50 w2708 L11: OE-AE-G-J-NG-IA-N-M-Y-OE-IA   IA@5/10
+  p51 w2759 L10: P-OE-J-A-NG-P-TH-P-A-NG   P@0/5, A@3/8, NG@4/9
+  p51 w2794 L8: I-B-NG-P-N-I-R-G   I@0/5
+  p52 w2806 L10: A-I-J-S-R-A-T-S-NG-T   A@0/5
+  p52 w2819 L9: N-O-TH-C-TH-N-M-O-E   N@0/5
+  p53 w2867 L11: N-P-C-H-R-Y-W-L-X-R-B   R@4/9
+  p53 w2887 L9: H-T-NG-H-A-G-O-NG-AE   NG@2/7
+  p53 w2891 L12: NG-N-C-S-N-D-EO-N-S-I-C-IA   S@3/8
+  p54 w2950 L10: U-P-S-TH-I-C-P-S-I-W   P@1/6, S@2/7
+  p56 w3018 L6: S-Y-M-D-Y-S   S@0/5
+  p56 w3032 L9: AE-A-F-O-Y-IA-A-N-H   A@1/6
+  p56 w3037 L10: X-T-OE-U-O-OE-TH-P-S-O   O@4/9
+  p57 w3099 L10: F-IA-A-IA-E-AE-D-J-U-E   E@4/9
+  p57 w3116 L9: S-R-F-D-NG-H-E-J-D   D@3/8
+  p58 w3146 L10: U-I-O-J-O-EO-OE-J-D-O   O@4/9
+  p58 w3152 L8: EA-H-IA-R-EA-EA-X-S   EA@0/5
+  p58 w3156 L10: B-IA-D-EA-AE-B-EA-C-X-F   B@0/5
+  p59 w3210 L8: TH-L-E-S-E-OE-AE-E   E@2/7
+  p59 w3239 L7: J-R-C-E-T-J-G   J@0/5
+  p59 w3242 L9: Y-E-A-S-OE-EO-U-A-IA   A@2/7
+  p60 w3254 L8: U-I-TH-J-N-F-R-TH   TH@2/7
+  p60 w3288 L8: B-Y-S-Y-F-D-Y-NG   Y@1/6
+  p61 w3353 L8: IA-TH-N-F-P-OE-IA-N   N@2/7
+  p62 w3374 L10: F-U-X-S-X-I-TH-AE-S-M   S@3/8
+  p62 w3382 L11: IA-Y-E-O-E-IA-G-AE-F-N-W   IA@0/5
+  p62 w3395 L8: B-N-F-A-S-G-B-F   F@2/7
+  p66 w4004 L8: S-D-NG-G-L-S-D-NG   S@0/5, D@1/6, NG@2/7
+  p67 w4030 L6: S-O-EA-C-E-S   S@0/5
+  p67 w4034 L13: P-C-EO-U-T-C-IA-EO-NG-N-U-H-TH   EO@2/7
+  p68 w4089 L10: U-NG-J-EO-G-F-NG-R-I-TH   NG@1/6
+  p69 w4130 L8: M-O-P-Y-D-IA-L-P   P@2/7
+  p70 w4173 L7: E-S-EO-TH-TH-E-S   E@0/5, S@1/6

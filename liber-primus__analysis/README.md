@@ -595,3 +595,9 @@ Base point sanity check passes. 256-byte block: 1 valid RFC 8032 57-byte encodin
 aligned 56-byte y / u checks 1–3 of 4 (chance 2), (X, Y) pairs 0/2. Unsolved runes as 92-rune base-29 integers (140 chunks
 per alignment): Ed448 y valid mean 70.7 / Curve448 u 70.1 vs 70 expected; best of 184 alignment x curve choices 88/140
 (P .001 single, ~.27 corrected). Chance.
+
+## repeats_gap5.py (results/repeats_gap5.txt)
+Table view of the 5-lets (see within_word_lags.py above): 1,124 unsolved words of >= 5 runes, 2,073 pairs 5 apart,
+102 repeats vs 71.5 expected. Bucketed: 0/1/2/3 repeats = 1033/82/7/2 words vs 1055.6/65.4/2.9/0.1 expected; per word
+length and the full list of words with a repeat in the results file. (Counts differ slightly from within_word_lags.py,
+104/2105, which used a different word grouping.)
