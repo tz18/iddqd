@@ -601,3 +601,10 @@ Table view of the 5-lets (see within_word_lags.py above): 1,124 unsolved words o
 102 repeats vs 71.5 expected. Bucketed: 0/1/2/3 repeats = 1033/82/7/2 words vs 1055.6/65.4/2.9/0.1 expected; per word
 length and the full list of words with a repeat in the results file. (Counts differ slightly from within_word_lags.py,
 104/2105, which used a different word grouping.)
+
+## word_restart_keys.py (results/word_restart_keys.txt, results/word_restart_keys_fskip.txt)
+Per-word restarting keys on the 806 unsolved words of >= 6 runes: 3,3,0,1 repeated; the page-30 square sequence
+prime(F(n)+1); its 3301-minus form; the Fibonacci primes. Vigenere c-k, c+k and Beaufort k-c, with and without the
+solved-page F rule. Full-word matches against 17,145 dictionary words (Blake, solved LP, Agrippa, Genesis, Liber AL, Tao;
+both spellings): 0 in all 24 runs (random keys: ~0.01). Positive control: the same keys on 806 planted Blake words
+recover 806/806.
