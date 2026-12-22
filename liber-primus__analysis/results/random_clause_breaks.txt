@@ -1,0 +1,37 @@
+unsolved: 2928 words, 167 clause breaks (168 clauses); 205 of 2927 word gaps are line/page ends
+
+null A: breaks anywhere (1,000 layouts)
+  statistic                                     real null mean      sd      z  P(>=)  P(<=)
+  clause length (words): variance            272.447   283.143  44.037   -0.2  0.567  0.433
+  one-word clauses                             2.000     9.544   2.898   -2.6  1.000  0.002
+  longest clause (words)                     130.000    96.841  20.319   +1.6  0.071  0.932
+  consecutive clause lengths: corr            -0.101    -0.006   0.075   -1.3  0.897  0.103
+  neighbouring clauses same length             7.000     4.935   2.176   +0.9  0.228  0.871
+  clause rune count prime                     39.000    43.791   5.642   -0.8  0.826  0.224
+  clause GP sum prime                         31.000    22.007   4.453   +2.0  0.031  0.980
+  clause GP sum mod 29 chi2                   29.821    28.157   7.721   +0.2  0.377  0.628
+  first word length (clauses >= 4 words)       4.473     4.449   0.192   +0.1  0.441  0.559
+  second word length                           4.815     4.427   0.188   +2.1  0.021  0.979
+  last word length                             4.247     4.418   0.198   -0.9  0.807  0.193
+  last word <= 2 runes share                   0.212     0.192   0.033   +0.6  0.264  0.738
+  rune before break chi2                      23.844    28.050   7.178   -0.6  0.730  0.282
+  rune after break chi2                       32.527    27.396   7.681   +0.7  0.230  0.771
+  breaks at a line end                        34.000    11.830   3.168   +7.0  0.000  1.000
+
+null B: same count per page (1,000 layouts)
+  statistic                                     real null mean      sd      z  P(>=)  P(<=)
+  clause length (words): variance            272.447   253.694  30.407   +0.6  0.251  0.749
+  one-word clauses                             2.000     8.597   2.754   -2.4  0.998  0.006
+  longest clause (words)                     130.000   109.504  19.959   +1.0  0.157  0.851
+  consecutive clause lengths: corr            -0.101    -0.058   0.055   -0.8  0.785  0.215
+  neighbouring clauses same length             7.000     4.579   2.038   +1.2  0.168  0.930
+  clause rune count prime                     39.000    43.038   5.642   -0.7  0.802  0.263
+  clause GP sum prime                         31.000    21.647   4.279   +2.2  0.015  0.990
+  clause GP sum mod 29 chi2                   29.821    27.834   7.346   +0.3  0.348  0.657
+  first word length (clauses >= 4 words)       4.473     4.429   0.187   +0.2  0.409  0.593
+  second word length                           4.815     4.414   0.185   +2.2  0.011  0.989
+  last word length                             4.247     4.386   0.189   -0.7  0.767  0.233
+  last word <= 2 runes share                   0.212     0.194   0.033   +0.6  0.306  0.695
+  rune before break chi2                      23.844    28.183   7.484   -0.6  0.701  0.304
+  rune after break chi2                       32.527    27.976   7.389   +0.6  0.272  0.735
+  breaks at a line end                        34.000    11.665   3.135   +7.1  0.000  1.000

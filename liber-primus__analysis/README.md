@@ -633,3 +633,11 @@ No 5-rune word occurs twice (0 extra copies). English stretches of the same size
 5-rune words 176 times on average (minimum 80 in 200 stretches); all words >= 3 runes: unsolved 16 extra copies vs Blake
 ~1,149 (min 951). So any scheme mapping the same plaintext word to the same ciphertext word - a key restarting on every
 word with a fixed key (whatever its values), a per-word transform, a fixed codebook - is excluded for English-like plaintext.
+
+## random_clause_breaks.py (results/random_clause_breaks.txt)
+Same runes and word breaks, the 167 clause breaks moved to random word gaps (anywhere / same count per page; 1,000 layouts).
+Real differs in: breaks at line ends 34 vs 11.8 (z +7; inside paragraphs 19 of 146 line-end gaps vs 7.7 expected, P 4e-4;
+the solved pages do the same, 12 vs 5.6, P .01 - a layout habit of the book); one-word clauses 2 vs 9.5 (P .002; sentences
+are rarely one word); second word long 4.82 vs 4.43 (P .01-.02, the known clause-position effect); clause GP sum prime 31 vs
+22 (P .015-.03). Not different: clause-length spread, longest clause, consecutive-length correlation, prime rune counts,
+GP sum mod 29, first/last word lengths, last word <= 2 runes, runes either side of a break.
