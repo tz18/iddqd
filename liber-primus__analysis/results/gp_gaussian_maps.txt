@@ -1,0 +1,7 @@
+55 unsolved pages, 3316 word fragments (words split at line ends counted per line)
+Moran's I (sigma = 0.5 x line height): mean over pages +0.4414; random-rune null +0.4086 sd 0.0212 -> z +1.5, P(>=) 0.070; pages with P<.05: 3 of 55
+Moran's I (sigma = 1.0 x line height): mean over pages +0.0882; random-rune null +0.0904 sd 0.0077 -> z -0.3, P(>=) 0.613; pages with P<.05: 1 of 55
+Moran's I (sigma = 2.0 x line height): mean over pages +0.0097; random-rune null +0.0150 sd 0.0046 -> z -1.2, P(>=) 0.860; pages with P<.05: 2 of 55
+sum-weighted centroid offset, mean over pages (fraction of page w, h): (-0.0001, +0.0020); null mean (+0.0001, +0.0016) sd (0.0009, 0.0009) -> z (-0.2, +0.5)
+composite (sum field minus flat-sum field, averaged over pages): variance 772.0; random-rune null mean 838.5 sd 34.7 -> z -1.9, P(>=) 0.99
+images: results/gp_gaussian_maps.png, results/gp_gaussian_composite.png

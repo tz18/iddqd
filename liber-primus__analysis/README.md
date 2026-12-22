@@ -647,3 +647,11 @@ LP2 prime-sum clauses (31) vs composite odd-sum clauses (51); odd-only because a
 non-F runes is odd, so primality forces parity. Label permuted within rune-count quartiles (5,000x). Prime-sum clauses are
 shorter (median 25 vs 68 runes, as small numbers are more often prime); length-matched, nothing differs: words, mean and sd
 of word length, first/second/last word, F share, doublets, gap-5 repeats, IoC, page, rune frequencies (all |z| <= 1.2).
+
+## gp_gaussian_maps.py (results/gp_gaussian_maps.txt, gp_gaussian_maps.png, gp_gaussian_composite.png)
+Word GP sums as intensities of 2D Gaussians at each word's pixel position (unsolved pages; words split at line ends
+counted per line). A first null (sums shuffled among positions) gave Moran's I z +10.6 and composite z +37 - an artifact:
+sum tracks word length, and length sets spacing (short words sit close together) and margins (split words leave short
+pieces at line ends). Proper null: same words, positions and lengths, refilled with random runes from the stream (300x).
+Then: Moran's I z +1.5 / −0.3 / −1.2 (sigma 0.5/1/2 line heights), centroid offset z −0.2/+0.5, composite variance z −1.9.
+The composite's blue margins / red centre appear identically with random runes: layout, not content.
