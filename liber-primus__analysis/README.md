@@ -608,3 +608,10 @@ prime(F(n)+1); its 3301-minus form; the Fibonacci primes. Vigenere c-k, c+k and 
 solved-page F rule. Full-word matches against 17,145 dictionary words (Blake, solved LP, Agrippa, Genesis, Liber AL, Tao;
 both spellings): 0 in all 24 runs (random keys: ~0.01). Positive control: the same keys on 806 planted Blake words
 recover 806/806.
+
+## reading_order_doublets.py (results/reading_order_doublets.txt)
+Which adjacencies the cipher treated as neighbours (doublet shortage marks them). Within lines 0.66%; normal line junction
+(end of L -> start of L+1) 4/539 = 0.74% (expected 18.6, P 4e-5); boustrophedon pairings end/end 2.2% (P .07) and
+start/start 2.6% (P .17); control start/end 3.2%; vertically stacked runes 3.48% (chance); page junctions 0/54 (P .15).
+The keystream ran row by row, continuously across line breaks (and, as far as 54 pairs show, across pages); not
+serpentine, not by columns. Forward vs backward cannot be told apart by doublets.
