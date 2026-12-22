@@ -615,3 +615,11 @@ Which adjacencies the cipher treated as neighbours (doublet shortage marks them)
 start/start 2.6% (P .17); control start/end 3.2%; vertically stacked runes 3.48% (chance); page junctions 0/54 (P .15).
 The keystream ran row by row, continuously across line breaks (and, as far as 54 pairs show, across pages); not
 serpentine, not by columns. Forward vs backward cannot be told apart by doublets.
+
+## doublet_to_5let.py (results/doublet_to_5let.txt)
+Could removed doublets have become 5-lets? Simulated repair on random runes in the real layout: a doublet's second rune
+replaced (prob .81) by the rune 5 back with prob a, else a uniform other rune. WORD-BLIND (any position): every +1 in-word
+5-let brings ~+5 across-word 5-lets (a=.3: +16 in-word, +83 across); matching the observed +30 in-word would predict ~+150
+across words vs observed −4.8 ± 19: rejected. WORD-AWARE (copy only from the same word): a ≈ .6 reproduces both (+32.8
+in-word, +1.1 across) with the doublet rates unchanged. So possible only if the repair knew the word boundaries while the
+doublet shortage itself is word-blind.
