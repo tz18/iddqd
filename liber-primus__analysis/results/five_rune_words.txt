@@ -1,0 +1,75 @@
+unsolved: 2928 words, 318 of exactly 5 runes (10.9%)
+statistic                                  real null mean     sd      z  P(>=)  P(<=)
+rune x position chi2                      106.9     110.9   15.3   -0.3  0.582  0.418
+repeats at gap 1                            7.0      43.8    7.1   -5.2  1.000  0.000
+repeats at gap 2                           28.0      32.7    5.7   -0.8  0.800  0.252
+repeats at gap 3                           31.0      22.0    4.5   +2.0  0.036  0.976
+repeats at gap 4                           14.0      11.2    3.2   +0.9  0.238  0.844
+words with any repeat                      78.0      97.1    8.4   -2.3  0.994  0.014
+exact repeated words (extra copies)         0.0       0.0    0.0   +0.0  1.000  1.000
+anagram groups (extra members)              0.0       0.2    0.5   -0.5  1.000  0.796
+first == last                              14.0      11.2    3.2   +0.9  0.238  0.844
+last-first difference chi2                 24.9      28.7    8.0   -0.5  0.652  0.354
+GP sum prime                               81.0      94.5    8.0   -1.7  0.962  0.054
+GP sum mod 29 chi2                         29.5      27.7    7.5   +0.2  0.390  0.610
+
+repeat patterns (isomorph classes) among 5-rune words, real vs null mean:
+  ABCDE:  240  (null  220.9)
+  ABCDB:   17  (null    8.9)
+  ABCDA:   14  (null    9.0)
+  ABCBD:   13  (null    9.0)
+  ABCAD:   12  (null    9.1)
+  ABACD:    8  (null    9.0)
+  ABCDC:    5  (null    8.6)
+  ABBCD:    3  (null    8.8)
+  AABCD:    2  (null    8.4)
+  ABCDD:    1  (null    9.1)
+  ABCAB:    1  (null    0.3)
+  ABCCD:    1  (null    8.6)
+  ABABC:    1  (null    0.4)
+  ABCBB:    0  (null    0.3)
+  AABCB:    0  (null    0.4)
+  ABAAA:    0  (null    0.0)
+  ABCAA:    0  (null    0.3)
+  AABAA:    0  (null    0.0)
+  ABCCC:    0  (null    0.2)
+  ABABA:    0  (null    0.0)
+  ABBCB:    0  (null    0.4)
+  AABCA:    0  (null    0.3)
+  AABCC:    0  (null    0.3)
+  AABAC:    0  (null    0.3)
+  ABAAC:    0  (null    0.3)
+  AABBC:    0  (null    0.3)
+  ABBAC:    0  (null    0.3)
+  AAABB:    0  (null    0.0)
+  ABBCA:    0  (null    0.4)
+  AABBB:    0  (null    0.0)
+  ABCBA:    0  (null    0.3)
+  AABBA:    0  (null    0.0)
+  ABACB:    0  (null    0.4)
+  AAABC:    0  (null    0.3)
+  AAABA:    0  (null    0.0)
+  AAAAB:    0  (null    0.0)
+  ABCAC:    0  (null    0.3)
+  AABAB:    0  (null    0.0)
+  ABCBC:    0  (null    0.4)
+  ABACA:    0  (null    0.3)
+  ABCCB:    0  (null    0.3)
+  ABBBB:    0  (null    0.0)
+  ABACC:    0  (null    0.3)
+  ABBAB:    0  (null    0.0)
+  ABBBA:    0  (null    0.0)
+  ABAAB:    0  (null    0.0)
+  ABBBC:    0  (null    0.3)
+  ABBCC:    0  (null    0.3)
+  ABCCA:    0  (null    0.4)
+  ABABB:    0  (null    0.0)
+
+exactly repeated 5-rune words: none
+
+placement: clause-first word is 5 runes in 18/209 clauses, clause-last in 28/209 (expected 22.7 each); adjacent 5-rune word pairs 33 (expected ~34.5)
+per page: {15: 5, 16: 6, 17: 2, 18: 4, 19: 5, 20: 3, 21: 5, 22: 3, 23: 5, 24: 6, 25: 9, 26: 5, 27: 5, 28: 8, 29: 3, 30: 7, 31: 8, 32: 6, 33: 7, 34: 8, 35: 5, 36: 7, 37: 2, 38: 3, 39: 4, 40: 10, 41: 7, 42: 1, 43: 16, 44: 4, 45: 8, 46: 5, 47: 5, 48: 6, 49: 8, 50: 4, 51: 10, 52: 4, 53: 6, 54: 10, 55: 9, 56: 9, 57: 6, 58: 3, 59: 5, 60: 6, 61: 7, 62: 3, 63: 9, 64: 1, 66: 2, 67: 9, 68: 5, 69: 9}
+
+solved ciphertext: 56 five-rune words; rune x position chi2 239, repeats at gap 1 3, repeats at gap 2 12, repeats at gap 3 4, repeats at gap 4 0, words with any repeat 18, exact repeated words (extra copies) 16, anagram groups (extra members) 0, first == last 0, last-first difference chi2 77, GP sum prime 24, GP sum mod 29 chi2 60
+
+solved plaintext: 56 five-rune words; rune x position chi2 nan, repeats at gap 1 2, repeats at gap 2 13, repeats at gap 3 2, repeats at gap 4 0, words with any repeat 16, exact repeated words (extra copies) 25, anagram groups (extra members) 0, first == last 0, last-first difference chi2 54, GP sum prime 24, GP sum mod 29 chi2 59

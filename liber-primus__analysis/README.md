@@ -623,3 +623,13 @@ replaced (prob .81) by the rune 5 back with prob a, else a uniform other rune. W
 across words vs observed −4.8 ± 19: rejected. WORD-AWARE (copy only from the same word): a ≈ .6 reproduces both (+32.8
 in-word, +1.1 across) with the doublet rates unchanged. So possible only if the repair knew the word boundaries while the
 doublet shortage itself is word-blind.
+
+## five_rune_words.py (results/five_rune_words.txt)
+The 318 unsolved words of exactly 5 runes vs runes shuffled across the stream (word lengths kept). Doublets inside them
+7 vs 43.8 (the known shortage). Everything else at chance: rune x position chi2 z −0.3; gap 2/3/4 repeats z −0.8/+2.0/+0.9
+(gap 3 = P .036, one of ~12 checks); isomorph classes ABCDB 17 vs 8.9 and ABCDA 14 vs 9.0 are the largest of ~15 patterns;
+first/last runes, GP sums (prime, mod 29), clause-first/last placement, adjacency of 5-rune words: chance.
+No 5-rune word occurs twice (0 extra copies). English stretches of the same size (Blake, 2,928 words, LP spelling) repeat
+5-rune words 176 times on average (minimum 80 in 200 stretches); all words >= 3 runes: unsolved 16 extra copies vs Blake
+~1,149 (min 951). So any scheme mapping the same plaintext word to the same ciphertext word - a key restarting on every
+word with a fixed key (whatever its values), a per-word transform, a fixed codebook - is excluded for English-like plaintext.
