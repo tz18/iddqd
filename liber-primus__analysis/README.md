@@ -641,3 +641,9 @@ the solved pages do the same, 12 vs 5.6, P .01 - a layout habit of the book); on
 are rarely one word); second word long 4.82 vs 4.43 (P .01-.02, the known clause-position effect); clause GP sum prime 31 vs
 22 (P .015-.03). Not different: clause-length spread, longest clause, consecutive-length correlation, prime rune counts,
 GP sum mod 29, first/last word lengths, last word <= 2 runes, runes either side of a break.
+
+## prime_sum_clauses.py (results/prime_sum_clauses.txt)
+LP2 prime-sum clauses (31) vs composite odd-sum clauses (51); odd-only because a GP sum is odd exactly when the count of
+non-F runes is odd, so primality forces parity. Label permuted within rune-count quartiles (5,000x). Prime-sum clauses are
+shorter (median 25 vs 68 runes, as small numbers are more often prime); length-matched, nothing differs: words, mean and sd
+of word length, first/second/last word, F share, doublets, gap-5 repeats, IoC, page, rune frequencies (all |z| <= 1.2).

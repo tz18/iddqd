@@ -1,0 +1,17 @@
+unsolved clauses: 168; prime-sum 31; odd-sum 82 (prime 31, composite 51)
+rune counts: prime median 25 (range 3-226); composite median 68 (range 7-299)
+
+feature       prime composite     diff  perm sd      z P two-sided
+runes        52.710    81.078  -28.369    6.580   -0.1       0.907
+words        11.774    18.137   -6.363    1.472   -0.3       0.772
+mean_wl       4.269     4.393   -0.125    0.172   +0.4       0.704
+sd_wl         1.843     2.159   -0.316    0.162   -0.8       0.424
+first         4.290     4.412   -0.121    0.500   +0.4       0.723
+second        4.966     4.863   +0.103    0.572   +0.3       0.780
+last          3.516     4.196   -0.680    0.424   -1.2       0.250
+F_share       0.039     0.038   +0.001    0.008   -0.1       0.937
+doublets      0.008     0.007   +0.001    0.003   +0.3       0.768
+gap5          0.031     0.054   -0.023    0.033   -1.1       0.358
+IoC           0.825     0.970   -0.144    0.070   -1.1       0.269
+page         41.387    43.843   -2.456    3.409   -0.6       0.541
+runes used chi2 prime vs composite rune frequencies 21.9; permutations mean 26.7 sd 7.1, P(>=) 0.738
