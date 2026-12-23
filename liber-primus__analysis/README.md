@@ -663,3 +663,13 @@ alone cannot give English (transposition keeps the flat frequencies). Test: doub
 grille order (written order 0.66%). All 60 variants: 3.30-3.62%, i.e. the 3.45% of no relation; IoC at periods 1-12 flat
 (1.004-1.005). The random-grille null in the output is skewed (holes falling on the same rune read it twice; mean 10%),
 so the right comparison is 3.45%. The dot grille is not the encryption order, and gives no periodic structure.
+
+## jpeg_provenance.py (results/jpeg_provenance.txt)
+JPEG headers of the 75 page images (images 00-74; the --unsolved and lp_outguessed sets are byte-identical copies).
+Images 17-74 all carry the 'Artifex Software sRGB ICC Profile' (Ghostscript), JFIF 400 dpi (2400x3600 = a 6 x 9 inch
+page), quality-92 tables. Colour (3-component): 17-32, 39-40, 43-44, 49-57, 66, 70-74 (35); grayscale (1-component):
+33-38, 41-42, 45-48, 58-65, 67-69 (23). The grayscale luminance table is identical to the colour one (only the chroma
+table is absent). 10 colour pages have no coloured pixel (18, 21, 22, 26-30, 51, 52), 7 more only ~1,000. Images 00-16
+have no ICC profile and fall in three groups: 0-2 and 13 (quality 100, no dpi), 3, 8, 10-12 (quality 75, no dpi), and
+4-7, 9, 14-16 (quality 92, 400 dpi, the same tables as 17-74). Batches cut across sections (e.g. segment 11 = images
+32-39: 32 and 39 colour, 33-38 gray). Doublet rate colour pages 0.63% vs gray 0.71% (p .56): no difference.
