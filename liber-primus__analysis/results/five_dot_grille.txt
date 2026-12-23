@@ -1,0 +1,65 @@
+written order doublets: 0.66%;  random 5-hole grilles (same box): mean 10.11%, sd 11.74%, min 2.07%
+orientation                      hole order     anchor  doublets (pairs)   z vs random grilles
+as on image 24                   top-to-bottom       1   3.50% ( 31895)    -0.6
+as on image 24                   top-to-bottom       2   3.52% ( 30007)    -0.6
+as on image 24                   top-to-bottom       3   3.56% ( 25279)    -0.6
+as on image 24                   top-to-bottom       4   3.48% ( 31320)    -0.6
+as on image 24                   top-to-bottom       5   3.51% ( 29885)    -0.6
+as on image 24                   left-to-right       1   3.57% ( 31895)    -0.6
+as on image 24                   left-to-right       2   3.44% ( 30007)    -0.6
+as on image 24                   left-to-right       3   3.36% ( 25279)    -0.6
+as on image 24                   left-to-right       4   3.43% ( 31320)    -0.6
+as on image 24                   left-to-right       5   3.41% ( 29885)    -0.6
+as on image 24                   listed order        1   3.50% ( 31895)    -0.6
+as on image 24                   listed order        2   3.52% ( 30007)    -0.6
+as on image 24                   listed order        3   3.56% ( 25279)    -0.6
+as on image 24                   listed order        4   3.48% ( 31320)    -0.6
+as on image 24                   listed order        5   3.51% ( 29885)    -0.6
+flipped top-bottom (image 40)    top-to-bottom       1   3.44% ( 31770)    -0.6
+flipped top-bottom (image 40)    top-to-bottom       2   3.49% ( 29831)    -0.6
+flipped top-bottom (image 40)    top-to-bottom       3   3.59% ( 25096)    -0.6
+flipped top-bottom (image 40)    top-to-bottom       4   3.42% ( 31409)    -0.6
+flipped top-bottom (image 40)    top-to-bottom       5   3.30% ( 29674)    -0.6
+flipped top-bottom (image 40)    left-to-right       1   3.59% ( 31770)    -0.6
+flipped top-bottom (image 40)    left-to-right       2   3.58% ( 29831)    -0.6
+flipped top-bottom (image 40)    left-to-right       3   3.59% ( 25096)    -0.6
+flipped top-bottom (image 40)    left-to-right       4   3.49% ( 31409)    -0.6
+flipped top-bottom (image 40)    left-to-right       5   3.44% ( 29674)    -0.6
+flipped top-bottom (image 40)    listed order        1   3.44% ( 31770)    -0.6
+flipped top-bottom (image 40)    listed order        2   3.49% ( 29831)    -0.6
+flipped top-bottom (image 40)    listed order        3   3.59% ( 25096)    -0.6
+flipped top-bottom (image 40)    listed order        4   3.42% ( 31409)    -0.6
+flipped top-bottom (image 40)    listed order        5   3.30% ( 29674)    -0.6
+flipped left-right (image 73)    top-to-bottom       1   3.53% ( 31778)    -0.6
+flipped left-right (image 73)    top-to-bottom       2   3.41% ( 29876)    -0.6
+flipped left-right (image 73)    top-to-bottom       3   3.52% ( 25097)    -0.6
+flipped left-right (image 73)    top-to-bottom       4   3.46% ( 31467)    -0.6
+flipped left-right (image 73)    top-to-bottom       5   3.55% ( 29562)    -0.6
+flipped left-right (image 73)    left-to-right       1   3.62% ( 31778)    -0.6
+flipped left-right (image 73)    left-to-right       2   3.46% ( 29876)    -0.6
+flipped left-right (image 73)    left-to-right       3   3.53% ( 25097)    -0.6
+flipped left-right (image 73)    left-to-right       4   3.41% ( 31467)    -0.6
+flipped left-right (image 73)    left-to-right       5   3.44% ( 29562)    -0.6
+flipped left-right (image 73)    listed order        1   3.53% ( 31778)    -0.6
+flipped left-right (image 73)    listed order        2   3.41% ( 29876)    -0.6
+flipped left-right (image 73)    listed order        3   3.52% ( 25097)    -0.6
+flipped left-right (image 73)    listed order        4   3.46% ( 31467)    -0.6
+flipped left-right (image 73)    listed order        5   3.55% ( 29562)    -0.6
+both flips                       top-to-bottom       1   3.53% ( 31886)    -0.6
+both flips                       top-to-bottom       2   3.54% ( 30073)    -0.6
+both flips                       top-to-bottom       3   3.51% ( 25259)    -0.6
+both flips                       top-to-bottom       4   3.55% ( 31401)    -0.6
+both flips                       top-to-bottom       5   3.56% ( 29767)    -0.6
+both flips                       left-to-right       1   3.58% ( 31886)    -0.6
+both flips                       left-to-right       2   3.41% ( 30073)    -0.6
+both flips                       left-to-right       3   3.45% ( 25259)    -0.6
+both flips                       left-to-right       4   3.45% ( 31401)    -0.6
+both flips                       left-to-right       5   3.41% ( 29767)    -0.6
+both flips                       listed order        1   3.53% ( 31886)    -0.6
+both flips                       listed order        2   3.54% ( 30073)    -0.6
+both flips                       listed order        3   3.51% ( 25259)    -0.6
+both flips                       listed order        4   3.55% ( 31401)    -0.6
+both flips                       listed order        5   3.56% ( 29767)    -0.6
+
+lowest of 60 grille variants: 3.30% (flipped top-bottom (image 40), top-to-bottom, anchor 5); P(random grille <= it) 0.287
+IoC of grille stream (image-24 orientation, top-to-bottom, anchor 1) at periods 1-12: 1.005, 1.005, 1.005, 1.005, 1.005, 1.004, 1.005, 1.005, 1.005, 1.004, 1.005, 1.004

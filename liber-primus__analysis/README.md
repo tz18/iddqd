@@ -655,3 +655,11 @@ sum tracks word length, and length sets spacing (short words sit close together)
 pieces at line ends). Proper null: same words, positions and lengths, refilled with random runes from the stream (300x).
 Then: Moran's I z +1.5 / −0.3 / −1.2 (sigma 0.5/1/2 line heights), centroid offset z −0.2/+0.5, composite variance z −1.9.
 The composite's blue margins / red centre appear identically with random runes: layout, not content.
+
+## five_dot_grille.py (results/five_dot_grille.txt)
+The 5-dot point set (images 24/40/73) as a sliding grille in pixel space: hole 1 on every unsolved rune, the other holes
+read the nearest rune; 4 orientations x 3 hole orders x 5 anchor holes (the 'listed' order equals top-to-bottom). A grille
+alone cannot give English (transposition keeps the flat frequencies). Test: doublet shortage between runes consecutive in
+grille order (written order 0.66%). All 60 variants: 3.30-3.62%, i.e. the 3.45% of no relation; IoC at periods 1-12 flat
+(1.004-1.005). The random-grille null in the output is skewed (holes falling on the same rune read it twice; mean 10%),
+so the right comparison is 3.45%. The dot grille is not the encryption order, and gives no periodic structure.
