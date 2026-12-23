@@ -673,3 +673,10 @@ table is absent). 10 colour pages have no coloured pixel (18, 21, 22, 26-30, 51,
 have no ICC profile and fall in three groups: 0-2 and 13 (quality 100, no dpi), 3, 8, 10-12 (quality 75, no dpi), and
 4-7, 9, 14-16 (quality 92, 400 dpi, the same tables as 17-74). Batches cut across sections (e.g. segment 11 = images
 32-39: 32 and 39 colour, 33-38 gray). Doublet rate colour pages 0.63% vs gray 0.71% (p .56): no difference.
+
+## page_batch_features.py (results/page_batch_features.txt)
+What separates colour- from grayscale-exported images 17-74. Coloured pixels are the red elements (section-opening
+rune/title, red section-end dot mark, red list numerals, red '3299'). From image 33 on, a page is colour iff it has a red
+element (exceptions: 51, 52, colour with nothing red); every grayscale page has no red element (contact-sheet check).
+Images 17-32 (sections 7-10) are all colour, including 8 with nothing red (18, 21, 22, 26-30). Not by section (sections
+11, 12, 13, 15 are mixed), not by graphics (gray pages carry the same border art as their colour neighbours).
