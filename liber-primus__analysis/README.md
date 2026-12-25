@@ -680,3 +680,10 @@ rune/title, red section-end dot mark, red list numerals, red '3299'). From image
 element (exceptions: 51, 52, colour with nothing red); every grayscale page has no red element (contact-sheet check).
 Images 17-32 (sections 7-10) are all colour, including 8 with nothing red (18, 21, 22, 26-30). Not by section (sections
 11, 12, 13, 15 are mixed), not by graphics (gray pages carry the same border art as their colour neighbours).
+
+## offwhite_stars.py (results/offwhite_stars.txt)
+Artwork artefact, not cipher-related. Off-white (240-254) specks far from ink (>16 px, beyond JPEG ringing). Faint star
+shapes in the source art: a small 4-point sparkle (values 253-254) at the same spot on images 17, 18, 19 (~(1808,793))
+and on 19 at (590,2804); multi-ray starbursts (values ~240-246) around the dragonfly/tree graphics on images 41-43.
+Images 25-30 show the same faint twig halo at the same positions (the tree art reused). Pages 3, 10-12 (quality 75,
+textured backgrounds) are dominated by noise.
