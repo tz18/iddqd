@@ -803,3 +803,13 @@ and 150 degrees; locking to 30 degrees +0.16 (95% +0.14 to +0.19). The source ru
 a 30-degree step matches the page histogram best for two of three recipes (r 0.97; 99% and 92% of block-bootstrap samples), 60
 degrees for the third (0.97 against 0.95), but a 60-degree step cannot give the page's peaks at 30 and 150. 22.5, 36 and 45 fit
 worse. Limits: the 0/90 peaks partly come from the pixel grid; this shows the 12 directions, not which product used them.
+
+## art_oak.py, art_oak_blur.py (results/art_oak.txt, results/art_oak_blur.txt, results/art_oak.png)
+The oak of images 49 (soft) and 72 (outline) is not the tall 'tree' of images 25-30 used in the sections above. Its origin is the photo
+https://commons.wikimedia.org/wiki/File:DeadTree.jpg (R Neil Marshman, CC BY-SA 3.0, uploaded 2005; its silhouette appears in the figure),
+mirrored, not rotated: correlation at 5 px blur 0.88 (72) and 0.92 (49), against 0.63-0.77 for the unmirrored or upside-down photo,
+and the limbs coincide in the overlay. The outline lacks the fine twigs and has a flat-cut foot, so a simplified silhouette came in between;
+whether Cicada made it or took it from clip art is not decided. The trunk mask below the horizon was drawn by hand.
+Both are embedded at 72 dpi (mayflies 154, tall tree and crosses 180), so they came by another route. *No star process in either*: 49 has the
+spectrum of a plain Gaussian blur, sigma 4.6 native px (linear fit R2 0.99; Gaussian controls 0.999, G'MIC controls <= 0.70; assumes
+the 72 silhouette as the unblurred drawing), and the faint marks on 72 end 3 px from its lines, without halo or rays.

@@ -1,0 +1,10 @@
+native size (211, 242)
+page 49                        usable to f=0.108; Gaussian sigma from slope 4.64 px, linear R2 0.992; faint-zone roughness 0.629
+Gaussian sigma 3               usable to f=0.158; Gaussian sigma from slope 2.95 px, linear R2 0.999; faint-zone roughness 1.648
+Gaussian sigma 4               usable to f=0.123; Gaussian sigma from slope 3.93 px, linear R2 0.999; faint-zone roughness 0.849
+Gaussian sigma 5               usable to f=0.103; Gaussian sigma from slope 4.89 px, linear R2 0.999; faint-zone roughness 0.499
+Gaussian sigma 6               usable to f=0.088; Gaussian sigma from slope 5.84 px, linear R2 0.999; faint-zone roughness 0.351
+GMIC star settings             usable to f=0.198; Gaussian sigma from slope 1.16 px, linear R2 0.654; faint-zone roughness 0.762
+GMIC defaults                  usable to f=0.198; Gaussian sigma from slope 0.25 px, linear R2 0.051; faint-zone roughness 1.084
+GMIC very strong               usable to f=0.198; Gaussian sigma from slope 1.00 px, linear R2 0.698; faint-zone roughness 0.355
+GMIC very strong x4            usable to f=0.113; Gaussian sigma from slope 0.00 px, linear R2 0.084; faint-zone roughness 0.871
