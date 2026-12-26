@@ -741,3 +741,9 @@ were not compared numerically.
 Negative. G'MIC smooth (120 random settings), and smooth then unsharp (80), run on the solid ink alone: the best fits reach
 held-out r of 0.01-0.29, no better than simpler models, and 30 degrees is not preferred. The input drawing is unknown, so
 this does not count against the filter, but the halos do not support it either.
+
+## art_star_depth.py (results/art_star_depth.txt)
+Correction to art_greycstoration_match.py, which scored the outline only. Its best fit (3x3 speck 60 levels dark, output rounded)
+has a centre 9 levels deep; the real star is 1 level deep throughout. A 3x3 speck only 1 level below white (254), with the
+output truncated to 8 bits instead of rounded, gives 1 level from centre to tip: overlap 0.77, 92.6% identical pixels, still at
+amplitude 60 and step 30. This is the better account. Truncation is assumed, not shown. Full default settings still fail (0.18).
