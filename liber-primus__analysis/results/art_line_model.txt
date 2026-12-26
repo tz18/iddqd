@@ -1,0 +1,21 @@
+(a) overlap (intersection/union) of model star with the isolated star of image 41
+    best: IoU 0.765  K=6 directions, L=43 px, dot 3 px, start angle 0
+    best with K= 2: IoU 0.400 L=43
+    best with K= 3: IoU 0.480 L=43
+    best with K= 4: IoU 0.426 L=39
+    best with K= 5: IoU 0.456 L=39
+    best with K= 6: IoU 0.765 L=43
+    best with K= 7: IoU 0.451 L=41
+    best with K= 8: IoU 0.462 L=41
+    best with K= 9: IoU 0.443 L=39
+    best with K=10: IoU 0.444 L=43
+    best with K=11: IoU 0.451 L=39
+    best with K=12: IoU 0.500 L=45
+
+(b) correlation of predicted line response with real darkness, off the ink (native px 6-26 from ink >40; value clipped at 40)
+    dragon41L: best r=0.164 (K=2, L=59); best by K: {2: (np.float64(0.164), 59), 3: (np.float64(0.082), 59), 4: (np.float64(0.14), 59), 6: (np.float64(0.093), 59), 8: (np.float64(0.104), 59), 12: (np.float64(0.106), 59)} | plain distance falloff r=0.331
+      mean darkness by distance from ink 1..29: 26.0 11.3 7.2 5.8 4.6 3.9 3.3 3.1 2.8 2.9 3.2 3.3 3.4 3.0 2.8 2.5 2.2 1.8 1.5 1.3 1.0 0.7 0.6 0.5 0.5 0.4 0.4 0.3 0.2
+    tree25: best r=0.195 (K=12, L=31); best by K: {2: (np.float64(0.188), 35), 3: (np.float64(0.165), 31), 4: (np.float64(0.194), 39), 6: (np.float64(0.184), 35), 8: (np.float64(0.193), 31), 12: (np.float64(0.195), 31)} | plain distance falloff r=0.210
+      mean darkness by distance from ink 1..29: 16.0 1.7 0.4 0.2 0.1 0.2 0.5 1.0 1.4 1.4 1.0 0.5 0.2 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+    crossL17: best r=0.264 (K=8, L=11); best by K: {2: (np.float64(0.207), 11), 3: (np.float64(0.225), 15), 4: (np.float64(0.259), 11), 6: (np.float64(0.244), 15), 8: (np.float64(0.264), 11), 12: (np.float64(0.261), 11)} | plain distance falloff r=0.256
+      mean darkness by distance from ink 1..29: 8.7 0.5 0.2 0.1 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0

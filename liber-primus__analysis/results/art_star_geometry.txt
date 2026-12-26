@@ -1,0 +1,52 @@
+isolated star, lower left of 41L: centre (39.0,274.3); ray angles [1, 31, 61, 90, 119, 150, 179, 208, 239, 270, 301, 331]; strongest angular harmonics [np.int64(12), np.int64(24), np.int64(13)]
+     0 deg: length 24, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 1 0
+    30 deg: length 29, width at 3/4 length 2, levels along ray (255-v): 1 1 1 1 1 1 1 1
+    60 deg: length 23, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 1 0
+    90 deg: length 24, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   120 deg: length 23, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   150 deg: length 23, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   180 deg: length 23, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   210 deg: length 13, width at 3/4 length 3, levels along ray (255-v): 1 1 1 0 1 1 1 0
+   240 deg: length 23, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   270 deg: length 23, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   300 deg: length 23, width at 3/4 length 2, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   330 deg: length 13, width at 3/4 length 2, levels along ray (255-v): 1 1 1 0 1 1 1 0
+isolated star, upper right of 41L: centre (203.0,232.7); ray angles [1, 32, 63, 92, 121, 150, 179, 206, 238, 268, 298, 331]; strongest angular harmonics [np.int64(12), np.int64(24), np.int64(13)]
+     0 deg: length 22, width at 3/4 length 2, levels along ray (255-v): 1 1 1 1 1 1 0 0
+    30 deg: length 14, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 1 0
+    60 deg: length 14, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 0 0
+    90 deg: length 23, width at 3/4 length 2, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   120 deg: length 24, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   150 deg: length 23, width at 3/4 length 2, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   180 deg: length 24, width at 3/4 length 2, levels along ray (255-v): 1 1 1 1 1 1 1 0
+   210 deg: length  6, width at 3/4 length 2, levels along ray (255-v): 1 1 1 1 0 0 1 1
+   240 deg: length 22, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 0 0
+   270 deg: length 22, width at 3/4 length 2, levels along ray (255-v): 1 1 1 1 1 1 0 0
+   300 deg: length 22, width at 3/4 length 3, levels along ray (255-v): 1 1 1 1 1 1 0 0
+   330 deg: length 16, width at 3/4 length 1, levels along ray (255-v): 1 1 1 1 0 1 1 0
+
+value histogram in a 50x50 box round each isolated star (255-v: count)
+   lower left {0: 1922, 1: 675, 2: 4}
+   upper right {0: 1943, 1: 605, 2: 2}
+
+share of differing native pixels, lower-left star of 41L (star covers 0.28 of its box)
+  same place on dragon42L 0.0479
+  same place on dragon43L 0.0
+  other star of 41L, 180-degree turn 0.0916
+  other star of 41L, left-right mirror 0.115
+  other star of 41L, top-bottom mirror 0.1008
+  other star of 41L, unturned 0.1083
+
+small marks near the crosses (255-v), native pixels
+   crossL17 box 238 517 size 5 x 7
+      .........
+      .........
+      .......11
+      ..1...111
+      ...1111.1
+      .........
+      .........
+      .........
+      ........1
+      .........
+      .........

@@ -687,3 +687,57 @@ shapes in the source art: a small 4-point sparkle (values 253-254) at the same s
 and on 19 at (590,2804); multi-ray starbursts (values ~240-246) around the dragonfly/tree graphics on images 41-43.
 Images 25-30 show the same faint twig halo at the same positions (the tree art reused). Pages 3, 10-12 (quality 75,
 textured backgrounds) are dominated by noise.
+
+## Which program made the artwork? (art_*.py; summary)
+Artwork forensics only, not cipher-related. **Best supported: the drawings on images 41-43 went through the GREYCstoration /
+G'MIC anisotropic smoothing filter (CImg `blur_anisotropic`), and the crosses on 17-19 probably did too.** The usual way to
+run it in 2013 was as a GIMP plug-in, but the marks do not show the host: G'MIC also runs from the command line and in Krita,
+and digiKam carries the same code with the same default. Strength, by claim:
+- *Strong*: the 'stars' are not brush stamps, lens flares or hand strokes. They are what a filter averaging along straight
+  lines in 6 directions (12 rays, 30 degrees apart, starting at 0) leaves round a faint speck.
+- *Strong among what was tested*: that filter is G'MIC `smooth`. 30 degrees is its documented default angular step.
+- *Inference only*: GIMP as the host. Consistent with the free-software (Ghostscript) export, but nothing in the pixels shows it.
+- *Not tested*: Photoshop, Illustrator, Paint Shop Pro, Corel (not available here). A closed filter with 6 line directions could
+  leave a similar star, so these are not excluded; no public description of one was found in a brief search.
+- *Not explained*: the halos along the ink. No model tried reproduces them, so they are not evidence for any program.
+- *No information*: the drawing step before the filter, and art without these marks (cicada 19, borders 57-72).
+Run art_native_grid.py first; it writes native_art/ (not committed). G'MIC scripts need `gmic` (2.9.4 used).
+
+## art_native_grid.py (results/art_native_grid.txt)
+The art is raster, not vector: Ghostscript enlarged it by nearest neighbour, so steps fall on a regular grid (57-85% of the
+gradient on predicted boundaries, 39-50% by chance). Resolution: dragonflies 154 dpi, tree and crosses 180 dpi, cicada 200 dpi.
+Averaging each cell recovers the native pixels used below. This rules out auto-trace vectors as the *placed* art for these
+drawings; an earlier trace that was then rasterised cannot be excluded.
+
+## art_star_geometry.py (results/art_star_geometry.txt)
+Star of image 41 in native pixels: 12 rays at 0, 30, .. 330 degrees (+-3), arms 23 px, about 3 px wide, a flat 1 level below
+white with a sharp end. Same place on 43: identical pixels; on 42: 4.8% differ (the fitted grid differs slightly). The small
+mark near the crosses is too faint (1 level, partly rounded away) to characterise.
+
+## art_line_model.py, art_halo_model.py (results/*.txt)
+Generic line filter with K directions against the star: K = 6 overlaps 0.77 (intersection/union), every other K <= 0.50. Rays
+round the isolated dots of the cross (image 17) also sit at multiples of 30 degrees (modulation 0.58; other spacings <= 0.23), so
+it had the same kind of filtering, with arms about half as long. Tree tips (25) show no 30-degree preference (0.06). Halos: line
+and difference-of-Gaussian models reach held-out r of only 0.2-0.5, and directions do not help consistently.
+
+## art_filter_sweep.py (results/art_filter_sweep.txt)
+440 G'MIC GUI filters at their defaults plus 45 sketch/charcoal runs (G'MIC, ImageMagick) on a card with a dark and a faint dot.
+Only 'Smooth [Anisotropic]' gives a strong 12-fold star (faint dot: 12-fold share 0.60, 1 level deep). Limits: only 242 of the
+440 gave a usable same-size image (the menu list is newer than the 2.9.4 binary; some need other input), and defaults only.
+
+## art_greycstoration_match.py, art_star_figure.py (results/art_greycstoration_match.txt, results/art_star_match.png)
+Real G'MIC output against the star. A 3x3 dot, amplitude 60 (default), step 30 (default) and edge protection turned down (0.1,
+anisotropy ~0) overlaps 0.83, differing mostly by single edge pixels. Refitting at other steps (15-90 degrees) gives at most
+0.49. With default edge protection (0.7) the overlap is only 0.18, so either the settings were changed or a G'MIC effect
+that calls the filter this way was used. (G'MIC 'Pencil' is not it: it leaves no star on a test dot.)
+
+## art_gimp_sparkle_match.py (results/art_gimp_sparkle_match.txt)
+Rival: GIMP's Sparkle with 'Inverse' and 6 points also gives 12 rays, overlap up to 0.61 with a freely chosen threshold, but
+its rays are 48-255 levels deep against 1. Less good; possible only if blended at very low opacity. Other GIMP filters tried
+(photocopy, cartoon, softglow, oilify, neon, DoG, unsharp, motion blur) give no star. GIMPressionist and stock star brushes
+were not compared numerically.
+
+## art_greycstoration_halo.py (results/art_greycstoration_halo.txt)
+Negative. G'MIC smooth (120 random settings), and smooth then unsharp (80), run on the solid ink alone: the best fits reach
+held-out r of 0.01-0.29, no better than simpler models, and 30 degrees is not preferred. The input drawing is unknown, so
+this does not count against the filter, but the halos do not support it either.

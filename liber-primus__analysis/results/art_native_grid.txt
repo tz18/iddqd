@@ -1,0 +1,11 @@
+energy = share of gradient on predicted cell boundaries; chance = share of positions that are boundaries
+dragon41L  x: s=2.5928 (154.3 dpi) energy 0.60 chance 0.39 | y: s=2.5970 (154.0 dpi) energy 0.57 chance 0.39 | native 227x496
+dragon41R  x: s=2.5930 (154.3 dpi) energy 0.59 chance 0.39 | y: s=2.5970 (154.0 dpi) energy 0.57 chance 0.39 | native 235x496
+dragon42L  x: s=2.5934 (154.2 dpi) energy 0.61 chance 0.39 | y: s=2.5966 (154.0 dpi) energy 0.57 chance 0.38 | native 228x497
+dragon43L  x: s=2.5928 (154.3 dpi) energy 0.60 chance 0.39 | y: s=2.5970 (154.0 dpi) energy 0.57 chance 0.39 | native 227x496
+tree25     x: s=2.2208 (180.1 dpi) energy 0.76 chance 0.45 | y: s=2.2228 (180.0 dpi) energy 0.70 chance 0.45 | native 252x1084
+crossL17   x: s=2.2246 (179.8 dpi) energy 0.73 chance 0.45 | y: s=2.2204 (180.1 dpi) energy 0.72 chance 0.45 | native 247x599
+crossR17   x: s=2.2246 (179.8 dpi) energy 0.73 chance 0.45 | y: s=2.2202 (180.2 dpi) energy 0.72 chance 0.45 | native 246x590
+crossL19   x: s=2.2246 (179.8 dpi) energy 0.73 chance 0.45 | y: s=2.2272 (179.6 dpi) energy 0.72 chance 0.45 | native 247x597
+crossR19   x: s=2.2250 (179.8 dpi) energy 0.73 chance 0.45 | y: s=2.2278 (179.5 dpi) energy 0.71 chance 0.45 | native 246x588
+cicada19   x: s=1.9972 (200.3 dpi) energy 0.83 chance 0.50 | y: s=1.9950 (200.5 dpi) energy 0.85 chance 0.50 | native 351x141
