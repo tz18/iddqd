@@ -1,0 +1,16 @@
+body 2110 px; compared pixels 1233 ; trunk line columns 87 99 page section [ 0  0 18 64 18  0  0]
+runs 112 without output 0 []
+  2.8  r 0.945  [0, 0, 10, 62, 10, 0, 0]  brush radius 1 hardness 0.75, pixel-centre path
+  2.9  r 0.945  [0, 0, 9, 56, 9, 0, 0]  brush radius 1.25 hardness 0.5, pixel-centre path
+  3.0  r 0.933  [0, 0, 6, 61, 6, 0, 0]  brush radius 0.9 hardness 0.75, pixel-centre path
+  3.2  r 0.944  [0, 0, 16, 59, 16, 0, 0]  brush radius 1.5 hardness 0.5, pixel-centre path
+  3.7  r 0.940  [0, 0, 16, 64, 16, 0, 0]  brush radius 0.7 hardness 1, pixel-centre path
+  3.7  r 0.940  [0, 0, 16, 64, 16, 0, 0]  brush radius 0.8 hardness 1, pixel-centre path
+  3.9  r 0.913  [0, 0, 4, 59, 4, 0, 0]  brush radius 0.8 hardness 0.75, pixel-centre path
+  4.2  r 0.919  [0, 0, 4, 50, 4, 0, 0]  brush radius 1 hardness 0.5, pixel-centre path
+  4.2  r 0.944  [0, 0, 6, 39, 6, 0, 0]  brush radius 1.5 hardness 0, pixel-centre path
+  4.5  r 0.868  [0, 8, 46, 46, 8, 0, 0]  brush radius 0.7 hardness 1, selection edge S1
+best pixel-centre : (2.8, 0.945, 'brush radius 1 hardness 0.75, pixel-centre path', [0, 0, 10, 62, 10, 0, 0])
+best edge S0 : (6.7, 0.598, 'brush radius 0.6 hardness 0.5, selection edge S0', [0, 0, 0, 17, 17, 0, 0])
+best edge S1 : (4.5, 0.868, 'brush radius 0.7 hardness 1, selection edge S1', [0, 8, 46, 46, 8, 0, 0])
+best filter : (6.9, 0.87, 'filter Laplace [S1]', [0, 0, 0, 32, 0, 0, 0])

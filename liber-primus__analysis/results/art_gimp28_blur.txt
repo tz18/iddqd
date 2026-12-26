@@ -1,0 +1,15 @@
+exact Gaussian                       true sigma 5.00 | free sigma: rms 0.38 at sigma 5.15, tail bias +0.12 | radius as set: rms 1.46
+GIMP 2.8.10 IIR grey radius 15       true sigma 4.82 | free sigma: rms 0.52 at sigma 5.15, tail bias -0.03 | radius as set: rms 3.26
+GIMP 2.8.10 RLE grey radius 15       true sigma 4.78 | free sigma: rms 0.43 at sigma 5.14, tail bias +0.37 | radius as set: rms 3.59
+GIMP 2.8.10 IIR rgb radius 15        true sigma 4.82 | free sigma: rms 0.61 at sigma 5.15, tail bias +0.02 | radius as set: rms 3.26
+GIMP 2.8.10 RLE rgb radius 15        true sigma 4.78 | free sigma: rms 0.43 at sigma 5.14, tail bias +0.37 | radius as set: rms 3.59
+GIMP 2.8.10 IIR alpha radius 15      true sigma 4.82 | free sigma: rms 0.52 at sigma 5.15, tail bias -0.03 | radius as set: rms 3.26
+GIMP 2.8.10 RLE alpha radius 15      true sigma 4.78 | free sigma: rms 0.43 at sigma 5.14, tail bias +0.37 | radius as set: rms 3.59
+GIMP 2.8.10 IIR rgb radius 14        true sigma 4.51 | free sigma: rms 0.60 at sigma 5.15, tail bias +0.06 | radius as set: rms 6.30
+GIMP 2.8.10 IIR rgb radius 16        true sigma 5.10 | free sigma: rms 0.59 at sigma 5.15, tail bias +0.18 | radius as set: rms 0.73
+GIMP 2.8.10 IIR rgb radius 17        true sigma 5.40 | free sigma: rms 0.66 at sigma 5.15, tail bias +0.22 | radius as set: rms 2.44
+GIMP 2.8.10 IIR rgb radius 18        true sigma 5.70 | free sigma: rms 0.64 at sigma 5.15, tail bias +0.04 | radius as set: rms 5.13
+GIMP 2.8.10 RLE rgb radius 14        true sigma 4.47 | free sigma: rms 0.49 at sigma 5.14, tail bias +0.32 | radius as set: rms 7.02
+GIMP 2.8.10 RLE rgb radius 16        true sigma 5.06 | free sigma: rms 0.47 at sigma 5.14, tail bias +0.17 | radius as set: rms 1.28
+GIMP 2.8.10 RLE rgb radius 17        true sigma 5.38 | free sigma: rms 0.42 at sigma 5.14, tail bias +0.39 | radius as set: rms 2.26
+GIMP 2.8.10 RLE rgb radius 18        true sigma 5.67 | free sigma: rms 0.49 at sigma 5.15, tail bias +0.36 | radius as set: rms 4.93

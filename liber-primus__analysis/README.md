@@ -826,3 +826,21 @@ GIMP 2.8 RLE blur re-created from memory 0.5 fit too. Three box blurs (0.8), GIM
 fit worse. Sigma 4.6 (spectrum) to 5.2 (trunk, assumes a hard-edged bar). Halo is cut flush on the left, so the blur stopped at a border.
 Reading: ordinary raster-editor work (select, stroke or draw, 25 %, Gaussian blur). It fits GIMP 2.8 and probably Photoshop, and does not
 separate them.
+
+## Real GIMP 2.8.10 + G'MIC 1.5.7.1 of 2014 (art_gimp28_*.py, gimp28_*.sh; results/art_gimp28_*.txt, results/*_gmic157.txt)
+Set-up: the 289 Ubuntu 14.04 packages of gimp, gimp-gmic and gmic (checked against Ubuntu's signed index), unpacked to $SCRATCH/g28 and run
+without installing: gimp28_wrapper.sh = $SCRATCH/g28.sh, gimp28_gmic_shim.sh = 'gmic' on PATH for rerunning older scripts. Libraries are linked
+in $SCRATCH/libs28 without the C library, for which the host's is used.
+- *Star* (art_gimp28_star.py, results/art_gimp28_star.png): a 3x3 speck 1-4 levels dark, passed through plug-in-gmic inside GIMP 2.8
+  (amplitude 60, sharpness 0.1, anisotropy 0.3, rest at menu defaults, 30 degree step), gives the star of image 41 with overlap 0.88, 96.5 % of
+  pixels identical, 1 level deep like the page. Only sharpness differs from the menu defaults (0.7, which gives <= 0.26). The plug-in truncates to
+  8 bit itself; truncation was an assumption before. Other angular steps <= 0.48 (at anisotropy 0.001, where 30 gives 0.77).
+- *Fit* (art_gimp28_star_fit.py): best sharpness 0.08-0.16, amplitude 56-64, speck 3x3. Freeing all settings on half of the star gives
+  96.6-97.0 % on the other half. The climb started at the defaults, so its staying there is weak evidence. About 80 of 2569 pixels still
+  differ, mostly at ray tips. The second star lies in the halo and cannot be used as a test.
+- *Ray directions* with G'MIC 1.5.7.1 (art_ray_directions_gmic157.txt): as before; 30 degrees wins in 99 % of resamples for two recipes, the
+  third again prefers 60.
+- *Blur of 49* (art_gimp28_blur.py): GIMP 2.8 fits like an exact Gaussian (0.4-0.7 levels rms; exact 0.4); radius 16 as set: 0.7 (IIR).
+- *Outline of 72* (art_gimp28_outline.py): small round brush along a pixel path 2.8 (r 0.945), section 16 64 16 at radius 0.7-0.8 hard; stroke
+  on the selection edge 4.5, edge filters 6.9 or worse. No exact match. Scripted GIMP 2.8 ignores brush size, so brushes were generated at size.
+Limits: digiKam/GREYCstoration share the algorithm and were not run; Photoshop was not run, but has no built-in filter known to do this.
