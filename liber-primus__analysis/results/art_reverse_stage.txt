@@ -1,0 +1,4 @@
+page as is                 plain source 0.764 | best contrast-boosted source 0.803, fine detail 0.537  (radius, amount, cut, gain)=(1, 0, 40, 2)
+undone A (halo recipe)     plain source 0.741 | best contrast-boosted source 0.787, fine detail 0.500  (radius, amount, cut, gain)=(1, 0, 60, 4)
+undone B (ink recipe)      plain source 0.732 | best contrast-boosted source 0.768, fine detail 0.486  (radius, amount, cut, gain)=(1, 0, 40, 2)
+undone C (smoothing only)  plain source 0.762 | best contrast-boosted source 0.796, fine detail 0.515  (radius, amount, cut, gain)=(1, 0, 40, 2)

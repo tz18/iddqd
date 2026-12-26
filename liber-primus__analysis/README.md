@@ -779,3 +779,13 @@ correlation 0.56. Not settled: smoothing alone reaches 0.51-0.53, another order 
 ## art_recipe_angle.py (results/art_recipe_angle.txt)
 Ray fans at the four leg tips, recipe fixed, only the angular step varied: 30 degrees matches best (0.65; next 22.5 at 0.58, others
 0.47-0.53). Independent of the star fit, but a modest margin, and one of the four tips prefers other steps.
+
+## art_reverse.py, art_reverse_learn.py, art_reverse_stage.py (results/*.txt, results/art_reverse.png)
+Can the filtering be undone? Not usefully with what is known. Scored against the real source insect (page art as is: r 0.80, fine
+detail 0.66). Residual correction with three recipes explains the page better each step (forward misfit 3.5 -> 2.1, 3.4 -> 1.2,
+1.8 -> 0.9) but ends no closer to the source (0.74-0.79, detail 0.54-0.62). A learned inverse (trained on one half, tested on the
+other) gets 0.77; on the wings 0.64 against 0.62 for a plain tone curve, gain +0.018 (95% -0.014 to +0.049), not significant; its
+mean error (15.7 levels) is about that of the tone curve (15.7 vs 16.1; page 22.1). The undone image is not closer to a
+contrast-boosted source than the page itself is either. The star does not collapse to a speck: truncation to 1 level removed its
+strength. Residual-correction runs at step 0.7 hit the time limit and are missing. Figure: page, undone (halo recipe),
+learned, source.

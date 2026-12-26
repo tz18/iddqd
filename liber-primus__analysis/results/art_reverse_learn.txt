@@ -1,0 +1,6 @@
+chosen (patch radius, ridge, power): [(4, 10, 1), (4, 100, 1)]
+page as is       insect 0.799  wings 0.580  fine detail 0.656  wing detail 0.485  mean error 22.1 levels
+tone curve only  insect 0.788  wings 0.618  fine detail 0.596  wing detail 0.492  mean error 16.1 levels
+learned inverse  insect 0.767  wings 0.636  fine detail 0.607  wing detail 0.462  mean error 15.7 levels
+gain of learned over tone curve, insect: -0.021 (95% -0.039 to -0.002)
+gain of learned over tone curve, wings: +0.018 (95% -0.014 to +0.049)
