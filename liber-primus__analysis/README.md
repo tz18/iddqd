@@ -699,13 +699,14 @@ and digiKam carries the same code with the same default. Strength, by claim:
 - *Inference only*: GIMP as the host. Consistent with the free-software (Ghostscript) export, but nothing in the pixels shows it.
 - *Not tested*: Photoshop, Illustrator, Paint Shop Pro, Corel (not available here). A closed filter with 6 line directions could
   leave a similar star, so these are not excluded; no public description of one was found in a brief search.
-- *Not explained*: the halos along the ink. No model tried reproduces them, so they are not evidence for any program.
+- *Good*: halos and stars come from the same process. With the real source insect as input, sharpening then G'MIC `smooth`
+  gives the halo band, white gap and ray fans (art_recipe_halo.py). The earlier failures below used the ink alone as input.
 - *No information*: the drawing step before the filter, and art without these marks (cicada 19, borders 57-72).
 Run art_native_grid.py first; it writes native_art/ (not committed). G'MIC scripts need `gmic` (2.9.4 used).
 
 ## art_native_grid.py (results/art_native_grid.txt)
 The art is raster, not vector: Ghostscript enlarged it by nearest neighbour, so steps fall on a regular grid (57-85% of the
-gradient on predicted boundaries, 39-50% by chance). Resolution: dragonflies 154 dpi, tree and crosses 180 dpi, cicada 200 dpi.
+gradient on predicted boundaries, 39-50% by chance). Resolution: mayflies 154 dpi, tree and crosses 180 dpi, cicada 200 dpi.
 Averaging each cell recovers the native pixels used below. This rules out auto-trace vectors as the *placed* art for these
 drawings; an earlier trace that was then rasterised cannot be excluded.
 
@@ -749,10 +750,32 @@ output truncated to 8 bits instead of rounded, gives 1 level from centre to tip:
 amplitude 60 and step 30. This is the better account. Truncation is assumed, not shown. Full default settings still fail (0.18).
 
 ## art_filter_inverse.py (results/art_filter_inverse.txt)
-Stars and halos: one process? For: the dragonfly halo band is densest 12-20 px from the ink and falls off from about 21-23 px,
+Stars and halos: one process? For: the mayfly halo band is densest 12-20 px from the ink and falls off from about 21-23 px,
 the length of a star arm (23 px); the tree band ends at about 13 px, where the rays round the cross dots end too (same 180 dpi).
-Against a *single* pass: the star settings applied to the ink alone overlap the faint zone by only 0.47 (dragonfly), 0.40 (tree)
+Against a *single* pass: the star settings applied to the ink alone overlap the faint zone by only 0.47 (mayfly), 0.40 (tree)
 and 0.06 (cross) at best, no better than 22.5 degrees, and give no white gap. Undoing the filter by residual correction works
-on a known drawing (error 19.7 -> 3.3) but does not reduce the misfit on the dragonfly at all (4.86 -> 4.86; at 45 degrees
+on a known drawing (error 19.7 -> 3.3) but does not reduce the misfit on the mayfly at all (4.86 -> 4.86; at 45 degrees
 4.67 -> 4.61). So the art is not the direct output of this filter at the star settings: another setting or a further step
 (sharpening or lifting whites would leave the gap) is missing. That missing step is a hypothesis, not a finding.
+
+## Source of the mayfly (art_mayfly_register.py, art_star_on_plate.py; results/*.txt)
+The insect of images 41-43 (called 'dragonfly' in earlier commits and still in the native_art names) is mayfly no. 5 of a printed
+plate on metafysica.nl (523x755 px copy supplied by hand; third-party image, not committed: pass its path as argv[1]). Mirrored,
+no rotation, scale 1.02: fine correlation 0.88, best other insect 0.75. A near-1:1 scale suggests this web copy was used. The page
+art is the insect plus its 180-degree turned copy. The isolated star falls on blank paper 6 px from the ink of the neighbouring
+mayfly 7, so 'crumb left by the eraser' is possible but not confirmed.
+
+## art_source_sweep.py, art_gmic_defaults.py, art_recipe_search.py, art_recipe_refine.py (results/*.txt)
+From the real source: no single G'MIC filter at defaults reproduces the art (best r 0.87, untouched source 0.83); smoothing filters
+lead on the faint areas. Among multi-step recipes, sharpen > smooth > contrast scores best on ink (held-out 0.89, Gaussian blur
+0.885), a small margin, and there the angular step does not matter (15-60 degrees all 0.89).
+
+## art_recipe_halo.py (results/art_recipe_halo.txt, results/art_halo_match.png)
+Scored only on faint marks over the source's blank paper (left half fits, right half tests). Sharpen (radius 1, x8) then G'MIC
+smooth (53, 0.5, 0.3, 2.3, 2.0; step 30) gives halo, gap, bands beside the tails and fans at the leg tips; held-out rank
+correlation 0.56. Not settled: smoothing alone reaches 0.51-0.53, another order 0.57-0.59, and this score does not single out
+30 degrees (36: 0.59). The recipe leaves the wings solid where the page shows texture, so it is not the complete recipe.
+
+## art_recipe_angle.py (results/art_recipe_angle.txt)
+Ray fans at the four leg tips, recipe fixed, only the angular step varied: 30 degrees matches best (0.65; next 22.5 at 0.58, others
+0.47-0.53). Independent of the star fit, but a modest margin, and one of the four tips prefers other steps.

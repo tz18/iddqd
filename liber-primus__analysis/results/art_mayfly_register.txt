@@ -1,0 +1,14 @@
+mayfly 5 mirror 1: coarse r=0.912 fine r=0.879 scale x 1.016 y 1.023 angle -0.0 deg skew -0.002
+mayfly 5 mirror 0: coarse r=0.888 fine r=0.841 scale x 1.057 y 1.037 angle -0.5 deg skew -0.008
+mayfly 6 mirror 1: coarse r=0.827 fine r=0.749 scale x 0.985 y 1.328 angle 1.4 deg skew -0.049
+mayfly 6 mirror 0: coarse r=0.809 fine r=0.732 scale x 0.999 y 1.463 angle 0.2 deg skew -0.019
+mayfly 7 mirror 1: coarse r=0.797 fine r=0.709 scale x 0.872 y 1.130 angle -14.2 deg skew 0.227
+mayfly 7 mirror 0: coarse r=0.788 fine r=0.695 scale x 0.839 y 1.167 angle -15.2 deg skew 0.238
+mayfly 8 mirror 0: coarse r=0.750 fine r=0.679 scale x 0.879 y 0.848 angle -0.5 deg skew -0.001
+mayfly 8 mirror 1: coarse r=0.746 fine r=0.675 scale x 0.873 y 0.872 angle 0.5 deg skew -0.014
+mayfly 2 mirror 1: coarse r=0.777 fine r=0.669 scale x 1.048 y 1.310 angle 0.5 deg skew -0.014
+mayfly 2 mirror 0: coarse r=0.773 fine r=0.667 scale x 1.049 y 1.286 angle -0.7 deg skew 0.009
+mayfly 3 mirror 0: coarse r=0.757 fine r=0.662 scale x 0.956 y 1.709 angle -13.4 deg skew 0.159
+mayfly 3 mirror 1: coarse r=0.760 fine r=0.660 scale x 1.032 y 1.685 angle -12.6 deg skew 0.147
+mayfly 1 mirror 0: coarse r=0.702 fine r=0.636 scale x 0.897 y 1.250 angle 1.7 deg skew -0.047
+mayfly 1 mirror 1: coarse r=0.683 fine r=0.616 scale x 0.993 y 1.313 angle 1.9 deg skew -0.030
