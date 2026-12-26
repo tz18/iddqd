@@ -813,3 +813,16 @@ whether Cicada made it or took it from clip art is not decided. The trunk mask b
 Both are embedded at 72 dpi (mayflies 154, tall tree and crosses 180), so they came by another route. *No star process in either*: 49 has the
 spectrum of a plain Gaussian blur, sigma 4.6 native px (linear fit R2 0.99; Gaussian controls 0.999, G'MIC controls <= 0.70; assumes
 the 72 silhouette as the unblurred drawing), and the faint marks on 72 end 3 px from its lines, without halo or rays.
+
+## art_oak_outline.py, art_oak_brush.py, art_oak_kernel.py, art_oak_figure.py (results/art_oak_{outline,brush,kernel}.txt, art_oak_outline.png)
+Remaking the oak to learn about the toolset. *Outline (72)*: never darker than 64 levels = 25 % grey, also where lines crowd, so a full-strength
+line was lowered to 25 % (opacity or colour); straight runs read 18 64 18. The enclosed trunk was filled and outlined again by about 170
+method/setting combinations. Edge filters (GIMP, Find-Edges-style Sobel formula, G'MIC) and GIMP's plain selection stroke give two equal
+pixels or a bare one-pixel line (error 4.7-8 levels); blurred ImageMagick EdgeOut 3.3 but too pale. Closest is a one-pixel path with a small
+round tip: ideal blurred line 2.6, GIMP hard round brush 2 px 3.0, 2.5 px 3.8 with section 17 64 17. The path was derived from the page
+itself, which favours this family; the edge filters got the same filled shape. Photoshop's brush, stroke and Find Edges themselves were not run.
+*Blur (49)*: trunk sections fit a true Gaussian to 0.4 levels rms on four of five rows (rounding alone gives 0.3); ImageMagick 0.6 and a
+GIMP 2.8 RLE blur re-created from memory 0.5 fit too. Three box blurs (0.8), GIMP 2.10 (1.3), linear-light (1.6) and G'MIC 2.9.4 (2.4)
+fit worse. Sigma 4.6 (spectrum) to 5.2 (trunk, assumes a hard-edged bar). Halo is cut flush on the left, so the blur stopped at a border.
+Reading: ordinary raster-editor work (select, stroke or draw, 25 %, Gaussian blur). It fits GIMP 2.8 and probably Photoshop, and does not
+separate them.
