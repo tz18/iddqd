@@ -789,3 +789,17 @@ mean error (15.7 levels) is about that of the tone curve (15.7 vs 16.1; page 22.
 contrast-boosted source than the page itself is either. The star does not collapse to a speck: truncation to 1 level removed its
 strength. Residual-correction runs at step 0.7 hit the time limit and are missing. Figure: page, undone (halo recipe),
 learned, source.
+
+## art_informative.py (results/art_informative.txt, results/art_informative_rays.txt)
+Tests restricted to page pixels that are neither near-black nor flattened to <= 2 levels (mask from the page alone, 7,348 px).
+Undoing the filter still fails there: fine detail 0.67 as is, 0.56-0.59 undone or learned (all drops significant). Forward recipes: those
+pixels are mostly ink, and contrast + plain blur does as well as G'MIC smoothing (0.82). On the star process alone (blank paper
+in the source, page 3+ levels, not flattened; 7,179 px) the best G'MIC recipes beat Gaussian ones (test 0.41-0.50 against <= 0.36), but
+these short searches are noisy and do not identify the angle (36 degrees has the single best score, 0.50).
+
+## art_ray_directions.py (results/art_ray_directions.txt)
+Direction of every faint thin ray over that blank paper, measured without fitting a recipe. The page has peaks at 0, 30, 60, 90, 120
+and 150 degrees; locking to 30 degrees +0.16 (95% +0.14 to +0.19). The source run through G'MIC at known steps calibrates this:
+a 30-degree step matches the page histogram best for two of three recipes (r 0.97; 99% and 92% of block-bootstrap samples), 60
+degrees for the third (0.97 against 0.95), but a 60-degree step cannot give the page's peaks at 30 and 150. 22.5, 36 and 45 fit
+worse. Limits: the 0/90 peaks partly come from the pixel grid; this shows the 12 directions, not which product used them.
