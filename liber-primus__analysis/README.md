@@ -747,3 +747,12 @@ Correction to art_greycstoration_match.py, which scored the outline only. Its be
 has a centre 9 levels deep; the real star is 1 level deep throughout. A 3x3 speck only 1 level below white (254), with the
 output truncated to 8 bits instead of rounded, gives 1 level from centre to tip: overlap 0.77, 92.6% identical pixels, still at
 amplitude 60 and step 30. This is the better account. Truncation is assumed, not shown. Full default settings still fail (0.18).
+
+## art_filter_inverse.py (results/art_filter_inverse.txt)
+Stars and halos: one process? For: the dragonfly halo band is densest 12-20 px from the ink and falls off from about 21-23 px,
+the length of a star arm (23 px); the tree band ends at about 13 px, where the rays round the cross dots end too (same 180 dpi).
+Against a *single* pass: the star settings applied to the ink alone overlap the faint zone by only 0.47 (dragonfly), 0.40 (tree)
+and 0.06 (cross) at best, no better than 22.5 degrees, and give no white gap. Undoing the filter by residual correction works
+on a known drawing (error 19.7 -> 3.3) but does not reduce the misfit on the dragonfly at all (4.86 -> 4.86; at 45 degrees
+4.67 -> 4.61). So the art is not the direct output of this filter at the star settings: another setting or a further step
+(sharpening or lifting whites would leave the gap) is missing. That missing step is a hypothesis, not a finding.
