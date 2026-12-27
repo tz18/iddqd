@@ -833,7 +833,7 @@ without installing: gimp28_wrapper.sh = $SCRATCH/g28.sh, gimp28_gmic_shim.sh = '
 in $SCRATCH/libs28 without the C library, for which the host's is used.
 - *Star* (art_gimp28_star.py, results/art_gimp28_star.png): a 3x3 speck 1-4 levels dark, passed through plug-in-gmic inside GIMP 2.8
   (amplitude 60, sharpness 0.1, anisotropy 0.3, rest at menu defaults, 30 degree step), gives the star of image 41 with overlap 0.88, 96.5 % of
-  pixels identical, 1 level deep like the page. Only sharpness differs from the menu defaults (0.7, which gives <= 0.26). The plug-in truncates to
+  pixels identical, 1 level deep like the page. Sharpness 0.1 is an artefact of testing the star alone (menu default 0.7 then gives <= 0.26): see art_star_context.py below. The plug-in truncates to
   8 bit itself; truncation was an assumption before. Other angular steps <= 0.48 (at anisotropy 0.001, where 30 gives 0.77).
 - *Fit* (art_gimp28_star_fit.py): best sharpness 0.08-0.16, amplitude 56-64, speck 3x3. Freeing all settings on half of the star gives
   96.6-97.0 % on the other half. The climb started at the defaults, so its staying there is weak evidence. About 80 of 2569 pixels still
@@ -844,3 +844,17 @@ in $SCRATCH/libs28 without the C library, for which the host's is used.
 - *Outline of 72* (art_gimp28_outline.py): small round brush along a pixel path 2.8 (r 0.945), section 16 64 16 at radius 0.7-0.8 hard; stroke
   on the selection edge 4.5, edge filters 6.9 or worse. No exact match. Scripted GIMP 2.8 ignores brush size, so brushes were generated at size.
 Limits: digiKam/GREYCstoration share the algorithm and were not run; Photoshop was not run, but has no built-in filter known to do this.
+
+## Mayfly remade in the 2014 set-up (art_star_context.py, art_mayfly28*.py; results of the same names)
+- *Context matters* (art_star_context.py): G'MIC scales its edge measure to the strongest edge in the picture. With an insect (or a black block) in
+  the same image, pure menu defaults (60, 0.7, 0.3, 0.6, 1.1, 0.8, 30) give the star: overlap 0.77 for a speck 1-2 levels dark, 0.82 at 4, up to
+  0.88 at 7-10 (centre then 3-5 levels, page 1). Other angular steps <= 0.49. No slider has to be changed for the star.
+- *What came before the smoothing* (art_mayfly28.py; fit left half, test right): with defaults locked, contrast boost (white cut + gain), then a
+  slight blur (sigma about 1.1 px), then G'MIC wins in all four runs: test 0.66, insect r 0.91. Without the smoothing 0.56, Gaussian instead 0.56.
+- *Do the defaults fit?* (art_mayfly28_check.py): changed singly, amplitude peaks at 60-80, sharpness 0.7-1.2, anisotropy 0.3-0.5. Tensor smoothness
+  does not: 2-2.5 beats the default 1.1 clearly, and brings the detached halo and its white gap (art_mayfly28_sigma.py). The star fits 0.6-6 alike.
+- *Final recipe* (art_mayfly28_final.py, results/art_mayfly28.png): contrast boost > blur 0.9-1.1 > G'MIC smooth with tensor smoothness 2.1-2.3,
+  rest default. Same order wins in four random starts; test 0.78 (insect 0.92-0.93, detail 0.81-0.84, blank paper 0.56-0.60, was 0.28).
+  Sharpening is not needed; this replaces the sharpen > smooth recipe above. A second smoothing or a contrast step afterwards does not help.
+- *Still off*: halo too common (0.68-0.79 of the paper marked, page 0.49), page has more fine rays and broken wing lines. JPEG specks in
+  the source could seed them; not tested. Contrast settings trade off and are not pinned down. The mayfly score hardly separates angles.

@@ -1,0 +1,36 @@
+seed 1: 190 runs
+  LSS   fit 0.639 test 0.614 (insect 0.84 detail 0.71 paper 0.29) {'L0': [0.0, 2.15, 1.56]}
+  SS    fit 0.611 test 0.580 (insect 0.81 detail 0.73 paper 0.21) {}
+  USS   fit 0.611 test 0.588 (insect 0.77 detail 0.69 paper 0.30) {'U0': [7.73, 1.07]}
+  S     fit 0.581 test 0.549 (insect 0.79 detail 0.70 paper 0.16) {}
+  LSUS  fit 0.572 test 0.533 (insect 0.84 detail 0.65 paper 0.11) {'L0': [18.69, 1.96, 1.49], 'U0': [11.44, 0.5]}
+  LS    fit 0.568 test 0.544 (insect 0.80 detail 0.62 paper 0.21) {'L0': [38.93, 2.1, 0.55]}
+  LUS   fit 0.561 test 0.523 (insect 0.73 detail 0.60 paper 0.23) {'L0': [4.71, 1.87, 1.38], 'U0': [0.56, 1.46]}
+  US    fit 0.560 test 0.522 (insect 0.72 detail 0.65 paper 0.20) {'U0': [4.26, 0.82]}
+  ULS   fit 0.560 test 0.528 (insect 0.81 detail 0.61 paper 0.17) {'L0': [42.9, 3.88, 1.11], 'U0': [0.89, 0.23]}
+  ULSS  fit 0.555 test 0.501 (insect 0.77 detail 0.57 paper 0.17) {'L0': [41.98, 2.64, 1.91], 'U0': [3.48, 0.61]}
+  SUS   fit 0.553 test 0.535 (insect 0.74 detail 0.65 paper 0.22) {'U0': [0.62, 1.19]}
+seed 2: 185 runs
+  LSS   fit 0.639 test 0.615 (insect 0.84 detail 0.71 paper 0.30) {'L0': [2.47, 2.33, 1.63]}
+  USS   fit 0.625 test 0.601 (insect 0.80 detail 0.71 paper 0.29) {'U0': [21.06, 0.61]}
+  LSUS  fit 0.623 test 0.596 (insect 0.83 detail 0.69 paper 0.27) {'L0': [20.61, 2.04, 0.99], 'U0': [0.13, 0.41]}
+  SS    fit 0.611 test 0.580 (insect 0.81 detail 0.73 paper 0.21) {}
+  SUS   fit 0.594 test 0.568 (insect 0.76 detail 0.71 paper 0.24) {'U0': [3.41, 0.31]}
+  LS    fit 0.589 test 0.561 (insect 0.83 detail 0.65 paper 0.21) {'L0': [31.5, 3.12, 1.08]}
+  ULSS  fit 0.582 test 0.534 (insect 0.74 detail 0.58 paper 0.28) {'L0': [4.41, 1.97, 2.03], 'U0': [0.51, 3.51]}
+  S     fit 0.581 test 0.549 (insect 0.79 detail 0.70 paper 0.16) {}
+  ULS   fit 0.572 test 0.552 (insect 0.77 detail 0.60 paper 0.29) {'L0': [31.65, 4.81, 1.87], 'U0': [2.01, 0.31]}
+  US    fit 0.572 test 0.542 (insect 0.78 detail 0.69 paper 0.16) {'U0': [0.42, 0.54]}
+  LUS   fit 0.552 test 0.511 (insect 0.73 detail 0.56 paper 0.24) {'L0': [34.18, 3.78, 1.61], 'U0': [2.8, 1.57]}
+seed 3: 180 runs
+  USS   fit 0.614 test 0.594 (insect 0.78 detail 0.70 paper 0.31) {'U0': [9.44, 1.03]}
+  SS    fit 0.611 test 0.580 (insect 0.81 detail 0.73 paper 0.21) {}
+  LSS   fit 0.606 test 0.596 (insect 0.80 detail 0.67 paper 0.32) {'L0': [17.37, 4.24, 1.65]}
+  SUS   fit 0.605 test 0.578 (insect 0.78 detail 0.72 paper 0.23) {'U0': [7.57, 0.23]}
+  LS    fit 0.597 test 0.571 (insect 0.82 detail 0.67 paper 0.22) {'L0': [23.18, 2.53, 1.13]}
+  ULS   fit 0.592 test 0.560 (insect 0.82 detail 0.65 paper 0.21) {'L0': [31.68, 2.57, 1.44], 'U0': [8.54, 0.36]}
+  US    fit 0.586 test 0.567 (insect 0.78 detail 0.69 paper 0.24) {'U0': [17.25, 0.78]}
+  S     fit 0.581 test 0.549 (insect 0.79 detail 0.70 paper 0.16) {}
+  ULSS  fit 0.571 test 0.536 (insect 0.83 detail 0.64 paper 0.14) {'L0': [38.66, 1.19, 1.02], 'U0': [8.49, 0.4]}
+  LUS   fit 0.543 test 0.531 (insect 0.79 detail 0.58 paper 0.22) {'L0': [48.78, 5.83, 0.71], 'U0': [0.5, 0.68]}
+  LSUS  fit 0.522 test 0.461 (insect 0.68 detail 0.52 paper 0.18) {'L0': [29.54, 3.35, 1.71], 'U0': [1.39, 3.65]}

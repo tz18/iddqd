@@ -1,0 +1,48 @@
+seed 1: 276 runs
+  GLGS  fit 0.676 test 0.663 (insect 0.91 detail 0.80 paper 0.28) {'L0': [38.49, 7.74, 0.96], 'G0': [0.14], 'G1': [1.13]}
+  GLSS  fit 0.672 test 0.656 (insect 0.85 detail 0.80 paper 0.31) {'L0': [2.99, 3.3, 1.44], 'G0': [1.02]}
+  LMS   fit 0.663 test 0.629 (insect 0.88 detail 0.74 paper 0.27) {'L0': [8.9, 1.78, 1.52]}
+  GLS   fit 0.651 test 0.640 (insect 0.85 detail 0.77 paper 0.31) {'L0': [10.42, 4.51, 1.7], 'G0': [1.06]}
+  MLS   fit 0.635 test 0.597 (insect 0.86 detail 0.73 paper 0.20) {'L0': [23.5, 0.87, 1.05]}
+  LSS   fit 0.617 test 0.590 (insect 0.82 detail 0.69 paper 0.26) {'L0': [21.34, 1.6, 0.86]}
+  LGS   fit 0.595 test 0.586 (insect 0.72 detail 0.70 paper 0.34) {'L0': [21.05, 15.35, 1.93], 'G0': [1.84]}
+  LS    fit 0.587 test 0.588 (insect 0.77 detail 0.67 paper 0.33) {'L0': [5.92, 3.42, 1.64]}
+  GULS  fit 0.581 test 0.590 (insect 0.81 detail 0.66 paper 0.30) {'L0': [82.78, 3.46, 1.22], 'U0': [8.45, 2.8], 'G0': [0.88]}
+  LGLS  fit 0.572 test 0.556 (insect 0.73 detail 0.60 paper 0.33) {'L0': [24.63, 9.7, 1.51], 'L1': [36.96, 1.1, 0.56], 'G0': [2.09]}
+  SLS   fit 0.490 test 0.433 (insect 0.74 detail 0.46 paper 0.10) {'L0': [54.78, 4.05, 1.62]}
+seed 2: 282 runs
+  LGS   fit 0.678 test 0.666 (insect 0.91 detail 0.80 paper 0.28) {'L0': [33.84, 7.42, 1.35], 'G0': [1.18]}
+  GLGS  fit 0.672 test 0.663 (insect 0.91 detail 0.81 paper 0.27) {'L0': [37.49, 6.88, 0.84], 'G0': [0.43], 'G1': [1.1]}
+  MLS   fit 0.662 test 0.634 (insect 0.89 detail 0.74 paper 0.27) {'L0': [18.78, 2.17, 1.56]}
+  LSS   fit 0.638 test 0.614 (insect 0.84 detail 0.71 paper 0.29) {'L0': [2.61, 2.38, 1.73]}
+  LMS   fit 0.623 test 0.592 (insect 0.81 detail 0.65 paper 0.32) {'L0': [40.96, 2.02, 0.52]}
+  GULS  fit 0.610 test 0.529 (insect 0.75 detail 0.64 paper 0.20) {'L0': [26.99, 1.35, 1.52], 'U0': [2.01, 4.64], 'G0': [0.93]}
+  GLSS  fit 0.599 test 0.585 (insect 0.80 detail 0.65 paper 0.30) {'L0': [27.42, 10.55, 2.07], 'G0': [0.73]}
+  LGLS  fit 0.591 test 0.585 (insect 0.81 detail 0.62 paper 0.33) {'L0': [43.06, 1.02, 0.5], 'L1': [14.39, 11.3, 1.01], 'G0': [1.54]}
+  SLS   fit 0.579 test 0.581 (insect 0.78 detail 0.63 paper 0.33) {'L0': [34.57, 6.49, 0.63]}
+  GLS   fit 0.571 test 0.555 (insect 0.85 detail 0.63 paper 0.19) {'L0': [24.55, 7.08, 2.25], 'G0': [1.63]}
+  LS    fit 0.556 test 0.511 (insect 0.83 detail 0.60 paper 0.10) {'L0': [24.63, 2.24, 1.83]}
+seed 3: 274 runs
+  GLGS  fit 0.688 test 0.673 (insect 0.91 detail 0.82 paper 0.28) {'L0': [6.56, 3.76, 2.52], 'G0': [0.26], 'G1': [1.13]}
+  MLS   fit 0.661 test 0.641 (insect 0.88 detail 0.74 paper 0.31) {'L0': [20.75, 2.75, 1.69]}
+  GLS   fit 0.642 test 0.631 (insect 0.85 detail 0.73 paper 0.31) {'L0': [14.62, 4.79, 1.94], 'G0': [0.73]}
+  LSS   fit 0.638 test 0.610 (insect 0.84 detail 0.71 paper 0.28) {'L0': [5.29, 2.32, 1.63]}
+  GULS  fit 0.606 test 0.608 (insect 0.80 detail 0.68 paper 0.35) {'L0': [62.75, 2.07, 0.79], 'U0': [8.27, 3.72], 'G0': [1.01]}
+  LS    fit 0.605 test 0.580 (insect 0.81 detail 0.68 paper 0.24) {'L0': [12.28, 2.39, 1.36]}
+  LGS   fit 0.603 test 0.580 (insect 0.90 detail 0.74 paper 0.10) {'L0': [47.33, 7.31, 2.31], 'G0': [0.7]}
+  LMS   fit 0.601 test 0.588 (insect 0.77 detail 0.61 paper 0.38) {'L0': [44.46, 10.36, 1.18]}
+  SLS   fit 0.596 test 0.571 (insect 0.76 detail 0.69 paper 0.26) {'L0': [15.04, 1.86, 0.8]}
+  LGLS  fit 0.573 test 0.579 (insect 0.81 detail 0.63 paper 0.30) {'L0': [17.99, 3.96, 1.08], 'L1': [82.18, 2.23, 0.8], 'G0': [0.52]}
+  GLSS  fit 0.536 test 0.524 (insect 0.83 detail 0.58 paper 0.16) {'L0': [29.98, 7.41, 1.58], 'G0': [2.03]}
+seed 4: 279 runs
+  LGS   fit 0.681 test 0.662 (insect 0.91 detail 0.81 paper 0.26) {'L0': [28.96, 3.47, 0.78], 'G0': [1.19]}
+  GLSS  fit 0.675 test 0.646 (insect 0.88 detail 0.80 paper 0.26) {'L0': [2.59, 1.88, 1.25], 'G0': [0.96]}
+  LMS   fit 0.664 test 0.634 (insect 0.87 detail 0.74 paper 0.29) {'L0': [5.92, 1.9, 1.62]}
+  GULS  fit 0.662 test 0.658 (insect 0.87 detail 0.79 paper 0.32) {'L0': [3.69, 2.31, 1.32], 'U0': [4.3, 2.37], 'G0': [2.21]}
+  SLS   fit 0.600 test 0.572 (insect 0.79 detail 0.69 paper 0.24) {'L0': [17.43, 1.72, 0.84]}
+  MLS   fit 0.592 test 0.581 (insect 0.77 detail 0.60 paper 0.37) {'L0': [49.94, 14.04, 0.97]}
+  LSS   fit 0.591 test 0.583 (insect 0.82 detail 0.65 paper 0.28) {'L0': [36.9, 5.54, 1.23]}
+  GLS   fit 0.589 test 0.582 (insect 0.82 detail 0.63 paper 0.30) {'L0': [32.82, 12.72, 2.1], 'G0': [0.9]}
+  LS    fit 0.588 test 0.575 (insect 0.81 detail 0.64 paper 0.27) {'L0': [29.12, 4.72, 1.51]}
+  GLGS  fit 0.585 test 0.582 (insect 0.88 detail 0.76 paper 0.10) {'L0': [45.84, 8.33, 1.14], 'G0': [0.7], 'G1': [1.23]}
+  LGLS  fit 0.533 test 0.525 (insect 0.64 detail 0.56 paper 0.38) {'L0': [14.54, 3.07, 1.76], 'L1': [6.47, 8.03, 0.51], 'G0': [0.74]}

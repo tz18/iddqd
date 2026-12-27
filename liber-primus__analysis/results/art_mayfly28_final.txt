@@ -1,0 +1,40 @@
+seed 1: 337 runs
+  LGS   fit 0.781 test 0.778 (insect 0.92 detail 0.83 paper 0.58) tensor smoothness 2.13 {'L0': [21.37, 4.28, 1.88], 'G0': [0.96]} paper marked 0.75
+  LGSS  fit 0.757 test 0.764 (insect 0.93 detail 0.82 paper 0.54) tensor smoothness 2.26 {'L0': [28.57, 4.37, 1.38], 'G0': [0.84]} paper marked 0.95
+  GLS   fit 0.742 test 0.746 (insect 0.89 detail 0.81 paper 0.53) tensor smoothness 2.17 {'L0': [11.84, 3.16, 1.57], 'G0': [1.0]} paper marked 0.66
+  LGSL  fit 0.716 test 0.714 (insect 0.90 detail 0.78 paper 0.47) tensor smoothness 1.77 {'L0': [43.19, 4.85, 1.02], 'L1': [0.43, 1.99, 1.0], 'G0': [0.63]} paper marked 0.70
+  LGUS  fit 0.700 test 0.716 (insect 0.92 detail 0.80 paper 0.42) tensor smoothness 2.84 {'L0': [44.6, 8.53, 2.05], 'U0': [0.36, 0.33], 'G0': [0.8]} paper marked 0.52
+  LSS   fit 0.680 test 0.691 (insect 0.85 detail 0.70 paper 0.52) tensor smoothness 1.84 {'L0': [4.05, 3.06, 2.54]} paper marked 0.93
+  LUS   fit 0.672 test 0.642 (insect 0.73 detail 0.60 paper 0.59) tensor smoothness 1.95 {'L0': [17.62, 1.92, 1.36], 'U0': [3.52, 1.19]} paper marked 0.51
+  ULS   fit 0.648 test 0.598 (insect 0.80 detail 0.58 paper 0.41) tensor smoothness 1.80 {'L0': [34.76, 2.7, 1.77], 'U0': [0.9, 0.52]} paper marked 0.62
+  LS    fit 0.645 test 0.645 (insect 0.83 detail 0.62 paper 0.49) tensor smoothness 1.91 {'L0': [47.67, 6.81, 1.52]} paper marked 0.46
+seed 2: 343 runs
+  LGS   fit 0.784 test 0.780 (insect 0.93 detail 0.83 paper 0.58) tensor smoothness 2.27 {'L0': [6.45, 3.3, 2.63], 'G0': [0.97]} paper marked 0.76
+  LGSL  fit 0.774 test 0.776 (insect 0.93 detail 0.83 paper 0.56) tensor smoothness 2.44 {'L0': [30.62, 5.16, 1.82], 'L1': [0.24, 0.81, 1.0], 'G0': [0.99]} paper marked 0.71
+  LGSS  fit 0.746 test 0.747 (insect 0.91 detail 0.82 paper 0.51) tensor smoothness 2.28 {'L0': [20.29, 2.54, 1.11], 'G0': [0.82]} paper marked 0.98
+  GLS   fit 0.725 test 0.722 (insect 0.89 detail 0.79 paper 0.48) tensor smoothness 2.48 {'L0': [21.89, 2.88, 1.1], 'G0': [1.4]} paper marked 0.62
+  LGUS  fit 0.723 test 0.708 (insect 0.89 detail 0.77 paper 0.47) tensor smoothness 1.69 {'L0': [30.94, 3.38, 0.89], 'U0': [1.85, 0.4], 'G0': [0.82]} paper marked 0.67
+  LS    fit 0.687 test 0.682 (insect 0.83 detail 0.64 paper 0.58) tensor smoothness 2.04 {'L0': [37.77, 3.08, 0.79]} paper marked 0.45
+  LSS   fit 0.675 test 0.671 (insect 0.86 detail 0.69 paper 0.47) tensor smoothness 2.14 {'L0': [30.27, 4.03, 1.42]} paper marked 0.89
+  LUS   fit 0.648 test 0.622 (insect 0.74 detail 0.58 paper 0.55) tensor smoothness 1.80 {'L0': [41.36, 1.44, 0.72], 'U0': [3.36, 1.65]} paper marked 0.45
+  ULS   fit 0.606 test 0.599 (insect 0.76 detail 0.64 paper 0.39) tensor smoothness 1.39 {'L0': [29.5, 1.31, 0.77], 'U0': [8.03, 1.01]} paper marked 0.64
+seed 3: 338 runs
+  LGS   fit 0.781 test 0.776 (insect 0.92 detail 0.81 paper 0.60) tensor smoothness 2.25 {'L0': [35.08, 4.91, 0.97], 'G0': [0.9]} paper marked 0.68
+  LGUS  fit 0.777 test 0.773 (insect 0.93 detail 0.84 paper 0.55) tensor smoothness 2.34 {'L0': [7.13, 3.22, 2.52], 'U0': [0.7, 1.2], 'G0': [1.35]} paper marked 0.79
+  LGSS  fit 0.753 test 0.757 (insect 0.92 detail 0.83 paper 0.52) tensor smoothness 2.18 {'L0': [38.52, 5.32, 0.77], 'G0': [1.14]} paper marked 0.99
+  LGSL  fit 0.721 test 0.721 (insect 0.90 detail 0.81 paper 0.46) tensor smoothness 1.79 {'L0': [36.09, 5.29, 0.89], 'L1': [1.13, 1.41, 1.0], 'G0': [1.08]} paper marked 0.44
+  GLS   fit 0.710 test 0.707 (insect 0.86 detail 0.73 paper 0.53) tensor smoothness 1.95 {'L0': [27.92, 2.8, 0.69], 'G0': [0.97]} paper marked 0.56
+  LUS   fit 0.699 test 0.681 (insect 0.82 detail 0.65 paper 0.57) tensor smoothness 2.28 {'L0': [22.61, 2.17, 1.46], 'U0': [6.57, 0.38]} paper marked 0.50
+  LS    fit 0.693 test 0.686 (insect 0.84 detail 0.65 paper 0.57) tensor smoothness 1.99 {'L0': [34.08, 4.21, 1.34]} paper marked 0.48
+  LSS   fit 0.676 test 0.681 (insect 0.85 detail 0.70 paper 0.49) tensor smoothness 1.75 {'L0': [20.74, 3.21, 1.58]} paper marked 0.95
+  ULS   fit 0.655 test 0.647 (insect 0.81 detail 0.62 paper 0.51) tensor smoothness 1.76 {'L0': [40.38, 3.78, 0.93], 'U0': [0.71, 0.31]} paper marked 0.52
+seed 4: 332 runs
+  LGS   fit 0.782 test 0.777 (insect 0.93 detail 0.84 paper 0.56) tensor smoothness 2.30 {'L0': [22.96, 3.91, 1.67], 'G0': [1.08]} paper marked 0.79
+  LGSS  fit 0.753 test 0.753 (insect 0.91 detail 0.82 paper 0.52) tensor smoothness 2.06 {'L0': [35.87, 4.76, 0.7], 'G0': [1.06]} paper marked 0.99
+  GLS   fit 0.739 test 0.743 (insect 0.89 detail 0.79 paper 0.55) tensor smoothness 2.03 {'L0': [8.54, 3.41, 1.97], 'G0': [0.81]} paper marked 0.65
+  LGSL  fit 0.703 test 0.706 (insect 0.93 detail 0.81 paper 0.38) tensor smoothness 3.30 {'L0': [9.8, 2.25, 2.06], 'L1': [0.64, 1.8, 1.0], 'G0': [0.76]} paper marked 0.67
+  LS    fit 0.695 test 0.683 (insect 0.83 detail 0.66 paper 0.56) tensor smoothness 2.10 {'L0': [35.33, 1.95, 0.74]} paper marked 0.50
+  LSS   fit 0.688 test 0.690 (insect 0.85 detail 0.71 paper 0.51) tensor smoothness 2.16 {'L0': [31.27, 1.63, 0.8]} paper marked 0.93
+  ULS   fit 0.677 test 0.649 (insect 0.82 detail 0.61 paper 0.51) tensor smoothness 2.24 {'L0': [44.42, 2.52, 1.79], 'U0': [8.05, 0.54]} paper marked 0.49
+  LGUS  fit 0.672 test 0.667 (insect 0.87 detail 0.77 paper 0.36) tensor smoothness 1.17 {'L0': [40.71, 6.7, 0.85], 'U0': [4.82, 1.67], 'G0': [1.34]} paper marked 0.73
+  LUS   fit 0.662 test 0.650 (insect 0.78 detail 0.60 paper 0.57) tensor smoothness 1.98 {'L0': [41.61, 2.4, 1.05], 'U0': [9.02, 2.1]} paper marked 0.39

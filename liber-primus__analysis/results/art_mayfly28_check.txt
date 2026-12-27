@@ -1,0 +1,19 @@
+recipes ['GLG', 'LG', 'GLG', 'LG']
+smoothing at menu defaults: 0.663 0.666 0.673 0.662  mean 0.666
+no smoothing at all:        0.546 0.550 0.571 0.554  mean 0.555
+Gaussian blur instead (best of 0.5-3): 0.553 0.550 0.566 0.550  mean 0.555
+  amplitude   (default 60): {20: 0.581, 40: 0.645, 50: 0.661, 60: 0.667, 70: 0.668, 80: 0.667, 100: 0.661, 150: 0.646}
+  sharpness   (default 0.7): {0.1: 0.549, 0.3: 0.631, 0.5: 0.656, 0.7: 0.667, 0.9: 0.672, 1.2: 0.672}
+  anisotropy  (default 0.3): {0: 0.655, 0.15: 0.66, 0.3: 0.667, 0.5: 0.668, 0.7: 0.665, 1: 0.599}
+  alpha       (default 0.6): {0: 0.666, 0.3: 0.666, 0.6: 0.667, 1: 0.671, 2: 0.686}
+  sigma       (default 1.1): {0.5: 0.641, 0.8: 0.651, 1.1: 0.667, 1.5: 0.704, 2.5: 0.747}
+  dl          (default 0.8): {0.4: 0.668, 0.8: 0.667, 1.5: 0.664}
+  angle step  (default 30): {15: 0.662, 20: 0.662, 22.5: 0.663, 25: 0.658, 30: 0.667, 36: 0.663, 45: 0.653, 60: 0.66, 90: 0.64}
+white cut after smoothing, test score and share of paper marked (page 0.49):
+  minus 0: 0.663 0.666 0.673 0.662  mean 0.666 | paper part 0.277 | marked 0.89
+  minus 1: 0.648 0.651 0.658 0.647  mean 0.651 | paper part 0.239 | marked 0.60
+  minus 2: 0.629 0.633 0.638 0.627  mean 0.632 | paper part 0.189 | marked 0.48
+  minus 3: 0.611 0.615 0.620 0.608  mean 0.614 | paper part 0.140 | marked 0.40
+  minus 4: 0.594 0.599 0.603 0.591  mean 0.597 | paper part 0.095 | marked 0.32
+  minus 5: 0.577 0.583 0.589 0.578  mean 0.582 | paper part 0.053 | marked 0.26
+  minus 6: 0.564 0.569 0.576 0.566  mean 0.569 | paper part 0.018 | marked 0.21
