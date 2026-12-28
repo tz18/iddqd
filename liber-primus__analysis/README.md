@@ -934,3 +934,10 @@ They may be one kind of object, or one object from two sides; not tested.
 The Internet Archive holds monthly copies of Wikimedia Commons with a title list per day. Lists for uploads before 2014 are fetched and searched for signpost-like titles in several
 languages; the candidates are year-dated file names, best titles first. No photo has been looked at yet: single photos cannot be taken out of the archives from this environment and Commons throttles
 it. Known gaps: September 2012 and some days of 2004-2007 were not served. A photo whose title does not mention a post or cross is missed.
+
+## Stars on the ladies, images 10-13 (art_ladies_stars.py; results/art_ladies_stars.txt, .png)
+One drawing on all four pages (r 0.98), one half mirrored to make the other (r 0.99), native pixels about 150 dpi. Taking the darkest-common part of the four pages and of the mirror
+image removes the text. That leaves about eight clear stars on the left of the text panel, each with its mirror twin, 1-6 levels deep. The eight were picked by eye. Their
+angles are too ragged to test: no step from 22.5 to 90 deg stands out (30 deg: p 0.26). So the look fits the smoothing filter, but the 30 deg signature is not confirmed here.
+Two earlier automatic counts (171 and 55 "specks") were mostly scraps of text and were discarded.
+The candidate page now links titles containing "^" to a Commons search, because the real character is unknown.
