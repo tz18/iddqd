@@ -5,7 +5,7 @@ bad=re.compile(r'(?i)postcard|postbox|\.svg|\.png|\.ogg|\.pdf|US_Navy|Navy|LACMA
 hot=re.compile(r'(?i)blanko|blank|vandalis|broken|damaged|weather|rustic|old[ _]|wooden|which|holzkreuz|drewnian|croix')
 seen=set(); A=[];B=[]
 for d,n in H:
-    n=n.strip('"').replace('""','"')
+    n=n.strip('"').replace('^','?').replace('""','"')
     if d>='2014' or re.match(r'\d{14}!',n) or n in seen or not post.search(n) or bad.search(n): continue
     seen.add(n); (A if hot.search(n) else B).append((d,n))
 A.sort(key=lambda t:(not re.search(r'(?i)blanko|vandalis|broken|damaged|weather|rustic',t[1]),not re.search(r'(?i)sign[ _-]?post|finger|guide',t[1]),t[0])); print(len(A),len(B))
