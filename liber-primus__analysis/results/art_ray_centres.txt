@@ -1,0 +1,6 @@
+page: 60 strongest ray centres, score 1.50-3.40; on source ink (0 px) 0.33, within 3 px 0.55; median distance 2.0
+   median distance to a line END 6.7 (random 10.6, p 0.013); to a JUNCTION 13.2 (random 9.3, p 0.973)
+   page darkness at centres (percentiles 10,50,90) [ 1.   5.5 22.1] | source there [ 0.   3.7 40.4]
+remake: 60 strongest ray centres, score 0.93-2.23; on source ink (0 px) 0.12, within 3 px 0.43; median distance 3.6
+   median distance to a line END 11.1 (random 12.4, p 0.085); to a JUNCTION 20.2 (random 13.0, p 1.000)
+   page darkness at centres (percentiles 10,50,90) [ 1.   2.  11.1] | source there [ 0.   1.  20.6]

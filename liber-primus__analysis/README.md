@@ -689,6 +689,9 @@ Images 25-30 show the same faint twig halo at the same positions (the tree art r
 textured backgrounds) are dominated by noise.
 
 ## Which program made the artwork? (art_*.py; summary)
+**Answer, added last: GIMP.** The dots of image 74 carry GIMP's own fixed Dissolve pattern (z 57; art_dissolve_proof.py, end of this file). Where
+the text below calls GIMP unproven, this supersedes it.
+
 Artwork forensics only, not cipher-related. **Best supported: the drawings on images 41-43 went through the GREYCstoration /
 G'MIC anisotropic smoothing filter (CImg `blur_anisotropic`), and the crosses on 17-19 probably did too.** The usual way to
 run it in 2013 was as a GIMP plug-in, but the marks do not show the host: G'MIC also runs from the command line and in Krita,
@@ -858,3 +861,23 @@ Limits: digiKam/GREYCstoration share the algorithm and were not run; Photoshop w
   Sharpening is not needed; this replaces the sharpen > smooth recipe above. A second smoothing or a contrast step afterwards does not help.
 - *Still off*: halo too common (0.68-0.79 of the paper marked, page 0.49), page has more fine rays and broken wing lines. JPEG specks in
   the source could seed them; not tested. Contrast settings trade off and are not pinned down. The mayfly score hardly separates angles.
+
+## GIMP identified: image 74 (art_dots74.py, art_dots74_check.py, art_dissolve_*.py; results of the same names)
+- Image 74 is the filtered mayfly of image 41 as single-pixel dots on a 96 dpi grid, about one dot cell per native pixel of 41. The chance of a dot
+  equals darkness/255 of image 41 from 0.4 % to about 50 %, including the invisible halo (paper blank in the plate: 64 dots on the halo, 5 off it).
+  Image 41 predicts the dots better than the plate does (log-likelihood gain 3124 against 2532). So 74 was made after the filtering, by a random dissolve
+  (neighbouring dots uncorrelated; error diffusion would give -0.16).
+- GIMP's Dissolve mode seeds its random numbers with constants, so its pattern is the same for every user and depends on pixel position only.
+  Rendered in real GIMP 2.8.10 it matches the dots at one offset, 1 row and 2 columns from the image origin, not mirrored or turned: z 57.3, runner-up
+  5.3, 3.2 million offsets. 13 of 13 blocks away from the top edge match separately at that offset (z 16-28); random dots and a row-shuffled map
+  give about 5. From the art of image 41 plus GIMP's pattern, 90 % of predicted dots are on the page and 86 % of its dots are predicted (map
+  moved by a few pixels: 46 % and 44 %). results/art_dissolve.png: page left, prediction right.
+- art_dissolve_gimp.py first reported *no* match: it searched offsets from 0 up and the row offset is -1. Kept for the record.
+- Limits: GIMP 2.10 has 99.6 % the same pattern, so this does not date the version; forks of GIMP share it too. It shows GIMP was used on the
+  already filtered mayfly, not directly that the G'MIC step ran inside GIMP. The solid body has fewer dots than predicted (0.77).
+
+## What seeds the extra rays? (art_specks.py, art_ray_centres.py, art_reachable.py, art_reverse28.py)
+JPEG specks do not: the page is no darker at their positions (0.83 against 0.88), and specks put in wrong places improve the fit equally. The rays
+start at leg sides and line ends (nearer to ends than random, p 0.013), which hints at a rough-edged filter input; not confirmed. art_reachable.py
+(can any input give the page at a given angle?) cannot tell angles apart even on a known remake and is not evidence. Reversal with the final recipe
+recovers the input of the remake almost fully (r 0.998 detail) but still not the page's source (detail 0.71 -> 0.65): the recipe, not the method, is the limit.

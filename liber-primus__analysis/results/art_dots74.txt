@@ -1,0 +1,19 @@
+horizontal run lengths of black (page px): {4: 3243, 5: 618, 8: 546, 9: 227, 12: 141, 13: 123, 16: 47, 17: 89, 20: 13, 21: 94, 25: 63, 29: 43, 33: 20, 34: 8, 37: 12, 41: 5}
+commonest blob areas: {16: 419, 20: 182, 32: 64, 36: 20, 48: 18} blobs 814
+dot grid spacing 4.164 page px = 96 dpi, phase lock 0.91
+dot picture (270, 276) dots 2033
+image 41 art           fit r 0.887, scale 0.245 0.240 native px per page px, shear +0.002 +0.001
+original plate         fit r 0.727, scale 0.243 0.244 native px per page px, shear +0.001 +0.001
+remake (final recipe)  fit r 0.848, scale 0.245 0.242 native px per page px, shear +0.002 +0.001
+gain in log-likelihood over a constant density: {'image 41 art': np.float64(3123.5), 'original plate': np.float64(2531.9), 'remake (final recipe)': np.float64(2920.4)}
+chance of a dot by darkness of image 41 (dissolve predicts darkness/255):
+   darkness   0.0-  0.0: 0.0001  predicted 0.0000  (2 dots of 16744)
+   darkness   0.5-  1.5: 0.0048  predicted 0.0039  (24 dots of 4968)
+   darkness   1.5-  3.5: 0.0089  predicted 0.0091  (34 dots of 3803)
+   darkness   3.5-  8.0: 0.0269  predicted 0.0213  (79 dots of 2933)
+   darkness   8.0- 20.0: 0.0460  predicted 0.0508  (155 dots of 3372)
+   darkness  20.0- 50.0: 0.1256  predicted 0.1225  (314 dots of 2500)
+   darkness  50.0-100.0: 0.2701  predicted 0.2708  (272 dots of 1007)
+   darkness 100.0-180.0: 0.4961  predicted 0.5255  (252 dots of 508)
+   darkness 180.0-256.0: 0.7939  predicted 0.9439  (543 dots of 684)
+blank paper in the plate: dot chance where 41 has halo 0.0081 (64 dots), where 41 is white 0.0003 (5 dots)
