@@ -963,3 +963,11 @@ Leftover misfit falls from 0.5-1.6 levels at the menu strength 1.1 to 0.04-0.24 
 a large misfit (0.4) and a too-strong one does not, so this points to 'stronger than 1.1', not to an exact value.
 Limits: controls that were never smoothed (or only blurred) also gain grain when 'undone' (11.7 -> 17.7; blur 0.6: 7.5 -> 11.8), so the grain is evidence only if the filter was used. A blurred control
 can be fitted about as well (0.09-0.27) as the pages, so the fit does not prove the filter on LP1. Whatever came before the smoothing is not undone.
+
+## LP1: whole pages reversed (art_lp1_pages.py, art_lp1_fit.py, art_lp1_fit2.py, art_lp1_sides.py; results/lp1_reversed/NN.png, results/art_lp1_pages.txt, art_lp1_sides.txt, native_art/lp1_grids/)
+These replace the earlier cropped and blanked results/lp1_undone_*.png. Every page comes from its own pixels only: no mirroring, no blanked panel, nothing shared between pages.
+Mirroring would have been wrong for the tree (left against mirrored right r 0.969, 41-49 clear differences) and the bearded man (no mirror symmetry); only the ladies are true mirror copies (r 0.999, none).
+Only the correction from the native grid is added to the page, runes are left exactly as printed, and where the grid does not describe the page the correction is withheld (0-6 % of the art's ink; tree 11-13 %;
+image 10 12 %, because that page was resampled once more). The tree and the man were enlarged twice (660 -> 1740 and 630 -> 1771 -> page). Pages 0 and 2 hold only text.
+Strength 2.3 is a working value (see the section above), and the grain is real only if this filter was used. The cicadas and the vine (image 1) are clean black-and-white art with no sign of the filter: treat
+their reversal as a formality.
