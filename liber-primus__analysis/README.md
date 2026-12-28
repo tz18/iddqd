@@ -873,6 +873,7 @@ Limits: digiKam/GREYCstoration share the algorithm and were not run; Photoshop w
   give about 5. From the art of image 41 plus GIMP's pattern, 90 % of predicted dots are on the page and 86 % of its dots are predicted (map
   moved by a few pixels: 46 % and 44 %). results/art_dissolve.png: page left, prediction right.
 - art_dissolve_gimp.py first reported *no* match: it searched offsets from 0 up and the row offset is -1. Kept for the record.
+- Superseded below: the 90 %/86 % came from a fitted alignment; with exact pixels it is 99 % both ways.
 - Limits: GIMP 2.10 has 99.6 % the same pattern, so this does not date the version; forks of GIMP share it too. It shows GIMP was used on the
   already filtered mayfly, not directly that the G'MIC step ran inside GIMP. The solid body has fewer dots than predicted (0.77).
 
@@ -886,3 +887,24 @@ recovers the input of the remake almost fully (r 0.998 detail) but still not the
 The simplest form of the GIMP proof, also printed on the public report. A black layer at 50 % Dissolve is exported from GIMP (400x400, layer at the
 origin); dots of image 74 in sparse areas must then lie on black pixels. 936 dots: 99.6 % (GIMP 2.8.10) and 99.7 % (2.10.36) do; with the pattern
 moved, even by one pixel, 48-54 %.
+
+## Exact pixels: image 41 -> image 74 at 99 % (art_dissolve_map.py, art_dissolve_exact.py, art_body_strip.py)
+art_dissolve_map.py gets GIMP's threshold for every pixel (all 256 levels, real GIMP 2.8.10). Images 41 and 74 share the same pixel grid: cell (r,c) of 74 is native
+pixel (r+12, c-15) of 41, 42 and 43. With only that shift, outside the body 99.1 % of the page's dots are predicted (10 missed of 1112) and 98.8 % of
+predicted dots are on the page (14 extra). Most misses are within a few levels of the threshold (JPEG); a few are 10-30 levels off. In the body all 642
+dots are predicted but 115 extra ones too: a strip that is light in 74, and in the plate, is filled in dark in 41-43. So 41-43 were retouched there, and
+earlier recipe scores counted the correct highlight as an error.
+
+## Plate -> image 41: still about 80 % (one entry per script; error = mean absolute sqrt-darkness difference, lower is better)
+- art_plate_same_scan.py: left-over shifts of 1-2 px looked like a different scan; the control (remake from the plate) shows the same shifts. Rejected.
+- art_recipe74.py: refit with the retouched body left out; no better (about 0.80 of dots, 0.71 of predictions).
+- art_prefilter_make.py, art_prefilter.py: 64 inputs (plate + GIMP 2.8 filters: cartoon, photocopy, unsharp, erode, oilify, ...) before the recipe. None closes the
+  gap (best 0.771 against 0.762 without). Done on the old bent alignment and with 40 runs each, so weak as a rejection.
+- art_native_plate.py, art_recipe_joint.py, art_exact_pixels.py: the bent, resampled input was hurting the fit. Untouched plate pixels, mirrored, at whole-pixel
+  offset (111,141) score 0.783 against 0.750/0.758 half a pixel off. Scale 0.997-1.003 and 0.1 deg rotation cannot be told apart.
+- art_residual.py: the fine speckle missing from the remake matches the plate's own detail at exactly zero shift (r 0.246, controls 0.024).
+  This supports use without resizing, and says some sharp detail survived the blur.
+- art_order_exact.py, art_smooth_params.py, art_blend.py, art_two_layers.py: contrast before blur is clearly needed (error 1.25 against 1.6 and up). Blend modes, sharp-over-blurred
+  layers, other interpolation, iterations and free filter controls gain little (best test error 1.155-1.21). Best dot scores about 0.78-0.81 and 0.79-0.85.
+- art_ceiling.py: trees trained on one half of the insect, with no recipe, reach 0.77/0.86 on the other half: the same ceiling. On a remake with a known recipe the
+  same learner reaches r 0.990 (page 0.934), though only 0.78 on fine detail, so it is a rough guide, not a proof that nothing is left to find.

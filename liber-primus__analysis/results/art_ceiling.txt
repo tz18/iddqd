@@ -1,0 +1,5 @@
+page from plate                insect 0.934 detail 0.683 dots 0.774/0.857
+page from plate + best remake  insect 0.941 detail 0.714 dots 0.770/0.864
+known remake from plate        insect 0.990 detail 0.780 dots nan/nan
+image 41 itself                dots 0.989/0.986
+best recipe, same area         dots 0.783/0.849

@@ -1,0 +1,15 @@
+seed 1: 415 runs, fit 0.757, test 0.762 (insect 0.871 detail 0.825 paper 0.590) {'L0': [24.09, 4.31, 1.87], 'G0': [0.9], 'T': [2.23]}
+  image 41 itself            outside body: page dots predicted 0.989, predicted dots on page 0.986 | body: page dots predicted 1.000, predicted dots on page 0.848, pixels right 0.885
+  old recipe                 outside body: page dots predicted 0.838, predicted dots on page 0.681 | body: page dots predicted 0.983, predicted dots on page 0.859, pixels right 0.885
+  refitted recipe            outside body: page dots predicted 0.793, predicted dots on page 0.731 | body: page dots predicted 0.986, predicted dots on page 0.867, pixels right 0.894
+  plate, unfiltered          outside body: page dots predicted 0.653, predicted dots on page 0.602 | body: page dots predicted 0.626, predicted dots on page 0.998, pixels right 0.758
+seed 2: 416 runs, fit 0.756, test 0.762 (insect 0.873 detail 0.829 paper 0.585) {'L0': [11.81, 3.86, 2.88], 'G0': [0.95], 'T': [2.29]}
+  image 41 itself            outside body: page dots predicted 0.989, predicted dots on page 0.986 | body: page dots predicted 1.000, predicted dots on page 0.848, pixels right 0.885
+  old recipe                 outside body: page dots predicted 0.828, predicted dots on page 0.701 | body: page dots predicted 0.981, predicted dots on page 0.867, pixels right 0.891
+  refitted recipe            outside body: page dots predicted 0.813, predicted dots on page 0.712 | body: page dots predicted 0.983, predicted dots on page 0.863, pixels right 0.889
+  plate, unfiltered          outside body: page dots predicted 0.653, predicted dots on page 0.602 | body: page dots predicted 0.626, predicted dots on page 0.998, pixels right 0.758
+seed 3: 417 runs, fit 0.755, test 0.759 (insect 0.865 detail 0.819 paper 0.593) {'L0': [31.8, 4.9, 1.28], 'G0': [0.92], 'T': [2.24]}
+  image 41 itself            outside body: page dots predicted 0.989, predicted dots on page 0.986 | body: page dots predicted 1.000, predicted dots on page 0.848, pixels right 0.885
+  old recipe                 outside body: page dots predicted 0.814, predicted dots on page 0.689 | body: page dots predicted 0.986, predicted dots on page 0.858, pixels right 0.886
+  refitted recipe            outside body: page dots predicted 0.809, predicted dots on page 0.701 | body: page dots predicted 0.984, predicted dots on page 0.859, pixels right 0.886
+  plate, unfiltered          outside body: page dots predicted 0.653, predicted dots on page 0.602 | body: page dots predicted 0.626, predicted dots on page 0.998, pixels right 0.758
