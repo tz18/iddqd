@@ -1,0 +1,85 @@
+man 360x166 T 2.3: misfit in inked areas by start ['2.01->0.04 (49 of 60)', '28.08->0.04 (38 of 60)', '20.60->0.04 (57 of 60)']; starts agree on 1.000 of inked area; change made: mean 2.9 levels
+man 360x166 T 4.0: misfit in inked areas by start ['2.12->0.03 (40 of 60)', '28.07->0.03 (53 of 60)', '20.39->0.03 (44 of 60)']; starts agree on 1.000 of inked area; change made: mean 3.0 levels
+bodyhalf 500x305 T 1.1: misfit in inked areas by start ['3.10->0.44 (48 of 52)', '12.10->0.44 (53 of 53)', '11.46->0.42 (55 of 55)']; starts agree on 1.000 of inked area; change made: mean 3.6 levels
+tree 330x990 T 1.1: misfit in inked areas by start ['2.64->1.49 (20 of 20)', '36.15->1.64 (19 of 19)', '11.35->1.18 (19 of 19)']; starts agree on 1.000 of inked area; change made: mean 1.4 levels
+body 1000x610 T 1.1: misfit in inked areas by start ['2.65->0.09 (16 of 16)', '6.17->0.10 (17 of 17)', '4.44->0.08 (16 of 16)']; starts agree on 1.000 of inked area; change made: mean 2.8 levels
+known 330x410 T 2.3: misfit in inked areas by start ['3.13->0.11 (47 of 48)', '14.80->0.11 (46 of 46)', '12.70->0.11 (45 of 45)']; starts agree on 1.000 of inked area; change made: mean 4.4 levels
+   against the true answer: where starts agree overall 0.995->0.996, fine detail 0.983->0.988, mean error 4.5->3.2
+   where they disagree overall nan->nan, fine detail nan->nan, mean error nan->nan
+cloth 360x161 T 2.3: misfit in inked areas by start ['2.93->0.18 (32 of 60)', '18.14->0.18 (33 of 60)', '15.73->0.19 (39 of 60)']; starts agree on 1.000 of inked area; change made: mean 5.2 levels
+known 330x410 T 4.0: misfit in inked areas by start ['3.29->0.17 (45 of 52)', '14.68->0.17 (33 of 53)', '12.51->0.17 (39 of 46)']; starts agree on 1.000 of inked area; change made: mean 4.6 levels
+   against the true answer: where starts agree overall 0.995->0.995, fine detail 0.983->0.984, mean error 4.5->3.8
+   where they disagree overall 0.977->0.986, fine detail 0.862->0.930, mean error 12.2->14.7
+cloth 360x161 T 0.5: misfit in inked areas by start ['6.11->2.52 (57 of 57)', '20.09->2.52 (58 of 59)', '18.04->2.24 (50 of 60)']; starts agree on 1.000 of inked area; change made: mean 5.1 levels
+man 360x166 T 0.5: misfit in inked areas by start ['6.44->3.04 (50 of 55)', '30.61->3.02 (54 of 54)', '23.75->2.69 (53 of 55)']; starts agree on 0.999 of inked area; change made: mean 3.7 levels
+known 330x410 T 0.5: misfit in inked areas by start ['4.29->0.70 (40 of 40)', '15.79->0.74 (39 of 39)', '13.38->0.68 (40 of 41)']; starts agree on 0.999 of inked area; change made: mean 4.5 levels
+   against the true answer: where starts agree overall 0.995->0.996, fine detail 0.983->0.988, mean error 4.5->3.1
+   where they disagree overall 0.976->0.959, fine detail 0.840->0.671, mean error 9.3->11.4
+known 330x410 T 1.1: misfit in inked areas by start ['3.59->0.42 (38 of 38)', '15.43->0.42 (35 of 35)', '13.44->0.42 (37 of 37)']; starts agree on 1.000 of inked area; change made: mean 4.3 levels
+   against the true answer: where starts agree overall 0.995->0.998, fine detail 0.982->0.992, mean error 4.1->2.4
+   where they disagree none
+   grain in soft shading (std): page 8.7, undone 11.4, truth 11.5; grain undone vs truth r 0.958 (page vs truth 0.943); control made at T 2.3
+known 330x410 T 2.3: misfit in inked areas by start ['3.13->0.11 (43 of 43)', '14.80->0.11 (38 of 42)', '12.70->0.11 (43 of 43)']; starts agree on 1.000 of inked area; change made: mean 4.4 levels
+   against the true answer: where starts agree overall 0.995->0.996, fine detail 0.983->0.988, mean error 4.5->3.2
+   where they disagree none
+   grain in soft shading (std): page 8.7, undone 11.9, truth 11.0; grain undone vs truth r 0.953 (page vs truth 0.950); control made at T 1.1
+known 330x410 T 1.1: misfit in inked areas by start ['3.33->0.09 (37 of 39)', '15.23->0.09 (39 of 41)', '12.87->0.09 (40 of 41)']; starts agree on 1.000 of inked area; change made: mean 4.1 levels
+   against the true answer: where starts agree overall 0.995->0.998, fine detail 0.983->0.995, mean error 4.5->2.0
+   where they disagree none
+   grain in soft shading (std): page 8.7, undone 11.1, truth 11.0; grain undone vs truth r 0.977 (page vs truth 0.950); control made at T 1.1
+known 330x410 T 1.6: misfit in inked areas by start ['3.15->0.10 (34 of 41)', '14.98->0.10 (41 of 41)', '12.80->0.10 (35 of 40)']; starts agree on 1.000 of inked area; change made: mean 4.2 levels
+   against the true answer: where starts agree overall 0.995->0.997, fine detail 0.983->0.991, mean error 4.5->2.7
+   where they disagree none
+   grain in soft shading (std): page 8.7, undone 11.5, truth 11.0; grain undone vs truth r 0.963 (page vs truth 0.950); control made at T 1.1
+known 330x410 T 1.6: misfit in inked areas by start ['3.23->0.14 (35 of 40)', '15.17->0.14 (39 of 40)', '13.14->0.14 (37 of 40)']; starts agree on 1.000 of inked area; change made: mean 4.1 levels
+   against the true answer: where starts agree overall 0.995->0.999, fine detail 0.982->0.995, mean error 4.1->1.9
+   where they disagree none
+   grain in soft shading (std): page 8.7, undone 11.4, truth 11.5; grain undone vs truth r 0.973 (page vs truth 0.943); control made at T 2.3
+known 330x410 T 2.3: misfit in inked areas by start ['3.14->0.05 (32 of 42)', '15.01->0.05 (34 of 41)', '13.01->0.06 (39 of 42)']; starts agree on 1.000 of inked area; change made: mean 4.0 levels
+   against the true answer: where starts agree overall 0.995->1.000, fine detail 0.982->0.998, mean error 4.1->1.2
+   where they disagree none
+   grain in soft shading (std): page 8.7, undone 11.5, truth 11.5; grain undone vs truth r 0.988 (page vs truth 0.943); control made at T 2.3
+known 330x410 T 2.3: misfit in inked areas by start ['3.21->0.11 (42 of 43)', '14.87->0.11 (41 of 41)', '12.95->0.11 (41 of 43)']; starts agree on 1.000 of inked area; change made: mean 4.3 levels
+   against the true answer: where starts agree overall 0.994->0.998, fine detail 0.979->0.994, mean error 4.4->2.1
+   where they disagree none
+   grain in soft shading (std): page 8.3, undone 11.4, truth 11.6; grain undone vs truth r 0.969 (page vs truth 0.934); control made at T 4.0
+known 330x410 T 1.1: misfit in inked areas by start ['3.62->0.44 (35 of 36)', '15.26->0.44 (37 of 37)', '13.35->0.44 (37 of 38)']; starts agree on 1.000 of inked area; change made: mean 4.4 levels
+   against the true answer: where starts agree overall 0.994->0.997, fine detail 0.979->0.988, mean error 4.4->3.0
+   where they disagree none
+   grain in soft shading (std): page 8.3, undone 11.1, truth 11.6; grain undone vs truth r 0.942 (page vs truth 0.934); control made at T 4.0
+man 360x166 T 1.1: misfit in inked areas by start ['2.89->0.61 (49 of 51)', '28.92->0.61 (46 of 53)', '21.12->0.46 (36 of 55)']; starts agree on 1.000 of inked area; change made: mean 3.2 levels
+   grain in soft shading (std): page 8.4, undone 11.4
+man 360x166 T 1.6: misfit in inked areas by start ['2.05->0.06 (46 of 47)', '28.27->0.06 (43 of 55)', '20.72->0.06 (43 of 51)']; starts agree on 1.000 of inked area; change made: mean 3.0 levels
+   grain in soft shading (std): page 8.4, undone 11.4
+man 360x166 T 2.3: misfit in inked areas by start ['2.01->0.04 (49 of 58)', '28.08->0.04 (38 of 56)', '20.60->0.04 (56 of 56)']; starts agree on 1.000 of inked area; change made: mean 2.9 levels
+   grain in soft shading (std): page 8.4, undone 11.4
+cloth 360x161 T 1.6: misfit in inked areas by start ['2.96->0.16 (42 of 60)', '18.29->0.16 (58 of 60)', '15.81->0.16 (48 of 60)']; starts agree on 1.000 of inked area; change made: mean 5.1 levels
+   grain in soft shading (std): page 7.4, undone 13.9
+cloth 360x161 T 2.3: misfit in inked areas by start ['2.93->0.18 (32 of 56)', '18.14->0.18 (33 of 59)', '15.73->0.19 (39 of 60)']; starts agree on 1.000 of inked area; change made: mean 5.2 levels
+   grain in soft shading (std): page 7.4, undone 14.3
+bodyhalf 500x305 T 2.3: misfit in inked areas by start ['2.01->0.32 (16 of 31)', '10.76->0.32 (17 of 33)', '11.23->0.32 (12 of 31)']; starts agree on 1.000 of inked area; change made: mean 3.1 levels
+   grain in soft shading (std): page 2.4, undone 4.6
+tree 330x990 T 2.3: misfit in inked areas by start ['1.54->0.24 (19 of 23)', '35.15->0.24 (18 of 21)', '10.25->0.24 (17 of 22)']; starts agree on 1.000 of inked area; change made: mean 1.6 levels
+   grain in soft shading (std): page 38.2, undone 40.0
+ladies 300x1350 T 2.3: misfit in inked areas by start ['1.71->0.07 (24 of 24)', '18.07->0.07 (23 of 23)', '11.64->0.07 (24 of 24)']; starts agree on 1.000 of inked area; change made: mean 2.6 levels
+   grain in soft shading (std): page 5.4, undone 8.9
+known 330x410 T 2.3: misfit in inked areas by start ['4.18->0.53 (36 of 47)', '17.73->0.53 (38 of 43)', '14.52->0.54 (29 of 45)']; starts agree on 1.000 of inked area; change made: mean 6.1 levels
+   against the true answer: where starts agree overall 1.000->0.987, fine detail 1.000->0.964, mean error 0.1->6.1
+   where they disagree none
+   grain in soft shading (std): page 11.7, undone 17.7, truth 11.7; grain undone vs truth r 0.907 (page vs truth 1.000); control made at T 0.0
+known 330x410 T 2.3: misfit in inked areas by start ['2.99->0.16 (35 of 40)', '11.18->0.17 (38 of 41)', '10.28->0.17 (40 of 40)']; starts agree on 1.000 of inked area; change made: mean 4.0 levels
+   against the true answer: where starts agree overall 0.968->0.977, fine detail 0.905->0.925, mean error 9.1->7.7
+   where they disagree none
+   grain in soft shading (std): page 4.5, undone 7.0, truth 12.1; grain undone vs truth r 0.778 (page vs truth 0.772); control made at T -1.0
+known 330x410 T 2.3: misfit in inked areas by start ['3.56->0.27 (36 of 43)', '14.37->0.27 (31 of 42)', '12.91->0.26 (33 of 44)']; starts agree on 1.000 of inked area; change made: mean 5.1 levels
+   against the true answer: where starts agree overall 0.991->0.994, fine detail 0.976->0.976, mean error 4.6->4.4
+   where they disagree none
+   grain in soft shading (std): page 7.5, undone 11.8, truth 11.9; grain undone vs truth r 0.921 (page vs truth 0.950); control made at T -0.6
+known 330x410 T 2.3: misfit in inked areas by start ['2.57->0.09 (36 of 36)', '8.28->0.09 (36 of 36)', '7.30->0.09 (30 of 37)']; starts agree on 1.000 of inked area; change made: mean 3.2 levels
+   against the true answer: where starts agree overall 0.938->0.949, fine detail 0.806->0.834, mean error 13.0->11.6
+   where they disagree none
+   grain in soft shading (std): page 2.6, undone 4.2, truth 12.4; grain undone vs truth r 0.561 (page vs truth 0.567); control made at T -1.5
+bodyhalf 500x305 T 4.0: misfit in inked areas by start ['1.82->0.31 (17 of 36)', '10.41->0.31 (18 of 35)', '11.16->0.31 (13 of 35)']; starts agree on 1.000 of inked area; change made: mean 3.0 levels
+   grain in soft shading (std): page 2.4, undone 4.4
+body 1000x610 T 2.3: misfit in inked areas by start ['1.87->0.03 (15 of 15)', '5.29->0.04 (14 of 14)', '4.42->0.03 (14 of 14)']; starts agree on 1.000 of inked area; change made: mean 2.6 levels
+   grain in soft shading (std): page 0.9, undone 2.8

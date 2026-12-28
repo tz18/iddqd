@@ -951,3 +951,15 @@ Milton watercolours are not or only partly covered. The Blake Archive refuses au
 ## Signposts by a stile or fence (art_commons_stiles.py; results/art_commons_stiles.txt)
 The 238 best titles of the first list were checked by eye by the project owner: none is the source. A half-remembered stile and fence gave a second list: 455 new titles with a stile, fence or gate and a
 sign or post, plus 62 that were in the first list's fold-out.
+
+## Undoing the smoothing on LP1 (art_lp1_native.py, art_lp1_collapse.py, art_lp1_grid.py, art_lp1_undo.py; results/art_lp1_*.txt, results/lp1_undone_*.png, lp1_undo_before_after.png)
+LP1 = images 0-16. Four soft-shaded drawings: tree (3-4), bearded man (6-9), ladies (10-13), lying figure (14-16). Hard-edged enlargement undone: ladies 900x1350 per page (150 dpi), tree 660x990 (110), man
+629x943 (105); the lying figure shows none. art_lp1_native.py found only the last enlargement of some (e.g. 1740 for the tree); art_lp1_collapse.py and art_lp1_grid.py give the sizes used.
+G'MIC 1.5.7.1 smoothing is undone by repeated correction; three different starts reach the same answer everywhere, so little is ambiguous under this recipe.
+Control with a known answer (public-domain drawing, same filter, enlargement and JPEG): mean error 4.1 -> 1.2 levels, fine detail r 0.982 -> 0.998, grain 8.7 -> 11.5 (truth 11.5) with the right strength;
+with a wrong strength error 1.9-3.8 and grain r 0.94-0.97.
+LP1 result: outlines hardly change (mean change 2-5 levels); streaks in the soft shading become grain.
+Leftover misfit falls from 0.5-1.6 levels at the menu strength 1.1 to 0.04-0.24 at 2.3 on man, ladies, cloth and tree; 1.6 does as well where tried (man, cloth). On controls a too-weak setting also leaves
+a large misfit (0.4) and a too-strong one does not, so this points to 'stronger than 1.1', not to an exact value.
+Limits: controls that were never smoothed (or only blurred) also gain grain when 'undone' (11.7 -> 17.7; blur 0.6: 7.5 -> 11.8), so the grain is evidence only if the filter was used. A blurred control
+can be fitted about as well (0.09-0.27) as the pages, so the fit does not prove the filter on LP1. Whatever came before the smoothing is not undone.
