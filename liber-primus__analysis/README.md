@@ -971,3 +971,8 @@ Only the correction from the native grid is added to the page, runes are left ex
 image 10 12 %, because that page was resampled once more). The tree and the man were enlarged twice (660 -> 1740 and 630 -> 1771 -> page). Pages 0 and 2 hold only text.
 Strength 2.3 is a working value (see the section above), and the grain is real only if this filter was used. The cicadas and the vine (image 1) are clean black-and-white art with no sign of the filter: treat
 their reversal as a formality.
+
+## Halos in the reversed LP1 pages (art_lp1_halo.py, art_lp1_faint.py; results/art_lp1_halo.txt, art_lp1_faint.txt, lp1_halo_check.png)
+The first version of results/lp1_reversed sharpened a faint line that runs parallel to the ink (about 7-12 native pixels out) into visible dashes: on image 3 marks of 6+ levels in that band rose from 1.0 % to 5.6 %.
+The faint line itself is on the original pages (1-6 levels). Hardly anything was put on pure white paper (at most 0.2 % of it). art_lp1_faint.py, run after art_lp1_pages.py, puts near-blank paper back as printed;
+the band is at 1.0 % again. Grain in the soft shading is unchanged and still depends on the filter being the right one. lp1_halo_check.png: page left, reversed right, darkness x15.

@@ -1,0 +1,69 @@
+BEFORE art_lp1_faint.py
+control made-0.6 (made/undone at 2.3)
+   page      2-4px: mean 12.08, marked 0.86, >=6 levels 0.656 | 4-7px: mean 9.22, marked 0.69, >=6 levels 0.510 | 7-12px: mean 9.24, marked 0.66, >=6 levels 0.519 | 12-20px: mean 9.39, marked 0.67, >=6 levels 0.532 | 20-40px: mean 6.74, marked 0.55, >=6 levels 0.413
+   reversed  2-4px: mean 9.30, marked 0.67, >=6 levels 0.525 | 4-7px: mean 7.74, marked 0.52, >=6 levels 0.415 | 7-12px: mean 8.26, marked 0.52, >=6 levels 0.438 | 12-20px: mean 8.53, marked 0.53, >=6 levels 0.459 | 20-40px: mean 6.33, marked 0.42, >=6 levels 0.355
+   truth     2-4px: mean 9.00, marked 0.59, >=6 levels 0.519 | 4-7px: mean 7.98, marked 0.52, >=6 levels 0.448 | 7-12px: mean 8.69, marked 0.56, >=6 levels 0.497 | 12-20px: mean 9.06, marked 0.60, >=6 levels 0.523 | 20-40px: mean 6.58, marked 0.48, >=6 levels 0.409
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 3.81, whitened to 0: 0.22
+control made-1.0 (made/undone at 2.3)
+   page      2-4px: mean 14.35, marked 0.96, >=6 levels 0.770 | 4-7px: mean 10.32, marked 0.78, >=6 levels 0.560 | 7-12px: mean 9.44, marked 0.69, >=6 levels 0.531 | 12-20px: mean 9.91, marked 0.72, >=6 levels 0.564 | 20-40px: mean 7.81, marked 0.61, >=6 levels 0.454
+   reversed  2-4px: mean 11.63, marked 0.86, >=6 levels 0.672 | 4-7px: mean 8.74, marked 0.61, >=6 levels 0.478 | 7-12px: mean 8.29, marked 0.54, >=6 levels 0.453 | 12-20px: mean 8.84, marked 0.56, >=6 levels 0.479 | 20-40px: mean 7.07, marked 0.48, >=6 levels 0.404
+   truth     2-4px: mean 7.28, marked 0.51, >=6 levels 0.432 | 4-7px: mean 7.47, marked 0.47, >=6 levels 0.408 | 7-12px: mean 7.94, marked 0.51, >=6 levels 0.448 | 12-20px: mean 8.91, marked 0.60, >=6 levels 0.517 | 20-40px: mean 7.30, marked 0.52, >=6 levels 0.440
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 3.40, whitened to 0: 0.22
+control made-1.5 (made/undone at 2.3)
+   page      2-4px: mean 17.26, marked 1.00, >=6 levels 0.923 | 4-7px: mean 11.53, marked 0.90, >=6 levels 0.627 | 7-12px: mean 10.12, marked 0.74, >=6 levels 0.561 | 12-20px: mean 11.46, marked 0.82, >=6 levels 0.647 | 20-40px: mean 9.94, marked 0.74, >=6 levels 0.558
+   reversed  2-4px: mean 15.04, marked 0.99, >=6 levels 0.862 | 4-7px: mean 9.84, marked 0.76, >=6 levels 0.552 | 7-12px: mean 8.88, marked 0.60, >=6 levels 0.487 | 12-20px: mean 10.18, marked 0.66, >=6 levels 0.560 | 20-40px: mean 8.90, marked 0.59, >=6 levels 0.494
+   truth     2-4px: mean 4.84, marked 0.37, >=6 levels 0.294 | 4-7px: mean 7.07, marked 0.44, >=6 levels 0.370 | 7-12px: mean 7.71, marked 0.48, >=6 levels 0.413 | 12-20px: mean 9.64, marked 0.61, >=6 levels 0.530 | 20-40px: mean 8.84, marked 0.57, >=6 levels 0.489
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 2.97, whitened to 0: 0.21
+control made0.0 (made/undone at 2.3)
+   page      2-4px: mean 9.94, marked 0.67, >=6 levels 0.541 | 4-7px: mean 7.94, marked 0.55, >=6 levels 0.452 | 7-12px: mean 8.22, marked 0.56, >=6 levels 0.476 | 12-20px: mean 7.60, marked 0.55, >=6 levels 0.457 | 20-40px: mean 4.45, marked 0.35, >=6 levels 0.291
+   reversed  2-4px: mean 8.18, marked 0.53, >=6 levels 0.446 | 4-7px: mean 7.14, marked 0.45, >=6 levels 0.378 | 7-12px: mean 7.60, marked 0.46, >=6 levels 0.401 | 12-20px: mean 7.08, marked 0.44, >=6 levels 0.380 | 20-40px: mean 4.30, marked 0.29, >=6 levels 0.237
+   truth     2-4px: mean 9.87, marked 0.60, >=6 levels 0.542 | 4-7px: mean 7.92, marked 0.53, >=6 levels 0.454 | 7-12px: mean 8.21, marked 0.55, >=6 levels 0.477 | 12-20px: mean 7.59, marked 0.54, >=6 levels 0.458 | 20-40px: mean 4.44, marked 0.35, >=6 levels 0.292
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 4.26, whitened to 0: 0.18
+control made1.1 (made/undone at 2.3)
+   page      2-4px: mean 11.49, marked 0.88, >=6 levels 0.619 | 4-7px: mean 10.32, marked 0.94, >=6 levels 0.580 | 7-12px: mean 13.18, marked 0.98, >=6 levels 0.779 | 12-20px: mean 11.93, marked 0.99, >=6 levels 0.721 | 20-40px: mean 7.96, marked 0.93, >=6 levels 0.475
+   reversed  2-4px: mean 9.19, marked 0.71, >=6 levels 0.509 | 4-7px: mean 8.83, marked 0.77, >=6 levels 0.488 | 7-12px: mean 12.34, marked 0.85, >=6 levels 0.677 | 12-20px: mean 10.89, marked 0.84, >=6 levels 0.625 | 20-40px: mean 7.13, marked 0.69, >=6 levels 0.425
+   truth     2-4px: mean 9.12, marked 0.58, >=6 levels 0.516 | 4-7px: mean 7.79, marked 0.51, >=6 levels 0.441 | 7-12px: mean 8.54, marked 0.55, >=6 levels 0.487 | 12-20px: mean 8.88, marked 0.59, >=6 levels 0.509 | 20-40px: mean 6.18, marked 0.46, >=6 levels 0.390
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 2.62, whitened to 0: 0.22
+control made2.3 (made/undone at 2.3)
+   page      2-4px: mean 11.34, marked 0.85, >=6 levels 0.606 | 4-7px: mean 9.20, marked 0.77, >=6 levels 0.506 | 7-12px: mean 9.92, marked 0.81, >=6 levels 0.542 | 12-20px: mean 10.56, marked 0.92, >=6 levels 0.581 | 20-40px: mean 7.56, marked 0.89, >=6 levels 0.443
+   reversed  2-4px: mean 8.96, marked 0.65, >=6 levels 0.501 | 4-7px: mean 7.71, marked 0.58, >=6 levels 0.425 | 7-12px: mean 8.72, marked 0.62, >=6 levels 0.477 | 12-20px: mean 9.38, marked 0.70, >=6 levels 0.525 | 20-40px: mean 6.63, marked 0.59, >=6 levels 0.397
+   truth     2-4px: mean 8.92, marked 0.57, >=6 levels 0.508 | 4-7px: mean 7.65, marked 0.50, >=6 levels 0.434 | 7-12px: mean 8.67, marked 0.55, >=6 levels 0.488 | 12-20px: mean 8.99, marked 0.59, >=6 levels 0.512 | 20-40px: mean 6.31, marked 0.47, >=6 levels 0.396
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 2.46, whitened to 0: 0.32
+control made4.0 (made/undone at 2.3)
+   page      2-4px: mean 11.37, marked 0.85, >=6 levels 0.609 | 4-7px: mean 9.03, marked 0.74, >=6 levels 0.491 | 7-12px: mean 9.82, marked 0.74, >=6 levels 0.540 | 12-20px: mean 10.44, marked 0.83, >=6 levels 0.585 | 20-40px: mean 8.08, marked 0.84, >=6 levels 0.474
+   reversed  2-4px: mean 8.89, marked 0.65, >=6 levels 0.497 | 4-7px: mean 7.50, marked 0.53, >=6 levels 0.409 | 7-12px: mean 8.70, marked 0.57, >=6 levels 0.472 | 12-20px: mean 9.20, marked 0.61, >=6 levels 0.509 | 20-40px: mean 7.22, marked 0.56, >=6 levels 0.423
+   truth     2-4px: mean 8.68, marked 0.57, >=6 levels 0.501 | 4-7px: mean 7.41, marked 0.49, >=6 levels 0.420 | 7-12px: mean 8.66, marked 0.55, >=6 levels 0.489 | 12-20px: mean 9.22, marked 0.61, >=6 levels 0.528 | 20-40px: mean 7.15, marked 0.51, >=6 levels 0.433
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 2.77, whitened to 0: 0.31
+image 3
+   page      2-4px: mean 0.41, marked 0.21, >=6 levels 0.013 | 4-7px: mean 0.24, marked 0.18, >=6 levels 0.003 | 7-12px: mean 0.73, marked 0.35, >=6 levels 0.010 | 12-20px: mean 0.20, marked 0.18, >=6 levels 0.001 | 20-40px: mean 0.17, marked 0.16, >=6 levels 0.000
+   reversed  2-4px: mean 0.35, marked 0.17, >=6 levels 0.011 | 4-7px: mean 0.21, marked 0.14, >=6 levels 0.005 | 7-12px: mean 0.91, marked 0.26, >=6 levels 0.056 | 12-20px: mean 0.14, marked 0.09, >=6 levels 0.004 | 20-40px: mean 0.15, marked 0.12, >=6 levels 0.002
+   on paper that was pure white: 0.0020 newly marked, 0.00003 by 6+; on faintly marked paper mean |change| 0.84, whitened to 0: 0.27
+image 6
+   page      2-4px: mean 2.22, marked 0.33, >=6 levels 0.130 | 4-7px: mean 1.57, marked 0.31, >=6 levels 0.074 | 7-12px: mean 1.10, marked 0.34, >=6 levels 0.031 | 12-20px: mean 0.58, marked 0.32, >=6 levels 0.014 | 20-40px: mean 0.06, marked 0.06, >=6 levels 0.000
+   reversed  2-4px: mean 2.04, marked 0.29, >=6 levels 0.123 | 4-7px: mean 1.39, marked 0.26, >=6 levels 0.070 | 7-12px: mean 1.01, marked 0.22, >=6 levels 0.050 | 12-20px: mean 0.39, marked 0.14, >=6 levels 0.014 | 20-40px: mean 0.05, marked 0.04, >=6 levels 0.001
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 1.02, whitened to 0: 0.28
+image 13
+   page      2-4px: mean 3.31, marked 0.55, >=6 levels 0.170 | 4-7px: mean 2.75, marked 0.65, >=6 levels 0.120 | 7-12px: mean 2.79, marked 0.71, >=6 levels 0.121 | 12-20px: mean 2.49, marked 0.70, >=6 levels 0.111 | 20-40px: mean 1.25, marked 0.46, >=6 levels 0.054
+   reversed  2-4px: mean 2.87, marked 0.46, >=6 levels 0.155 | 4-7px: mean 2.37, marked 0.49, >=6 levels 0.112 | 7-12px: mean 2.43, marked 0.43, >=6 levels 0.136 | 12-20px: mean 2.22, marked 0.33, >=6 levels 0.140 | 20-40px: mean 1.01, marked 0.21, >=6 levels 0.058
+   on paper that was pure white: 0.0003 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 1.66, whitened to 0: 0.41
+image 14
+   page      2-4px: mean 1.15, marked 0.25, >=6 levels 0.043 | 4-7px: mean 1.77, marked 0.20, >=6 levels 0.094 | 7-12px: mean 1.65, marked 0.15, >=6 levels 0.098 | 12-20px: mean 1.79, marked 0.17, >=6 levels 0.108 | 20-40px: mean 1.37, marked 0.17, >=6 levels 0.086
+   reversed  2-4px: mean 1.11, marked 0.25, >=6 levels 0.043 | 4-7px: mean 1.62, marked 0.20, >=6 levels 0.087 | 7-12px: mean 1.53, marked 0.13, >=6 levels 0.090 | 12-20px: mean 1.65, marked 0.13, >=6 levels 0.099 | 20-40px: mean 1.28, marked 0.14, >=6 levels 0.079
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 1.67, whitened to 0: 0.17
+AFTER
+image 3
+   page      2-4px: mean 0.41, marked 0.21, >=6 levels 0.013 | 4-7px: mean 0.24, marked 0.18, >=6 levels 0.003 | 7-12px: mean 0.73, marked 0.35, >=6 levels 0.010 | 12-20px: mean 0.20, marked 0.18, >=6 levels 0.001 | 20-40px: mean 0.17, marked 0.16, >=6 levels 0.000
+   reversed  2-4px: mean 0.35, marked 0.17, >=6 levels 0.011 | 4-7px: mean 0.23, marked 0.17, >=6 levels 0.003 | 7-12px: mean 0.73, marked 0.35, >=6 levels 0.010 | 12-20px: mean 0.20, marked 0.18, >=6 levels 0.001 | 20-40px: mean 0.17, marked 0.16, >=6 levels 0.000
+   on paper that was pure white: 0.0015 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 0.11, whitened to 0: 0.05
+image 6
+   page      2-4px: mean 2.22, marked 0.33, >=6 levels 0.130 | 4-7px: mean 1.57, marked 0.31, >=6 levels 0.074 | 7-12px: mean 1.10, marked 0.34, >=6 levels 0.031 | 12-20px: mean 0.58, marked 0.32, >=6 levels 0.014 | 20-40px: mean 0.06, marked 0.06, >=6 levels 0.000
+   reversed  2-4px: mean 2.04, marked 0.29, >=6 levels 0.123 | 4-7px: mean 1.45, marked 0.30, >=6 levels 0.070 | 7-12px: mean 1.02, marked 0.34, >=6 levels 0.028 | 12-20px: mean 0.55, marked 0.32, >=6 levels 0.012 | 20-40px: mean 0.06, marked 0.06, >=6 levels 0.000
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 0.55, whitened to 0: 0.04
+image 13
+   page      2-4px: mean 3.31, marked 0.55, >=6 levels 0.170 | 4-7px: mean 2.75, marked 0.65, >=6 levels 0.120 | 7-12px: mean 2.79, marked 0.71, >=6 levels 0.121 | 12-20px: mean 2.49, marked 0.70, >=6 levels 0.111 | 20-40px: mean 1.25, marked 0.46, >=6 levels 0.054
+   reversed  2-4px: mean 2.87, marked 0.46, >=6 levels 0.155 | 4-7px: mean 2.49, marked 0.58, >=6 levels 0.110 | 7-12px: mean 2.62, marked 0.69, >=6 levels 0.103 | 12-20px: mean 2.38, marked 0.69, >=6 levels 0.090 | 20-40px: mean 1.21, marked 0.45, >=6 levels 0.043
+   on paper that was pure white: 0.0003 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 0.74, whitened to 0: 0.05
+image 14
+   page      2-4px: mean 1.15, marked 0.25, >=6 levels 0.043 | 4-7px: mean 1.77, marked 0.20, >=6 levels 0.094 | 7-12px: mean 1.65, marked 0.15, >=6 levels 0.098 | 12-20px: mean 1.79, marked 0.17, >=6 levels 0.108 | 20-40px: mean 1.37, marked 0.17, >=6 levels 0.086
+   reversed  2-4px: mean 1.11, marked 0.25, >=6 levels 0.043 | 4-7px: mean 1.62, marked 0.20, >=6 levels 0.087 | 7-12px: mean 1.53, marked 0.13, >=6 levels 0.089 | 12-20px: mean 1.69, marked 0.16, >=6 levels 0.100 | 20-40px: mean 1.33, marked 0.17, >=6 levels 0.082
+   on paper that was pure white: 0.0000 newly marked, 0.00000 by 6+; on faintly marked paper mean |change| 0.96, whitened to 0: 0.03

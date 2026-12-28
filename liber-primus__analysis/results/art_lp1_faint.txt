@@ -1,0 +1,15 @@
+image 1: 0.779 of the page is near-blank and now as printed; 0.0005 of pixels put back
+image 3: 0.533 of the page is near-blank and now as printed; 0.0552 of pixels put back
+image 4: 0.552 of the page is near-blank and now as printed; 0.0502 of pixels put back
+image 5: 0.942 of the page is near-blank and now as printed; 0.0005 of pixels put back
+image 6: 0.682 of the page is near-blank and now as printed; 0.0347 of pixels put back
+image 7: 0.683 of the page is near-blank and now as printed; 0.0354 of pixels put back
+image 8: 0.668 of the page is near-blank and now as printed; 0.0344 of pixels put back
+image 9: 0.722 of the page is near-blank and now as printed; 0.0374 of pixels put back
+image 10: 0.582 of the page is near-blank and now as printed; 0.2114 of pixels put back
+image 11: 0.574 of the page is near-blank and now as printed; 0.2143 of pixels put back
+image 12: 0.586 of the page is near-blank and now as printed; 0.2132 of pixels put back
+image 13: 0.586 of the page is near-blank and now as printed; 0.2230 of pixels put back
+image 14: 0.793 of the page is near-blank and now as printed; 0.0209 of pixels put back
+image 15: 0.852 of the page is near-blank and now as printed; 0.0209 of pixels put back
+image 16: 0.835 of the page is near-blank and now as printed; 0.0209 of pixels put back
