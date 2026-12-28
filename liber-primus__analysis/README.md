@@ -923,3 +923,9 @@ Missing step not found. Not scored: A_retinex, A_unsharp_5_2, B_dilate1, B_photo
 - art_signpost_dots.py: for the free dots of 39 (2 of 3 pass the distance limit) it works: ring and rays come back, r 0.72, rays beyond distance alone 0.61. It peaks at angle step 30
   (15: 0.37, 45: -0.03, 60: 0.44) and tensor smoothness 2.3 (1.1: 0.38, 3: 0.29), the values found on the mayfly. T was chosen on this post, the angle was not.
   So there the picture before the smoothing was just plain dots. Only two dots.
+
+## Signpost source search: not found
+results/signpost_shape_17.png and _39.png are cleaned shapes for a reverse image search. Commons throttled the search API and thumbnails (429), Geograph's robots.txt bars
+Anthropic agents, and the fandom wiki refused (403); none was worked around. Five Commons category pages list 354 photos, checked by title only; no lead.
+Both shapes have three bars that shorten in the same order (wide, medium, small) with similar spacing ratios (about 1.6 and 1.7), but the small bar tilts differently.
+They may be one kind of object, or one object from two sides; not tested.
