@@ -908,3 +908,18 @@ earlier recipe scores counted the correct highlight as an error.
   layers, other interpolation, iterations and free filter controls gain little (best test error 1.155-1.21). Best dot scores about 0.78-0.81 and 0.79-0.85.
 - art_ceiling.py: trees trained on one half of the insect, with no recipe, reach 0.77/0.86 on the other half: the same ceiling. On a remake with a known recipe the
   same learner reaches r 0.990 (page 0.934), though only 0.78 on fine detail, so it is a rough guide, not a proof that nothing is left to find.
+
+## GIMP filters after the contrast step, exact pixels (art_prefilter2_make.py, art_prefilter2.py; results art_prefilter2_scores.txt)
+122 of 128 inputs scored, 24 runs each. Best cartoon radius 3: test error 1.198 against 1.265 without a filter; no better than recipes already found (1.155-1.21).
+Missing step not found. Not scored: A_retinex, A_unsharp_5_2, B_dilate1, B_photocopy_r20_s0.5_b0.2_w0.2, B_retinex, B_unsharp_5_2.
+
+## Signposts, images 17-19 and 39
+- art_signposts.py: the four posts compared on 17 and 19 are one drawing, repeated and turned (r 0.996). 39 is a different drawing, so there is no second copy to combine.
+  About 9 % of pixels in the box on 17 still carry tone (mayfly 26 %); the inside of the post is clipped to black.
+- art_signpost_ring.py, art_signpost_outline.py: a plain solid shape through the smoothing gives a gap and a grey line, so the outlines might have been a boosted halo.
+  Rejected: on 17 a plain constant-distance line fits as well (r 0.61 both; error 50.6 against 52.8), and the page's lines are straight, crisp and open at the corners.
+- art_signpost_undo.py: page thresholded to black/white (rays removed), smoothed again. Over the whole post this does no better than distance from ink alone, and the remake has a
+  halo round the post that the page lacks.
+- art_signpost_dots.py: for the free dots of 39 (2 of 3 pass the distance limit) it works: ring and rays come back, r 0.72, rays beyond distance alone 0.61. It peaks at angle step 30
+  (15: 0.37, 45: -0.03, 60: 0.44) and tensor smoothness 2.3 (1.1: 0.38, 3: 0.29), the values found on the mayfly. T was chosen on this post, the angle was not.
+  So there the picture before the smoothing was just plain dots. Only two dots.
