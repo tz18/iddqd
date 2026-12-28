@@ -929,3 +929,8 @@ results/signpost_shape_17.png and _39.png are cleaned shapes for a reverse image
 Anthropic agents, and the fandom wiki refused (403); none was worked around. Five Commons category pages list 354 photos, checked by title only; no lead.
 Both shapes have three bars that shorten in the same order (wide, medium, small) with similar spacing ratios (about 1.6 and 1.7), but the small bar tilts differently.
 They may be one kind of object, or one object from two sides; not tested.
+
+## Old Commons searched by title (art_commons_titles.py, art_commons_find.py, art_commons_page.py; results/art_commons_candidates.txt)
+The Internet Archive holds monthly copies of Wikimedia Commons with a title list per day. Lists for uploads before 2014 are fetched and searched for signpost-like titles in several
+languages; the candidates are year-dated file names, best titles first. No photo has been looked at yet: single photos cannot be taken out of the archives from this environment and Commons throttles
+it. Known gaps: September 2012 and some days of 2004-2007 were not served. A photo whose title does not mention a post or cross is missed.
