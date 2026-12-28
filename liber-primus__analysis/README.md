@@ -941,3 +941,13 @@ image removes the text. That leaves about eight clear stars on the left of the t
 angles are too ragged to test: no step from 22.5 to 90 deg stands out (30 deg: p 0.26). So the look fits the smoothing filter, but the 30 deg signature is not confirmed here.
 Two earlier automatic counts (171 and 55 "specks") were mostly scraps of text and were discarded.
 The candidate page now links titles containing "^" to a Commons search, because the real character is unknown.
+
+## Is the ladies picture traced from Blake? (results/art_ladies_clean.png: the drawing with the text removed)
+Looked by eye through small page images of four public-domain books on archive.org: Jerusalem (1877 facsimile, 100 plates), America, The Drawings and Engravings of William Blake (1922) and
+The Engravings of William Blake (1912). Page images were picked by darkness, so a pale picture page could have been skipped. No match. Closest: Jerusalem plate 81 (nude, arm across the chest, but short
+hair, separate legs) and plate 32 (Vala under a raised veil, but in profile with the arm raised). This does not rule Blake out: Visions, Thel, Milton, Urizen, Night Thoughts, the Dante and
+Milton watercolours are not or only partly covered. The Blake Archive refuses automated visits and was not used.
+
+## Signposts by a stile or fence (art_commons_stiles.py; results/art_commons_stiles.txt)
+The 238 best titles of the first list were checked by eye by the project owner: none is the source. A half-remembered stile and fence gave a second list: 455 new titles with a stile, fence or gate and a
+sign or post, plus 62 that were in the first list's fold-out.
