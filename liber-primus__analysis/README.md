@@ -881,3 +881,8 @@ JPEG specks do not: the page is no darker at their positions (0.83 against 0.88)
 start at leg sides and line ends (nearer to ends than random, p 0.013), which hints at a rough-edged filter input; not confirmed. art_reachable.py
 (can any input give the page at a given angle?) cannot tell angles apart even on a known remake and is not evidence. Reversal with the final recipe
 recovers the input of the remake almost fully (r 0.998 detail) but still not the page's source (detail 0.71 -> 0.65): the recipe, not the method, is the limit.
+
+## gimp_dissolve_check.py (results/gimp_dissolve_check.txt)
+The simplest form of the GIMP proof, also printed on the public report. A black layer at 50 % Dissolve is exported from GIMP (400x400, layer at the
+origin); dots of image 74 in sparse areas must then lie on black pixels. 936 dots: 99.6 % (GIMP 2.8.10) and 99.7 % (2.10.36) do; with the pattern
+moved, even by one pixel, 48-54 %.
