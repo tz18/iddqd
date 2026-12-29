@@ -1000,3 +1000,11 @@ Composition is identical for every walk (each visits 0-255 once), so only order-
 bigram log-likelihood (Blake; real English -2.5, random -4.9), steps of +/-1, share of ascending steps; reference 2000
 uniform random rooted trees walked the same way. All 48 scores within |z| < 1.8; bigram scores -4.8 to -5.1. No text,
 no counting runs: read in walk order the block looks like any random tree.
+
+## base59_tree_wisdom.py (results/base59_tree_wisdom.txt)
+The base-59 tree combined with the 2013 CicadaOS wisdom/folly file (3,368 bytes, identical): byte substitution by
+each walk order (and inverse) and by the parent map; XOR with walk orders and with the parent values; 256-byte chunks
+transposed by each walk (and inverse); tree decoding (each byte picks a child, a leaf outputs its number). Scored by
+printable share, longest printable run, zlib ratio, English letter bigrams, file magics; reference 1,000 uniform random
+rooted trees. 23 variants, 91 scores: largest |z| 2.0 (chance for 91), no magic. (Importing base59_tree_read reruns
+that script; its output is cut from this results file.)
