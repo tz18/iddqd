@@ -989,6 +989,6 @@ alphabet, the pointers i -> V[i] form ONE rooted tree: a single component whose 
 V[189] = '3C' = 189; 95 leaves, depth 38. A random 256-value array does this 0.33-0.39% of the time (p ~ 0.004; the
 reading is the natural one for a 59-symbol alphabet, not the result of a search). Plain base 60 (2 components) and
 base 59 with f counted as a digit (4-5 components) are not trees, which is why base60_functional_graph.py saw nothing.
-Transcription errors found in lp.json (checked on the JPGs: 'l' rises 6-7 px above the digits, 'I'/'L'/'1' do not):
+Transcription errors in lp.json, now FIXED there (checked on the JPGs: 'l' rises 6-7 px above the digits, 'I'/'L'/'1' do not):
 cell 45 '1L' is 1l, 50 '0L' is 0l, 165 '0l' is 0I, 172 '2s' is 2S, 246 '3i' is 3I. The tree holds with either reading.
 Earlier base-60 tests (base60_block_rsa, ec_points, ed448_points) used the 5 wrong cells and the base-60 values.
