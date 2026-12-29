@@ -1015,3 +1015,7 @@ that script; its output is cut from this results file.)
 blocks each. One hit: values #191-193 written out, 33 | 0 | 155 (cells 0X 00 2Z) contain '3301' across a value
 boundary (P 0.04-0.05 for that check, 12 checks run: chance). Big number: 0 (random 0.06-0.09). Runs summing to 3301:
 3 in base 60 (random 1.8, P .27), 0 in base 59. Totals 33006 (base 60) and 32499 (base 59). Nothing beyond chance.
+
+Little-endian base-60 reading (pair 'ab' = 60*b + a; a table circulated with three 3301s): reproduced exactly from
+lp.json. 3301 = '1t', at cells 32, 111, 197. 20 distinct pairs occur 3+ times; with 58 first digits '1' and 7 second
+digits 't', 1t is expected 1.6 times and P(>= 3) = 0.20 (digits shuffled). 3302 ('2t') also occurs 3 times. Chance.
