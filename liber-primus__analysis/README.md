@@ -1008,3 +1008,10 @@ transposed by each walk (and inverse); tree decoding (each byte picks a child, a
 printable share, longest printable run, zlib ratio, English letter bigrams, file magics; reference 1,000 uniform random
 rooted trees. 23 variants, 91 scores: largest |z| 2.0 (chance for 91), no magic. (Importing base59_tree_read reruns
 that script; its output is cut from this results file.)
+
+## base59_3301.py (results/base59_3301.txt)
+3301 in the number block, base-60 and base-59 readings: adjacent values (33, 1), '3301' in the values written out,
+'3301' in the block as one big number, contiguous runs summing to 3301, total, tree paths (base 59); 5,000 random
+blocks each. One hit: values #191-193 written out, 33 | 0 | 155 (cells 0X 00 2Z) contain '3301' across a value
+boundary (P 0.04-0.05 for that check, 12 checks run: chance). Big number: 0 (random 0.06-0.09). Runs summing to 3301:
+3 in base 60 (random 1.8, P .27), 0 in base 59. Totals 33006 (base 60) and 32499 (base 59). Nothing beyond chance.

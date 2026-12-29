@@ -1,0 +1,17 @@
+
+base 60: total of values 33006
+  pairs (33, 1)                                 0   random   0.00  P(>= real) 1.000
+  '3301' in value digits                        1   random   0.04  P(>= real) 0.042
+  '3301' in big number                          0   random   0.06  P(>= real) 1.000
+  runs summing to 3301                          3   random   1.80  P(>= real) 0.266
+  total = 3301                                  0   random   0.00  P(>= real) 1.000
+
+base 59: total of values 32499
+  pairs (33, 1)                                 0   random   0.00  P(>= real) 1.000
+  '3301' in value digits                        1   random   0.05  P(>= real) 0.049
+  '3301' in big number                          0   random   0.09  P(>= real) 1.000
+  runs summing to 3301                          0   random   1.81  P(>= real) 1.000
+  total = 3301                                  0   random   0.00  P(>= real) 1.000
+  tree paths (node numbers) summing to 3301     0
+base 60: 3301 in written-out values starts in value #191: [33, 0, 155, 159] ['0X', '00', '2Z', '2d']
+base 59: 3301 in written-out values starts in value #191: [33, 0, 153, 157] ['0X', '00', '2Z', '2d']
