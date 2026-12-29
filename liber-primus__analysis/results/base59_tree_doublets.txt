@@ -1,13 +1,7 @@
-text doublets: 0.67% observed vs 3.45% chance = ratio 0.19
-event                                       obs expected  ratio P(<=obs) P(>=obs)
-edge child=parent mod 29                      8     7.94   1.01    0.599    0.547
-edge child=parent mod 59                      5     3.42   1.46    0.872    0.260
-edge child=parent mod 60                      8     3.33   2.41    0.994    0.018
-edge |child-parent| = 1                       2     1.98   1.01    0.680    0.577
-preorder neighbours equal mod 29              7     7.81   0.90    0.483    0.671
-postorder neighbours equal mod 29             7     7.77   0.90    0.480    0.663
-breadth-first neighbours equal mod 29         9     7.75   1.16    0.741    0.378
-in-order neighbours equal mod 29             11     7.84   1.40    0.903    0.162
-adjacent cells equal value                    0     1.00   0.00    0.357    1.000
-adjacent cells same 2nd digit                 2     4.26   0.47    0.189    0.934
-adjacent cells same 1st digit                57    56.20   1.01    0.585    0.477
+text doublets: written neighbours equal 0.67% vs 3.45% chance = ratio 0.19
+event                                        obs expected  ratio  P(<=)  P(>=)
+child next to parent in writing              2.0     1.97   1.01  0.688  0.587
+child and parent in same printed row         7.0     7.00   1.00  0.597  0.550
+child and parent on same page               76.0    86.52   0.88  0.086  0.933
+adjacent cells are siblings                  0.0     0.99   0.00  0.371  1.000
+mean written distance child-parent          85.1    85.68   0.99  0.443  0.557

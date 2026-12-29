@@ -1021,7 +1021,8 @@ lp.json. 3301 = '1t', at cells 32, 111, 197. 20 distinct pairs occur 3+ times; w
 digits 't', 1t is expected 1.6 times and P(>= 3) = 0.20 (digits shuffled). 3302 ('2t') also occurs 3 times. Chance.
 
 ## base59_tree_doublets.py (results/base59_tree_doublets.txt)
-Doublet analogues in the base-59 tree (text: 0.67% vs 3.45%, ratio 0.19). Tree edges with child = parent mod 29:
-8 vs 7.9 (ratio 1.0); along the four walks 7-11 vs 7.8; |child - parent| = 1: 2 vs 2.0; adjacent cells equal value
-0 vs 1.0, same 2nd digit 2 vs 4.3 (P .19). Only edges equal mod 60: 8 vs 3.3 (P .018), one of 11 checks: chance.
-No doublet-like suppression in the tree.
+Doublet analogue using only the tree and the written layout (values matter only as pointers; an earlier version
+compared values mod 29/59/60, which is meaningless for pointers, and was replaced). Text: written neighbours equal at
+0.19x chance. Tree: child written next to its parent 2 vs 2.0; same printed row (8 cells) 7 vs 7.0; same page 76 vs
+86.5 (P .09); adjacent cells siblings 0 vs 1.0; mean written distance child-parent 85 vs 86. Reference 5,000 uniform
+random rooted trees. The tree's edges ignore the written layout; nothing like the doublet suppression.
