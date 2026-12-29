@@ -1,0 +1,6 @@
+as written, 0-based    {'components': 2, 'cycles': [11, 2], 'fixed': [], 'leaves': 95, 'max_depth': 24, 'on_cycle': 13, 'image': 161}
+reversed, 0-based      {'components': 2, 'cycles': [5, 4], 'fixed': [], 'leaves': 95, 'max_depth': 43, 'on_cycle': 9, 'image': 161}
+1-based (value 0 would point outside): 2 zero values
+random 256-byte arrays (20000): P(one component) 0.078; P(one component, cycle = single fixed point = rooted tree) 0.0031
+  components mean 3.42; distribution 1:0.078, 2:0.210, 3:0.269, 4:0.222, 5:0.133, 6:0.059, 7:0.020
+  leaves mean 94.0 sd 5.0; max depth mean 25.1 sd 8.0

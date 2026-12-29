@@ -687,3 +687,10 @@ shapes in the source art: a small 4-point sparkle (values 253-254) at the same s
 and on 19 at (590,2804); multi-ray starbursts (values ~240-246) around the dragonfly/tree graphics on images 41-43.
 Images 25-30 show the same faint twig halo at the same positions (the tree art reused). Pages 3, 10-12 (quality 75,
 textured backgrounds) are dominated by noise.
+
+## base60_functional_graph.py (results/base60_functional_graph.txt)
+Claim checked: the 256 base-60 bytes (pages 64-66), read as pointers i -> B[i], 'form a tree'. A pointer array always
+has one cycle per connected component; 'tree' = one component whose cycle is a self-loop (a parent array). The block as
+written: 2 components (cycles of length 11 and 2), no fixed point, 95 leaves, depth 24; reversed: 2 components (5, 4).
+Random 256-byte arrays: 2 components in 21%, one in 7.8%, a rooted tree in 0.3%; leaves 94 +/- 5, depth 25 +/- 8.
+In this reading the block is not a tree and looks like a random array. The claim may use another construction.
