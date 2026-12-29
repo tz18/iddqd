@@ -693,7 +693,7 @@ Claim checked: the 256 base-60 bytes (pages 64-66), read as pointers i -> B[i], 
 has one cycle per connected component; 'tree' = one component whose cycle is a self-loop (a parent array). The block as
 written: 2 components (cycles of length 11 and 2), no fixed point, 95 leaves, depth 24; reversed: 2 components (5, 4).
 Random 256-byte arrays: 2 components in 21%, one in 7.8%, a rooted tree in 0.3%; leaves 94 +/- 5, depth 25 +/- 8.
-In this reading the block is not a tree and looks like a random array. The claim may use another construction.
+In this reading the block is not a tree; the base-59 reading (no f) is: see base60_tree_base59.py.
 ## Which program made the artwork? (art_*.py; summary)
 **Answer, added last: GIMP.** The dots of image 74 carry GIMP's own fixed Dissolve pattern (z 57; art_dissolve_proof.py, end of this file). Where
 the text below calls GIMP unproven, this supersedes it.
@@ -982,3 +982,13 @@ their reversal as a formality.
 The first version of results/lp1_reversed sharpened a faint line that runs parallel to the ink (about 7-12 native pixels out) into visible dashes: on image 3 marks of 6+ levels in that band rose from 1.0 % to 5.6 %.
 The faint line itself is on the original pages (1-6 levels). Hardly anything was put on pure white paper (at most 0.2 % of it). art_lp1_faint.py, run after art_lp1_pages.py, puts near-blank paper back as printed;
 the band is at 1.0 % again. Grain in the soft shading is unchanged and still depends on the filter being the right one. lp1_halo_check.png: page left, reversed right, darkness x15.
+
+## base60_tree_base59.py (results/base60_tree_base59.txt) - the "base-59 reading" is a tree: CONFIRMED
+The block uses exactly 59 symbols: 0-9, A-Z, a-x without 'f' ('f' never occurs). Read as base 59 in that 59-symbol
+alphabet, the pointers i -> V[i] form ONE rooted tree: a single component whose only cycle is the fixed point
+V[189] = '3C' = 189; 95 leaves, depth 38. A random 256-value array does this 0.33-0.39% of the time (p ~ 0.004; the
+reading is the natural one for a 59-symbol alphabet, not the result of a search). Plain base 60 (2 components) and
+base 59 with f counted as a digit (4-5 components) are not trees, which is why base60_functional_graph.py saw nothing.
+Transcription errors found in lp.json (checked on the JPGs: 'l' rises 6-7 px above the digits, 'I'/'L'/'1' do not):
+cell 45 '1L' is 1l, 50 '0L' is 0l, 165 '0l' is 0I, 172 '2s' is 2S, 246 '3i' is 3I. The tree holds with either reading.
+Earlier base-60 tests (base60_block_rsa, ec_points, ed448_points) used the 5 wrong cells and the base-60 values.

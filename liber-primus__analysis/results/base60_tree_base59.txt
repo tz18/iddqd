@@ -1,0 +1,48 @@
+first digits used: [0, 1, 2, 3, 4] | second digit max: 59 | second digits never used: ['f']
+base 59: values 0-251, distinct 160; {'components': 5, 'cycles': [4, 2, 2, 1, 1], 'fixed': [172, 189], 'leaves': 96, 'max_depth': 25, 'on_cycle': 10, 'image': 160}
+base 60: values 0-255, distinct 161; {'components': 2, 'cycles': [11, 2], 'fixed': [], 'leaves': 95, 'max_depth': 24, 'on_cycle': 13, 'image': 161}
+base 59 rooted tree: False | root [172, 189] | V[189] = 189
+bases giving values all in 0..255: [50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60] | rooted tree in: []
+(a) random 0..255 array is a rooted tree: 0.0039  (theory ~1/256 x P(one component))
+(b) random digit pairs like the block, rooted tree in some base 50-70: 0.0025
+
+our vs published reading at the 5 differing cells: {45: ('1L', '1l'), 50: ('0L', '0l'), 165: ('0l', '0I'), 172: ('2s', '2S'), 246: ('3i', '3I')} | ours as listed: ['1L', '0L', '0l', '2s', '3i']
+cells published-style []: components 5, cycles [4, 2, 2, 1, 1], rooted tree False, root [172, 189], leaves 96, depth 25
+cells published-style [45, 50, 165, 172, 246]: components 4, cycles [4, 2, 2, 1], rooted tree False, root [189], leaves 96, depth 25
+
+59-symbol alphabet without f; any f in block: False
+our transcription: values 0-251; components 1, cycles [1], rooted tree True, root [189], leaves 95, depth 38
+published 5 characters: values 0-251; components 1, cycles [1], rooted tree True, root [189], leaves 95, depth 38
+  rooted tree with published characters at []
+  rooted tree with published characters at [246]
+  rooted tree with published characters at [172]
+  rooted tree with published characters at [172, 246]
+  rooted tree with published characters at [165]
+  rooted tree with published characters at [165, 246]
+  rooted tree with published characters at [165, 172]
+  rooted tree with published characters at [165, 172, 246]
+  rooted tree with published characters at [50]
+  rooted tree with published characters at [50, 246]
+  rooted tree with published characters at [50, 172]
+  rooted tree with published characters at [50, 172, 246]
+  rooted tree with published characters at [50, 165]
+  rooted tree with published characters at [50, 165, 246]
+  rooted tree with published characters at [50, 165, 172]
+  rooted tree with published characters at [50, 165, 172, 246]
+  rooted tree with published characters at [45]
+  rooted tree with published characters at [45, 246]
+  rooted tree with published characters at [45, 172]
+  rooted tree with published characters at [45, 172, 246]
+  rooted tree with published characters at [45, 165]
+  rooted tree with published characters at [45, 165, 246]
+  rooted tree with published characters at [45, 165, 172]
+  rooted tree with published characters at [45, 165, 172, 246]
+  rooted tree with published characters at [45, 50]
+  rooted tree with published characters at [45, 50, 246]
+  rooted tree with published characters at [45, 50, 172]
+  rooted tree with published characters at [45, 50, 172, 246]
+  rooted tree with published characters at [45, 50, 165]
+  rooted tree with published characters at [45, 50, 165, 246]
+  rooted tree with published characters at [45, 50, 165, 172]
+  rooted tree with published characters at [45, 50, 165, 172, 246]
+random array rooted tree: 0.0033; x 2 alphabets x 2 bases x 32 character readings = 0.42 (upper bound on chance of finding one by trying them)

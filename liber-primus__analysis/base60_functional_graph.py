@@ -40,15 +40,16 @@ def analyse(f):
     return dict(components=len(comp_cycles), cycles=sorted(comp_cycles, reverse=True), fixed=[i for i in range(n) if f[i] == i],
                 leaves=leaves, max_depth=depth, on_cycle=len(oncyc), image=len(set(f)))
 variants = {'as written, 0-based': B, 'reversed, 0-based': B[::-1]}
-for name, f in variants.items():
+if __name__ == "__main__":
+  for name, f in variants.items():
     print(f'{name:22s}', analyse(f))
-one = [b - 1 for b in B]
-print('1-based (value 0 would point outside):', sum(b == 0 for b in B), 'zero values')
-rng = np.random.default_rng(1); N = 20000; c1 = croot = 0; comps = []; deps = []; leav = []
-for _ in range(N):
+  one = [b - 1 for b in B]
+  print('1-based (value 0 would point outside):', sum(b == 0 for b in B), 'zero values')
+  rng = np.random.default_rng(1); N = 20000; c1 = croot = 0; comps = []; deps = []; leav = []
+  for _ in range(N):
     r = analyse(list(rng.integers(0, 256, 256))); comps.append(r['components']); deps.append(r['max_depth']); leav.append(r['leaves'])
     c1 += r['components'] == 1; croot += r['components'] == 1 and r['cycles'] == [1]
-comps = np.array(comps)
-print(f'random 256-byte arrays ({N}): P(one component) {c1 / N:.3f}; P(one component, cycle = single fixed point = rooted tree) {croot / N:.4f}')
-print(f'  components mean {comps.mean():.2f}; distribution ' + ', '.join(f'{k}:{(comps == k).mean():.3f}' for k in range(1, 8)))
-print(f'  leaves mean {np.mean(leav):.1f} sd {np.std(leav):.1f}; max depth mean {np.mean(deps):.1f} sd {np.std(deps):.1f}')
+  comps = np.array(comps)
+  print(f'random 256-byte arrays ({N}): P(one component) {c1 / N:.3f}; P(one component, cycle = single fixed point = rooted tree) {croot / N:.4f}')
+  print(f'  components mean {comps.mean():.2f}; distribution ' + ', '.join(f'{k}:{(comps == k).mean():.3f}' for k in range(1, 8)))
+  print(f'  leaves mean {np.mean(leav):.1f} sd {np.std(leav):.1f}; max depth mean {np.mean(deps):.1f} sd {np.std(deps):.1f}')
