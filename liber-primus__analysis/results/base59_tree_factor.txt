@@ -1,0 +1,3 @@
+root 189 = {3: 3, 7: 1} | one-child nodes: 92 (a factor tree has none)
+labels 0..255: one divides the other 8 (random 9.3, P>= 0.74); differ by one prime 5 (random 3.8, P>= 0.33); node = product of children 0 (random 0.00)
+labels 1..256: one divides the other 13 (random 9.4, P>= 0.14); differ by one prime 5 (random 3.8, P>= 0.33); node = product of children 0 (random 0.00)

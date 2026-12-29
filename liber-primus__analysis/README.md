@@ -1026,3 +1026,9 @@ compared values mod 29/59/60, which is meaningless for pointers, and was replace
 0.19x chance. Tree: child written next to its parent 2 vs 2.0; same printed row (8 cells) 7 vs 7.0; same page 76 vs
 86.5 (P .09); adjacent cells siblings 0 vs 1.0; mean written distance child-parent 85 vs 86. Reference 5,000 uniform
 random rooted trees. The tree's edges ignore the written layout; nothing like the doublet suppression.
+
+## base59_tree_factor.py (results/base59_tree_factor.txt)
+Is the base-59 tree a factorization? A factor tree has no one-child nodes (this one has 92) and each node is the
+product of its children (0 here). Along edges, one label divides the other 8 (labels 0-255; random 9.3) or 13 (labels
+1-256; random 9.4, P .14); labels differ by one prime factor 5 (random 3.8, P .33). Root 189 = 3^3 * 7. Not a factor
+or divisor tree.
