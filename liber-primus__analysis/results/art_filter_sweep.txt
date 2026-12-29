@@ -1,0 +1,27 @@
+--- shard 0 of 3
+G'MIC GUI filters tried 147, gave a same-size image 85; other runs 15, usable 15
+timed out after 8 s (untested): ["G'MIC Download External Data [gui_download_all_data]", "G'MIC Smooth [Patch-PCA] [fx_smooth_patchpca]", "G'MIC 3D Extrusion [Animated] [fx_animate_extrude3d]"]
+filters that leave any mark 8-20 px from a dot: 55
+
+12-fold share of angular power > 0.3 on either dot (dominant harmonic, 12-fold share, max darkening):
+   G'MIC Smooth [Anisotropic] [fx_smooth_anisotropic] {'dark': (12, 0.39, 7.0), 'faint': (12, 0.6, 1.0)}
+
+dominant harmonics seen on the dark dot: {1: 23, 2: 7, 4: 10, 5: 2, 7: 1, 8: 2, 12: 2, 16: 1, 18: 1, 24: 1, 60: 1}
+--- shard 1 of 3
+G'MIC GUI filters tried 147, gave a same-size image 80; other runs 15, usable 15
+timed out after 8 s (untested): []
+filters that leave any mark 8-20 px from a dot: 51
+
+12-fold share of angular power > 0.3 on either dot (dominant harmonic, 12-fold share, max darkening):
+   none
+
+dominant harmonics seen on the dark dot: {1: 23, 2: 5, 3: 1, 4: 12, 5: 1, 6: 1, 8: 2, 12: 1, 13: 1, 20: 2}
+--- shard 2 of 3
+G'MIC GUI filters tried 146, gave a same-size image 77; other runs 15, usable 15
+timed out after 8 s (untested): []
+filters that leave any mark 8-20 px from a dot: 55
+
+12-fold share of angular power > 0.3 on either dot (dominant harmonic, 12-fold share, max darkening):
+   none
+
+dominant harmonics seen on the dark dot: {1: 25, 2: 4, 3: 2, 4: 10, 5: 3, 8: 3, 14: 1, 16: 2, 24: 1, 26: 1}

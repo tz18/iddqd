@@ -1,0 +1,21 @@
+darkness along 0-degree ray before 8-bit conversion (3x3 dot, 60 dark): [8.89 1.58 0.91 0.74 0.54 0.71 0.71 0.54 0.   0.  ]
+round - best by outline overlap, then best with centre <= 2 levels
+   overlap 0.83, identical pixels 0.932, round, dot 3x, darkness 60, amplitude 60, centre depth 9, ray depth 1
+   overlap 0.78, identical pixels 0.919, round, dot 3x, darkness 60, amplitude 50, centre depth 10, ray depth 1
+   overlap 0.17, identical pixels 0.782, round, dot 5x, darkness 10, amplitude 50, centre depth 2, ray depth 0
+   overlap 0.13, identical pixels 0.775, round, dot 5x, darkness 10, amplitude 60, centre depth 2, ray depth 0
+   overlap 0.10, identical pixels 0.767, round, dot 5x, darkness 10, amplitude 80, centre depth 2, ray depth 0
+truncate - best by outline overlap, then best with centre <= 2 levels
+   overlap 0.77, identical pixels 0.926, truncate, dot 3x, darkness 4, amplitude 60, centre depth 1, ray depth 1
+   overlap 0.77, identical pixels 0.926, truncate, dot 3x, darkness 2, amplitude 60, centre depth 1, ray depth 1
+   overlap 0.77, identical pixels 0.926, truncate, dot 3x, darkness 4, amplitude 60, centre depth 1, ray depth 1
+   overlap 0.77, identical pixels 0.926, truncate, dot 3x, darkness 2, amplitude 60, centre depth 1, ray depth 1
+   overlap 0.77, identical pixels 0.926, truncate, dot 3x, darkness 1, amplitude 60, centre depth 1, ray depth 1
+truncate, ALL G'MIC defaults (amplitude 60, sharpness 0.7, anisotropy 0.3), 3x3 speck by darkness:
+   speck value 254: overlap 0.15, identical pixels 0.787, centre depth 1, ray depth 1
+   speck value 253: overlap 0.15, identical pixels 0.783, centre depth 2, ray depth 1
+   speck value 252: overlap 0.15, identical pixels 0.783, centre depth 3, ray depth 1
+   speck value 251: overlap 0.15, identical pixels 0.783, centre depth 4, ray depth 1
+   speck value 249: overlap 0.15, identical pixels 0.783, centre depth 6, ray depth 1
+   speck value 245: overlap 0.15, identical pixels 0.783, centre depth 10, ray depth 1
+   speck value 235: overlap 0.15, identical pixels 0.783, centre depth 20, ray depth 1

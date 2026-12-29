@@ -1,0 +1,8 @@
+Sparkle inverse: 96 of 96 runs finished; those that marked the paper: 96
+   IoU 0.612 at threshold 64; dot darkness, points, length, flare, angle = [255, 6, 15, 0.5, 0]; levels along 0-degree ray [255, 255, 255, 255, 255, 255, 255, 130, 48, 48]
+   IoU 0.580 at threshold 64; dot darkness, points, length, flare, angle = [255, 6, 15, 1.0, 0]; levels along 0-degree ray [255, 255, 255, 255, 255, 255, 255, 255, 144, 48]
+   IoU 0.577 at threshold 64; dot darkness, points, length, flare, angle = [255, 6, 23, 0.2, 0]; levels along 0-degree ray [255, 255, 255, 255, 255, 255, 255, 255, 208, 54]
+   IoU 0.561 at threshold 64; dot darkness, points, length, flare, angle = [255, 6, 23, 0.5, 0]; levels along 0-degree ray [255, 255, 255, 255, 255, 255, 255, 255, 255, 255]
+   IoU 0.551 at threshold 64; dot darkness, points, length, flare, angle = [255, 6, 35, 0.2, 0]; levels along 0-degree ray [255, 255, 255, 255, 255, 255, 255, 255, 255, 255]
+   IoU 0.544 at threshold 64; dot darkness, points, length, flare, angle = [255, 6, 15, 0.2, 0]; levels along 0-degree ray [255, 255, 255, 255, 255, 200, 48, 48, 48, 48]
+   flat rays (max/min of first 6 samples <= 2): 61 of 96

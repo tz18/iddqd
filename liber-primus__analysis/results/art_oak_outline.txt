@@ -1,0 +1,37 @@
+body 2110 px; compared pixels 1233 ; trunk line columns 87 99 page section [ 0  0 18 64 18  0  0]
+methods scored 128 | GIMP runs without output 12
+error for a blank page 9.8
+  2.6  r 0.954  [0, 0, 12, 64, 12, 0, 0]  1 px boundary line, blurred 0.55, normalised
+  2.7  r 0.945  [0, 0, 9, 64, 9, 0, 0]  1 px boundary line, blurred 0.5, normalised
+  3.0  r 0.938  [0, 0, 12, 64, 12, 0, 0]  1 px boundary line, round soft tip 0.55, saturating
+  3.1  r 0.955  [0, 0, 16, 64, 16, 0, 0]  1 px boundary line, blurred 0.6, normalised
+  3.2  r 0.941  [0, 0, 16, 64, 16, 0, 0]  1 px boundary line, round soft tip 0.6, saturating
+  3.3  r 0.927  [0, 0, 9, 64, 9, 0, 0]  1 px boundary line, round soft tip 0.5, saturating
+  3.3  r 0.958  [0, 0, 10, 44, 10, 0, 0]  ImageMagick blur 0.5 then EdgeOut [S0]
+  3.5  r 0.957  [0, 0, 10, 44, 10, 0, 0]  ImageMagick blur 0.5 then EdgeIn [S1]
+  4.0  r 0.949  [0, 1, 20, 64, 20, 1, 0]  1 px boundary line, blurred 0.65, normalised
+  4.0  r 0.937  [0, 1, 20, 64, 20, 1, 0]  1 px boundary line, round soft tip 0.65, saturating
+  4.0  r 0.872  [0, 10, 54, 54, 10, 0, 0]  ImageMagick blur 0.5 then Edge [S1]
+  4.2  r 0.905  [0, 0, 3, 64, 3, 0, 0]  1 px boundary line, blurred 0.4, normalised
+  4.5  r 0.895  [0, 0, 3, 64, 3, 0, 0]  1 px boundary line, round soft tip 0.4, saturating
+  4.7  r 0.861  [0, 3, 61, 61, 3, 0, 0]  Sobel magnitude /4, clipped (Find Edges style), soft edge 0.4 [S1]
+  4.9  r 0.865  [0, 11, 53, 53, 11, 0, 0]  Sobel magnitude /4, clipped (Find Edges style), soft edge 0.6 [S1]
+  5.0  r 0.835  [0, 0, 0, 42, 13, 0, 0]  GIMP Difference of Gaussians 2/1 [S1]
+  5.1  r 0.842  [0, 0, 45, 45, 0, 0, 0]  GIMP Sobel [S1]
+  5.1  r 0.854  [0, 0, 64, 64, 0, 0, 0]  Sobel magnitude /4, clipped (Find Edges style), soft edge 0 [S1]
+  5.1  r 0.939  [0, 1, 23, 64, 23, 1, 0]  1 px boundary line, blurred 0.7, normalised
+  5.2  r 0.927  [0, 1, 23, 64, 23, 1, 0]  1 px boundary line, round soft tip 0.7, saturating
+  5.3  r 0.873  [0, 0, 0, 64, 0, 0, 0]  ImageMagick EdgeOut [S0]
+  5.3  r 0.870  [0, 0, 0, 64, 0, 0, 0]  ImageMagick EdgeIn [S1]
+best per tool:
+  GIMP Edge    8.1 r 0.581 [0, 0, 64, 0, 0, 0, 0] GIMP Edge gradient 1 [S1]
+  GIMP Sob     5.1 r 0.842 [0, 0, 45, 45, 0, 0, 0] GIMP Sobel [S1]
+  GIMP Lap     6.9 r 0.870 [0, 0, 0, 32, 0, 0, 0] GIMP Laplace [S1]
+  GIMP Diff    5.0 r 0.835 [0, 0, 0, 42, 13, 0, 0] GIMP Difference of Gaussians 2/1 [S1]
+  GIMP Stroke  5.6 r 0.822 [0, 0, 30, 30, 0, 0, 0] GIMP Stroke selection, line 1.5 [S1]
+  GIMP Bord    8.1 r 0.760 [0, 0, 0, 64, 0, 0, 0] GIMP Border selection 1 [S1]
+  ImageM       3.3 r 0.958 [0, 0, 10, 44, 10, 0, 0] ImageMagick blur 0.5 then EdgeOut [S0]
+  GMIC         6.3 r 0.808 [0, 0, 45, 45, 0, 0, 0] GMIC gradient_norm [S1]
+  Sobel mag    4.7 r 0.861 [0, 3, 61, 61, 3, 0, 0] Sobel magnitude /4, clipped (Find Edges style), soft edge 0.4 [S1]
+  potrace      6.8 r 0.755 [0, 26, 64, 38, 0, 0, 0] potrace + Inkscape stroke 2 [S1]
+  1 px         2.6 r 0.954 [0, 0, 12, 64, 12, 0, 0] 1 px boundary line, blurred 0.55, normalised

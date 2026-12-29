@@ -1,0 +1,8 @@
+speck pixels 370 | marked paper: page 0.51, remake 0.77
+page darkness at speck pixels 0.83, on other paper at the same distances 0.88
+  strength x1: true positions r +0.093 | shifted: mean +0.106, sd 0.016, max +0.138 | mirrored +0.089 | z -0.8
+  strength x3: true positions r +0.123 | shifted: mean +0.106, sd 0.015, max +0.138 | mirrored +0.063 | z 1.2
+  strength x8: true positions r +0.119 | shifted: mean +0.074, sd 0.014, max +0.100 | mirrored +0.037 | z 3.1
+true    seed 1 (494 runs) fit 0.785 test 0.781 (insect 0.93 detail 0.83 paper 0.58) marked 0.74 {'k': 0.41, 'w': 10.21, 'cut': 4.58, 'gain': 3.3, 'gam': 2.92, 'g': 0.93, 't': 2.27}
+true    seed 2 (495 runs) fit 0.784 test 0.781 (insect 0.93 detail 0.83 paper 0.58) marked 0.75 {'k': 1.44, 'w': 23.75, 'cut': 3.73, 'gain': 3.3, 'gam': 3.01, 'g': 0.97, 't': 2.27}
+shifted seed 1 (495 runs) fit 0.784 test 0.780 (insect 0.92 detail 0.83 paper 0.58) marked 0.76 {'k': 1.89, 'w': 6.95, 'cut': 6.41, 'gain': 3.45, 'gam': 2.63, 'g': 0.98, 't': 2.2}

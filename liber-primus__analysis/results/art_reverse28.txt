@@ -1,0 +1,6 @@
+step 0.2 page: misfit 3.08 -> 0.61 (iteration 78); overall/detail r with source 0.830/0.705 -> 0.820/0.656; with boosted source 0.856/0.686 -> 0.849/0.653; with filter input 0.949/0.853 -> 0.928/0.773
+step 0.2 remake (known answer): misfit 2.41 -> 0.04 (iteration 80); overall/detail r with source 0.884/0.790 -> 0.896/0.821; with boosted source 0.905/0.793 -> 0.918/0.828; with filter input 0.997/0.988 -> 1.000/0.998
+step 0.5 page: misfit 3.08 -> 0.61 (iteration 48); overall/detail r with source 0.830/0.705 -> 0.819/0.654; with boosted source 0.856/0.686 -> 0.848/0.651; with filter input 0.949/0.853 -> 0.928/0.771
+step 0.5 remake (known answer): misfit 2.41 -> 0.04 (iteration 49); overall/detail r with source 0.884/0.790 -> 0.897/0.822; with boosted source 0.905/0.793 -> 0.919/0.829; with filter input 0.997/0.988 -> 1.000/0.998
+step 1.0 page: misfit 3.08 -> 0.67 (iteration 72); overall/detail r with source 0.830/0.705 -> 0.819/0.653; with boosted source 0.856/0.686 -> 0.848/0.650; with filter input 0.949/0.853 -> 0.927/0.770
+step 1.0 remake (known answer): misfit 2.41 -> 0.03 (iteration 36); overall/detail r with source 0.884/0.790 -> 0.897/0.823; with boosted source 0.905/0.793 -> 0.919/0.829; with filter input 0.997/0.988 -> 1.000/0.998

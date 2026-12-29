@@ -1,0 +1,18 @@
+page art as is: r_all, r_detail = 0.799 0.656
+  control, page art blurred 0.7: 0.781 0.616
+  control, page art blurred 1: 0.767 0.578
+  control, page art blurred 1.5: 0.744 0.518
+  control, page art blurred 2: 0.723 0.469
+  control, page art blurred 3: 0.684 0.396
+A halo recipe, step 0.1: forward misfit 3.50 -> 2.12 at iteration 60; r_all, r_detail = 0.766 0.597
+A halo recipe, step 0.3: forward misfit 3.50 -> 2.09 at iteration 60; r_all, r_detail = 0.755 0.568
+B ink recipe, step 0.1: forward misfit 3.42 -> 1.23 at iteration 60; r_all, r_detail = 0.764 0.553
+B ink recipe, step 0.3: forward misfit 3.42 -> 1.20 at iteration 34; r_all, r_detail = 0.744 0.535
+C smoothing only, step 0.1: forward misfit 1.78 -> 1.05 at iteration 60; r_all, r_detail = 0.794 0.623
+C smoothing only, step 0.3: forward misfit 1.78 -> 0.93 at iteration 60; r_all, r_detail = 0.788 0.604
+learned inverse, each half predicted from the other: r_all, r_detail = 0.767 0.593
+  control, same regression given only an 8 px blur of the page: 0.372 -0.204
+  wings only: page 0.580 0.485 | learned 0.612 0.442
+star, step 0.3: misfit 0.096 -> 0.096 (iter 0); pixels >=0.5: 684 -> 684; share of darkness in the darkest 25 pixels 0.04 -> 0.04; peak 2.0 at (np.int64(35), np.int64(49))
+star, step 0.7: misfit 0.096 -> 0.096 (iter 0); pixels >=0.5: 684 -> 684; share of darkness in the darkest 25 pixels 0.04 -> 0.04; peak 2.0 at (np.int64(35), np.int64(49))
+star, step 1.0: misfit 0.096 -> 0.096 (iter 0); pixels >=0.5: 684 -> 684; share of darkness in the darkest 25 pixels 0.04 -> 0.04; peak 2.0 at (np.int64(35), np.int64(49))

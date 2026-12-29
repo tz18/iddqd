@@ -1,0 +1,8 @@
+(1) whole picture: best offset (row,col) (0, 2) z 57.3, runner-up 5.3, of 3155940 offsets
+(2) opacity x0.80: predicted dots that are on the page 0.959, page dots predicted 0.714
+(2) opacity x0.90: predicted dots that are on the page 0.932, page dots predicted 0.802
+(2) opacity x1.00: predicted dots that are on the page 0.897, page dots predicted 0.857
+(2) opacity x1.10: predicted dots that are on the page 0.865, page dots predicted 0.896
+(2) opacity x1.25: predicted dots that are on the page 0.809, page dots predicted 0.932
+    control, map moved: [(0.456, 0.444), (0.464, 0.442), (0.448, 0.428), (0.452, 0.442)] | dots compared 1789
+(3) GIMP 2.10 against 2.8 at 30 % opacity: share of identical pixels 0.996 (chance 0.58), correlation 0.990

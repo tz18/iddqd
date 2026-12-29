@@ -1,0 +1,17 @@
+body 2110 px; compared pixels 1233 ; trunk line columns 87 99 page section [ 0  0 18 64 18  0  0]
+path points 653 | scored 51 | GIMP runs without output 0
+  3.0  r 0.937  [0, 0, 8, 64, 8, 0, 0]  GIMP brush 2 px hardness 1, stroke pixel-centre path
+  3.2  r 0.939  [0, 0, 7, 51, 7, 0, 0]  ideal soft (Gaussian) line sigma 0.4, pixel-centre path
+  3.2  r 0.936  [0, 0, 7, 64, 7, 0, 0]  ideal hard line 1.25 px wide, pixel-centre path
+  3.2  r 0.952  [0, 0, 10, 46, 10, 0, 0]  GIMP brush 4 px hardness 0.5, stroke pixel-centre path
+  3.4  r 0.937  [0, 0, 13, 55, 13, 0, 0]  ideal soft (Gaussian) line sigma 0.5, pixel-centre path
+  3.5  r 0.949  [0, 0, 8, 44, 8, 0, 0]  GIMP brush 3 px hardness 0.5, stroke pixel-centre path
+  3.8  r 0.937  [0, 0, 17, 64, 17, 0, 0]  GIMP brush 2.5 px hardness 1, stroke pixel-centre path
+  4.0  r 0.929  [0, 0, 16, 56, 16, 0, 0]  ideal soft (Gaussian) line sigma 0.55, pixel-centre path
+  4.1  r 0.908  [0, 0, 0, 64, 0, 0, 0]  ideal hard line 1 px wide, pixel-centre path
+  4.2  r 0.921  [0, 0, 14, 64, 14, 0, 0]  ideal hard line 1.5 px wide, pixel-centre path
+  4.8  r 0.918  [0, 1, 19, 57, 19, 1, 0]  ideal soft (Gaussian) line sigma 0.6, pixel-centre path
+  5.0  r 0.920  [0, 0, 21, 64, 21, 0, 0]  ideal hard line 1.5625 px wide, pixel-centre path
+  5.3  r 0.873  [0, 0, 0, 64, 0, 0, 0]  GIMP brush 1 px hardness 1, stroke pixel-centre path
+  5.3  r 0.873  [0, 0, 0, 64, 0, 0, 0]  GIMP pencil 1 px, stroke pixel-centre path
+best GIMP selection: (np.float64(6.121711750393588), np.float64(0.6998510143329385), 'GIMP brush 4 px hardness 0.5, stroke selection', [0, 10, 46, 10, 0, 0, 0])

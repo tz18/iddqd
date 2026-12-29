@@ -1,0 +1,12 @@
+39 native grid: x 1.8158 (220 dpi) energy 0.87 chance 0.55 | y 1.8154 energy 0.88 chance 0.55
+midtone share (16-239 of non-white): 17 0.25, 39 0.27
+crossR17  onto 17-left: turn 180, scale 0.9998, extra rotation -0.00 deg, r 0.996, clear pixels that agree 1.000
+crossL19  onto 17-left: turn 0, scale 1.0027, extra rotation +0.01 deg, r 0.997, clear pixels that agree 1.000
+crossR19  onto 17-left: turn 180, scale 1.0031, extra rotation +0.01 deg, r 0.996, clear pixels that agree 1.000
+cross39   onto 17-left: turn 270, scale 0.6525, extra rotation -4.60 deg, r 0.629, clear pixels that agree 0.902
+isolated small marks on 17-left (row,col,size): darkness there in 39
+   (169, 136, 72) 17: 239 39: 0
+   (165, 68, 22) 17: 177 39: 255
+   (187, 68, 24) 17: 184 39: 193
+   (237, 69, 25) 17: 204 39: 252
+   (399, 15, 8) 17: 78 39: 0

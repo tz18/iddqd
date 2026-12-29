@@ -1,0 +1,34 @@
+17 blur 0.3 T 0.3 input 110: contrast cut 12 gain 20 | error fit 56.6 test 53.2 | r on test half 0.608
+17 blur 0.3 T 0.3 input 2x: contrast cut 20 gain 2 | error fit 57.6 test 54.0 | r on test half 0.608
+17 blur 0.3 T 0.3 input 255: contrast cut 20 gain 4 | error fit 60.7 test 62.3 | r on test half 0.572
+   score 56.56 shard 0
+39 blur 0.3 T 0.9 input 2x: contrast cut 20 gain 2 | error fit 74.0 test 85.4 | r on test half 0.409
+39 blur 0.3 T 0.9 input 255: contrast cut 12 gain 20 | error fit 74.4 test 87.8 | r on test half 0.409
+39 blur 0.3 T 0.9 input 110: contrast cut 5 gain 60 | error fit 74.7 test 85.0 | r on test half 0.411
+   score 73.99 shard 0
+17 blur 0.6 T 0.3 input 110: contrast cut 12 gain 20 | error fit 56.8 test 52.8 | r on test half 0.612
+17 blur 0.6 T 0.3 input 255: contrast cut 20 gain 7 | error fit 61.1 test 58.6 | r on test half 0.587
+17 blur 0.6 T 0.5 input 110: contrast cut 12 gain 35 | error fit 62.8 test 56.5 | r on test half 0.533
+   score 56.77 shard 1
+39 blur 0.6 T 0.9 input 255: contrast cut 12 gain 20 | error fit 73.7 test 86.3 | r on test half 0.414
+39 blur 0.6 T 0.9 input 2x: contrast cut 20 gain 2 | error fit 74.0 test 84.4 | r on test half 0.412
+39 blur 0.6 T 0.9 input 110: contrast cut 5 gain 35 | error fit 74.6 test 87.4 | r on test half 0.415
+   score 73.70 shard 1
+17 blur 1.0 T 0.3 input 110: contrast cut 12 gain 35 | error fit 61.5 test 54.9 | r on test half 0.554
+17 blur 1.0 T 0.3 input 2x: contrast cut 20 gain 2 | error fit 63.0 test 59.9 | r on test half 0.530
+17 blur 1.0 T 0.3 input 255: contrast cut 20 gain 4 | error fit 65.2 test 67.7 | r on test half 0.492
+17 control, line at constant distance (gap 3.5, width 3.5, darkness 200): error test 50.6, r 0.610; blank paper: error 81.2
+   score 61.49 shard 2
+39 blur 1.0 T 0.9 input 255: contrast cut 12 gain 20 | error fit 72.7 test 84.7 | r on test half 0.410
+39 blur 1.0 T 0.9 input 110: contrast cut 5 gain 35 | error fit 73.4 test 86.1 | r on test half 0.411
+39 blur 1.0 T 0.9 input 2x: contrast cut 20 gain 2 | error fit 73.8 test 83.4 | r on test half 0.403
+39 control, line at constant distance (gap 5.5, width 5.0, darkness 120): error test 112.6, r 0.169; blank paper: error 131.0
+   score 72.74 shard 2
+17 blur 1.6 T 0.3 input 110: contrast cut 12 gain 7 | error fit 70.3 test 75.4 | r on test half 0.317
+17 blur 1.6 T 0.3 input 2x: contrast cut 20 gain 2 | error fit 71.6 test 76.8 | r on test half 0.236
+17 blur 1.6 T 0.3 input 255: contrast cut 20 gain 2 | error fit 71.7 test 77.8 | r on test half 0.254
+   score 70.30 shard 3
+39 blur 1.6 T 0.9 input 255: contrast cut 12 gain 20 | error fit 79.5 test 91.3 | r on test half 0.326
+39 blur 1.6 T 0.7 input 2x: contrast cut 20 gain 2 | error fit 79.6 test 90.1 | r on test half 0.334
+39 blur 1.6 T 0.7 input 110: contrast cut 5 gain 35 | error fit 79.7 test 89.6 | r on test half 0.334
+   score 79.48 shard 3

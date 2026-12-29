@@ -1,0 +1,3 @@
+2014 G'MIC, defaults, step 30 overlap 0.812
+2014 G'MIC, defaults, step 45 overlap 0.401
+modern G'MIC command line: overlap 0.806, centre depth 1

@@ -1,0 +1,16 @@
+best whole-pixel positions (r, row, col): [(0.6907, 111, 141), (0.6698, 112, 141), (0.6628, 111, 140)]
+old bent alignment through recipe: 0.8587
+scale 0.9800: 0.8138 at offset (+0.5,+0.0)
+scale 0.9850: 0.8297 at offset (+0.5,+0.0)
+scale 0.9900: 0.8480 at offset (+0.5,+0.0)
+scale 0.9925: 0.8546 at offset (+0.5,+0.0)
+scale 0.9950: 0.8568 at offset (+0.5,+0.0)
+scale 0.9975: 0.8546 at offset (+0.5,+0.0)
+scale 1.0000: 0.8459 at offset (-0.5,+0.0)
+scale 1.0025: 0.8592 at offset (-0.5,+0.0)
+scale 1.0050: 0.8650 at offset (-0.5,+0.0)
+scale 1.0075: 0.8657 at offset (-0.5,+0.0)
+scale 1.0100: 0.8608 at offset (-0.5,+0.0)
+scale 1.0150: 0.8512 at offset (-0.5,+0.0)
+scale 1.0200: 0.8375 at offset (-0.5,+0.0)
+scale 1.0300: 0.8031 at offset (-0.5,+0.0)

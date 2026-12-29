@@ -1,0 +1,21 @@
+runs 132 without output 0
+best:
+   overlap 0.88 identical pixels 0.965  centre depth 1 ray depth 1  (speck px, darkness, amplitude, sharpness, anisotropy, da)=(3, 4, 60, 0.1, 0.3, 30)
+   overlap 0.88 identical pixels 0.965  centre depth 1 ray depth 1  (speck px, darkness, amplitude, sharpness, anisotropy, da)=(3, 2, 60, 0.1, 0.3, 30)
+   overlap 0.88 identical pixels 0.965  centre depth 1 ray depth 1  (speck px, darkness, amplitude, sharpness, anisotropy, da)=(3, 1, 60, 0.1, 0.3, 30)
+   overlap 0.88 identical pixels 0.957  centre depth 4 ray depth 1  (speck px, darkness, amplitude, sharpness, anisotropy, da)=(3, 20, 60, 0.1, 0.3, 30)
+   overlap 0.88 identical pixels 0.924  centre depth 11 ray depth 1  (speck px, darkness, amplitude, sharpness, anisotropy, da)=(3, 60, 60, 0.1, 0.3, 30)
+   overlap 0.77 identical pixels 0.926  centre depth 1 ray depth 1  (speck px, darkness, amplitude, sharpness, anisotropy, da)=(3, 4, 60, 0.1, 0.001, 30)
+G'MIC menu defaults (60,0.7,0.3):
+   overlap 0.26 identical pixels 0.812  centre depth 1 ray depth 1  (speck px, darkness, amplitude, sharpness, anisotropy, da)=(5, 1, 60, 0.7, 0.3, 30)
+   overlap 0.26 identical pixels 0.802  centre depth 20 ray depth 1  (speck px, darkness, amplitude, sharpness, anisotropy, da)=(5, 20, 60, 0.7, 0.3, 30)
+   overlap 0.26 identical pixels 0.802  centre depth 4 ray depth 1  (speck px, darkness, amplitude, sharpness, anisotropy, da)=(5, 4, 60, 0.7, 0.3, 30)
+angle, 3 px speck 2 levels dark:
+   15 0.48
+   20 0.43
+   22.5 0.42
+   25 0.46
+   30 0.77
+   36 0.40
+   45 0.40
+   60 0.48

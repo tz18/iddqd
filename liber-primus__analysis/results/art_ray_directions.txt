@@ -1,0 +1,19 @@
+locking of ray directions to multiples of 22.5 / 30 / 36 / 45 deg
+  page             +0.15 +0.16 +0.01 +0.02
+  sharpen+smooth       da=22.5 +0.15 +0.05 -0.01 +0.09
+  sharpen+smooth       da=  30 +0.11 +0.15 -0.01 +0.06
+  sharpen+smooth       da=  36 +0.07 +0.07 +0.10 +0.06
+  sharpen+smooth       da=  45 +0.19 +0.07 -0.00 +0.21
+  smooth only          da=22.5 +0.14 +0.06 +0.00 +0.08
+  smooth only          da=  30 +0.12 +0.13 -0.02 +0.06
+  smooth only          da=  36 +0.10 +0.07 +0.06 +0.07
+  smooth only          da=  45 +0.18 +0.05 -0.02 +0.17
+  mild sharpen+smooth  da=22.5 +0.11 +0.07 -0.02 +0.08
+  mild sharpen+smooth  da=  30 +0.10 +0.14 -0.01 +0.07
+  mild sharpen+smooth  da=  36 +0.08 +0.07 +0.05 +0.04
+  mild sharpen+smooth  da=  45 +0.15 +0.08 +0.01 +0.16
+page direction histogram, 6-deg bins (percent): 0:8.1 6:1.5 12:2.3 18:3.0 24:3.3 30:3.6 36:3.1 42:2.9 48:2.9 54:3.2 60:4.2 66:3.8 72:3.1 78:2.6 84:1.6 90:8.8 96:1.6 102:2.9 108:3.3 114:3.7 120:3.8 126:2.8 132:2.9 138:3.0 144:3.4 150:4.2 156:3.6 162:3.1 168:2.4 174:1.5
+sharpen+smooth: correlation of page histogram with known step {15: 0.91, 20: 0.91, 22.5: 0.91, 25: 0.92, 30: 0.97, 36: 0.87, 45: 0.86, 60: 0.91} | best step in bootstrap (%) {30: 99.2, 60: 0.8}
+smooth only: correlation of page histogram with known step {15: 0.92, 20: 0.94, 22.5: 0.94, 25: 0.93, 30: 0.97, 36: 0.93, 45: 0.88, 60: 0.94} | best step in bootstrap (%) {30: 92.4, 36: 2.2, 60: 5.4}
+mild sharpen+smooth: correlation of page histogram with known step {15: 0.87, 20: 0.9, 22.5: 0.92, 25: 0.91, 30: 0.95, 36: 0.89, 45: 0.89, 60: 0.97} | best step in bootstrap (%) {30: 4.7, 60: 95.3}
+30-deg locking on the page: +0.162, 95% +0.135 to +0.190

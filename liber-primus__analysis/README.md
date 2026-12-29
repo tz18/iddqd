@@ -694,3 +694,291 @@ has one cycle per connected component; 'tree' = one component whose cycle is a s
 written: 2 components (cycles of length 11 and 2), no fixed point, 95 leaves, depth 24; reversed: 2 components (5, 4).
 Random 256-byte arrays: 2 components in 21%, one in 7.8%, a rooted tree in 0.3%; leaves 94 +/- 5, depth 25 +/- 8.
 In this reading the block is not a tree and looks like a random array. The claim may use another construction.
+## Which program made the artwork? (art_*.py; summary)
+**Answer, added last: GIMP.** The dots of image 74 carry GIMP's own fixed Dissolve pattern (z 57; art_dissolve_proof.py, end of this file). Where
+the text below calls GIMP unproven, this supersedes it.
+
+Artwork forensics only, not cipher-related. **Best supported: the drawings on images 41-43 went through the GREYCstoration /
+G'MIC anisotropic smoothing filter (CImg `blur_anisotropic`), and the crosses on 17-19 probably did too.** The usual way to
+run it in 2013 was as a GIMP plug-in, but the marks do not show the host: G'MIC also runs from the command line and in Krita,
+and digiKam carries the same code with the same default. Strength, by claim:
+- *Strong*: the 'stars' are not brush stamps, lens flares or hand strokes. They are what a filter averaging along straight
+  lines in 6 directions (12 rays, 30 degrees apart, starting at 0) leaves round a faint speck.
+- *Strong among what was tested*: that filter is G'MIC `smooth`. 30 degrees is its documented default angular step.
+- *Inference only*: GIMP as the host. Consistent with the free-software (Ghostscript) export, but nothing in the pixels shows it.
+- *Not tested*: Photoshop, Illustrator, Paint Shop Pro, Corel (not available here). A closed filter with 6 line directions could
+  leave a similar star, so these are not excluded; no public description of one was found in a brief search.
+- *Good*: halos and stars come from the same process. With the real source insect as input, sharpening then G'MIC `smooth`
+  gives the halo band, white gap and ray fans (art_recipe_halo.py). The earlier failures below used the ink alone as input.
+- *No information*: the drawing step before the filter, and art without these marks (cicada 19, borders 57-72).
+Run art_native_grid.py first; it writes native_art/ (not committed). G'MIC scripts need `gmic` (2.9.4 used).
+
+## art_native_grid.py (results/art_native_grid.txt)
+The art is raster, not vector: Ghostscript enlarged it by nearest neighbour, so steps fall on a regular grid (57-85% of the
+gradient on predicted boundaries, 39-50% by chance). Resolution: mayflies 154 dpi, tree and crosses 180 dpi, cicada 200 dpi.
+Averaging each cell recovers the native pixels used below. This rules out auto-trace vectors as the *placed* art for these
+drawings; an earlier trace that was then rasterised cannot be excluded.
+
+## art_star_geometry.py (results/art_star_geometry.txt)
+Star of image 41 in native pixels: 12 rays at 0, 30, .. 330 degrees (+-3), arms 23 px, about 3 px wide, a flat 1 level below
+white with a sharp end. Same place on 43: identical pixels; on 42: 4.8% differ (the fitted grid differs slightly). The small
+mark near the crosses is too faint (1 level, partly rounded away) to characterise.
+
+## art_line_model.py, art_halo_model.py (results/*.txt)
+Generic line filter with K directions against the star: K = 6 overlaps 0.77 (intersection/union), every other K <= 0.50. Rays
+round the isolated dots of the cross (image 17) also sit at multiples of 30 degrees (modulation 0.58; other spacings <= 0.23), so
+it had the same kind of filtering, with arms about half as long. Tree tips (25) show no 30-degree preference (0.06). Halos: line
+and difference-of-Gaussian models reach held-out r of only 0.2-0.5, and directions do not help consistently.
+
+## art_filter_sweep.py (results/art_filter_sweep.txt)
+440 G'MIC GUI filters at their defaults plus 45 sketch/charcoal runs (G'MIC, ImageMagick) on a card with a dark and a faint dot.
+Only 'Smooth [Anisotropic]' gives a strong 12-fold star (faint dot: 12-fold share 0.60, 1 level deep). Limits: only 242 of the
+440 gave a usable same-size image (the menu list is newer than the 2.9.4 binary; some need other input), and defaults only.
+
+## art_greycstoration_match.py, art_star_figure.py (results/art_greycstoration_match.txt, results/art_star_match.png)
+Real G'MIC output against the star. A 3x3 dot, amplitude 60 (default), step 30 (default) and edge protection turned down (0.1,
+anisotropy ~0) overlaps 0.83, differing mostly by single edge pixels. Refitting at other steps (15-90 degrees) gives at most
+0.49. With default edge protection (0.7) the overlap is only 0.18, so either the settings were changed or a G'MIC effect
+that calls the filter this way was used. (G'MIC 'Pencil' is not it: it leaves no star on a test dot.)
+
+## art_gimp_sparkle_match.py (results/art_gimp_sparkle_match.txt)
+Rival: GIMP's Sparkle with 'Inverse' and 6 points also gives 12 rays, overlap up to 0.61 with a freely chosen threshold, but
+its rays are 48-255 levels deep against 1. Less good; possible only if blended at very low opacity. Other GIMP filters tried
+(photocopy, cartoon, softglow, oilify, neon, DoG, unsharp, motion blur) give no star. GIMPressionist and stock star brushes
+were not compared numerically.
+
+## art_greycstoration_halo.py (results/art_greycstoration_halo.txt)
+Negative. G'MIC smooth (120 random settings), and smooth then unsharp (80), run on the solid ink alone: the best fits reach
+held-out r of 0.01-0.29, no better than simpler models, and 30 degrees is not preferred. The input drawing is unknown, so
+this does not count against the filter, but the halos do not support it either.
+
+## art_star_depth.py (results/art_star_depth.txt)
+Correction to art_greycstoration_match.py, which scored the outline only. Its best fit (3x3 speck 60 levels dark, output rounded)
+has a centre 9 levels deep; the real star is 1 level deep throughout. A 3x3 speck only 1 level below white (254), with the
+output truncated to 8 bits instead of rounded, gives 1 level from centre to tip: overlap 0.77, 92.6% identical pixels, still at
+amplitude 60 and step 30. This is the better account. Truncation is assumed, not shown. Full default settings still fail (0.18).
+
+## art_filter_inverse.py (results/art_filter_inverse.txt)
+Stars and halos: one process? For: the mayfly halo band is densest 12-20 px from the ink and falls off from about 21-23 px,
+the length of a star arm (23 px); the tree band ends at about 13 px, where the rays round the cross dots end too (same 180 dpi).
+Against a *single* pass: the star settings applied to the ink alone overlap the faint zone by only 0.47 (mayfly), 0.40 (tree)
+and 0.06 (cross) at best, no better than 22.5 degrees, and give no white gap. Undoing the filter by residual correction works
+on a known drawing (error 19.7 -> 3.3) but does not reduce the misfit on the mayfly at all (4.86 -> 4.86; at 45 degrees
+4.67 -> 4.61). So the art is not the direct output of this filter at the star settings: another setting or a further step
+(sharpening or lifting whites would leave the gap) is missing. That missing step is a hypothesis, not a finding.
+
+## Source of the mayfly (art_mayfly_register.py, art_star_on_plate.py; results/*.txt)
+The insect of images 41-43 (called 'dragonfly' in earlier commits and still in the native_art names) is mayfly no. 5 of a printed
+plate on metafysica.nl (523x755 px copy supplied by hand; third-party image, not committed: pass its path as argv[1]). Mirrored,
+no rotation, scale 1.02: fine correlation 0.88, best other insect 0.75. A near-1:1 scale suggests this web copy was used. The page
+art is the insect plus its 180-degree turned copy. The isolated star falls on blank paper 6 px from the ink of the neighbouring
+mayfly 7, so 'crumb left by the eraser' is possible but not confirmed.
+
+## art_source_sweep.py, art_gmic_defaults.py, art_recipe_search.py, art_recipe_refine.py (results/*.txt)
+From the real source: no single G'MIC filter at defaults reproduces the art (best r 0.87, untouched source 0.83); smoothing filters
+lead on the faint areas. Among multi-step recipes, sharpen > smooth > contrast scores best on ink (held-out 0.89, Gaussian blur
+0.885), a small margin, and there the angular step does not matter (15-60 degrees all 0.89).
+
+## art_recipe_halo.py (results/art_recipe_halo.txt, results/art_halo_match.png)
+Scored only on faint marks over the source's blank paper (left half fits, right half tests). Sharpen (radius 1, x8) then G'MIC
+smooth (53, 0.5, 0.3, 2.3, 2.0; step 30) gives halo, gap, bands beside the tails and fans at the leg tips; held-out rank
+correlation 0.56. Not settled: smoothing alone reaches 0.51-0.53, another order 0.57-0.59, and this score does not single out
+30 degrees (36: 0.59). The recipe leaves the wings solid where the page shows texture, so it is not the complete recipe.
+
+## art_recipe_angle.py (results/art_recipe_angle.txt)
+Ray fans at the four leg tips, recipe fixed, only the angular step varied: 30 degrees matches best (0.65; next 22.5 at 0.58, others
+0.47-0.53). Independent of the star fit, but a modest margin, and one of the four tips prefers other steps.
+
+## art_reverse.py, art_reverse_learn.py, art_reverse_stage.py (results/*.txt, results/art_reverse.png)
+Can the filtering be undone? Not usefully with what is known. Scored against the real source insect (page art as is: r 0.80, fine
+detail 0.66). Residual correction with three recipes explains the page better each step (forward misfit 3.5 -> 2.1, 3.4 -> 1.2,
+1.8 -> 0.9) but ends no closer to the source (0.74-0.79, detail 0.54-0.62). A learned inverse (trained on one half, tested on the
+other) gets 0.77; on the wings 0.64 against 0.62 for a plain tone curve, gain +0.018 (95% -0.014 to +0.049), not significant; its
+mean error (15.7 levels) is about that of the tone curve (15.7 vs 16.1; page 22.1). The undone image is not closer to a
+contrast-boosted source than the page itself is either. The star does not collapse to a speck: truncation to 1 level removed its
+strength. Residual-correction runs at step 0.7 hit the time limit and are missing. Figure: page, undone (halo recipe),
+learned, source.
+
+## art_informative.py (results/art_informative.txt, results/art_informative_rays.txt)
+Tests restricted to page pixels that are neither near-black nor flattened to <= 2 levels (mask from the page alone, 7,348 px).
+Undoing the filter still fails there: fine detail 0.67 as is, 0.56-0.59 undone or learned (all drops significant). Forward recipes: those
+pixels are mostly ink, and contrast + plain blur does as well as G'MIC smoothing (0.82). On the star process alone (blank paper
+in the source, page 3+ levels, not flattened; 7,179 px) the best G'MIC recipes beat Gaussian ones (test 0.41-0.50 against <= 0.36), but
+these short searches are noisy and do not identify the angle (36 degrees has the single best score, 0.50).
+
+## art_ray_directions.py (results/art_ray_directions.txt)
+Direction of every faint thin ray over that blank paper, measured without fitting a recipe. The page has peaks at 0, 30, 60, 90, 120
+and 150 degrees; locking to 30 degrees +0.16 (95% +0.14 to +0.19). The source run through G'MIC at known steps calibrates this:
+a 30-degree step matches the page histogram best for two of three recipes (r 0.97; 99% and 92% of block-bootstrap samples), 60
+degrees for the third (0.97 against 0.95), but a 60-degree step cannot give the page's peaks at 30 and 150. 22.5, 36 and 45 fit
+worse. Limits: the 0/90 peaks partly come from the pixel grid; this shows the 12 directions, not which product used them.
+
+## art_oak.py, art_oak_blur.py (results/art_oak.txt, results/art_oak_blur.txt, results/art_oak.png)
+The oak of images 49 (soft) and 72 (outline) is not the tall 'tree' of images 25-30 used in the sections above. Its origin is the photo
+https://commons.wikimedia.org/wiki/File:DeadTree.jpg (R Neil Marshman, CC BY-SA 3.0, uploaded 2005; its silhouette appears in the figure),
+mirrored, not rotated: correlation at 5 px blur 0.88 (72) and 0.92 (49), against 0.63-0.77 for the unmirrored or upside-down photo,
+and the limbs coincide in the overlay. The outline lacks the fine twigs and has a flat-cut foot, so a simplified silhouette came in between;
+whether Cicada made it or took it from clip art is not decided. The trunk mask below the horizon was drawn by hand.
+Both are embedded at 72 dpi (mayflies 154, tall tree and crosses 180), so they came by another route. *No star process in either*: 49 has the
+spectrum of a plain Gaussian blur, sigma 4.6 native px (linear fit R2 0.99; Gaussian controls 0.999, G'MIC controls <= 0.70; assumes
+the 72 silhouette as the unblurred drawing), and the faint marks on 72 end 3 px from its lines, without halo or rays.
+
+## art_oak_outline.py, art_oak_brush.py, art_oak_kernel.py, art_oak_figure.py (results/art_oak_{outline,brush,kernel}.txt, art_oak_outline.png)
+Remaking the oak to learn about the toolset. *Outline (72)*: never darker than 64 levels = 25 % grey, also where lines crowd, so a full-strength
+line was lowered to 25 % (opacity or colour); straight runs read 18 64 18. The enclosed trunk was filled and outlined again by about 170
+method/setting combinations. Edge filters (GIMP, Find-Edges-style Sobel formula, G'MIC) and GIMP's plain selection stroke give two equal
+pixels or a bare one-pixel line (error 4.7-8 levels); blurred ImageMagick EdgeOut 3.3 but too pale. Closest is a one-pixel path with a small
+round tip: ideal blurred line 2.6, GIMP hard round brush 2 px 3.0, 2.5 px 3.8 with section 17 64 17. The path was derived from the page
+itself, which favours this family; the edge filters got the same filled shape. Photoshop's brush, stroke and Find Edges themselves were not run.
+*Blur (49)*: trunk sections fit a true Gaussian to 0.4 levels rms on four of five rows (rounding alone gives 0.3); ImageMagick 0.6 and a
+GIMP 2.8 RLE blur re-created from memory 0.5 fit too. Three box blurs (0.8), GIMP 2.10 (1.3), linear-light (1.6) and G'MIC 2.9.4 (2.4)
+fit worse. Sigma 4.6 (spectrum) to 5.2 (trunk, assumes a hard-edged bar). Halo is cut flush on the left, so the blur stopped at a border.
+Reading: ordinary raster-editor work (select, stroke or draw, 25 %, Gaussian blur). It fits GIMP 2.8 and probably Photoshop, and does not
+separate them.
+
+## Real GIMP 2.8.10 + G'MIC 1.5.7.1 of 2014 (art_gimp28_*.py, gimp28_*.sh; results/art_gimp28_*.txt, results/*_gmic157.txt)
+Set-up: the 289 Ubuntu 14.04 packages of gimp, gimp-gmic and gmic (checked against Ubuntu's signed index), unpacked to $SCRATCH/g28 and run
+without installing: gimp28_wrapper.sh = $SCRATCH/g28.sh, gimp28_gmic_shim.sh = 'gmic' on PATH for rerunning older scripts. Libraries are linked
+in $SCRATCH/libs28 without the C library, for which the host's is used.
+- *Star* (art_gimp28_star.py, results/art_gimp28_star.png): a 3x3 speck 1-4 levels dark, passed through plug-in-gmic inside GIMP 2.8
+  (amplitude 60, sharpness 0.1, anisotropy 0.3, rest at menu defaults, 30 degree step), gives the star of image 41 with overlap 0.88, 96.5 % of
+  pixels identical, 1 level deep like the page. Sharpness 0.1 is an artefact of testing the star alone (menu default 0.7 then gives <= 0.26): see art_star_context.py below. The plug-in truncates to
+  8 bit itself; truncation was an assumption before. Other angular steps <= 0.48 (at anisotropy 0.001, where 30 gives 0.77).
+- *Fit* (art_gimp28_star_fit.py): best sharpness 0.08-0.16, amplitude 56-64, speck 3x3. Freeing all settings on half of the star gives
+  96.6-97.0 % on the other half. The climb started at the defaults, so its staying there is weak evidence. About 80 of 2569 pixels still
+  differ, mostly at ray tips. The second star lies in the halo and cannot be used as a test.
+- *Ray directions* with G'MIC 1.5.7.1 (art_ray_directions_gmic157.txt): as before; 30 degrees wins in 99 % of resamples for two recipes, the
+  third again prefers 60.
+- *Blur of 49* (art_gimp28_blur.py): GIMP 2.8 fits like an exact Gaussian (0.4-0.7 levels rms; exact 0.4); radius 16 as set: 0.7 (IIR).
+- *Outline of 72* (art_gimp28_outline.py): small round brush along a pixel path 2.8 (r 0.945), section 16 64 16 at radius 0.7-0.8 hard; stroke
+  on the selection edge 4.5, edge filters 6.9 or worse. No exact match. Scripted GIMP 2.8 ignores brush size, so brushes were generated at size.
+Limits: digiKam/GREYCstoration share the algorithm and were not run; Photoshop was not run, but has no built-in filter known to do this.
+
+## Mayfly remade in the 2014 set-up (art_star_context.py, art_mayfly28*.py; results of the same names)
+- *Context matters* (art_star_context.py): G'MIC scales its edge measure to the strongest edge in the picture. With an insect (or a black block) in
+  the same image, pure menu defaults (60, 0.7, 0.3, 0.6, 1.1, 0.8, 30) give the star: overlap 0.77 for a speck 1-2 levels dark, 0.82 at 4, up to
+  0.88 at 7-10 (centre then 3-5 levels, page 1). Other angular steps <= 0.49. No slider has to be changed for the star.
+- *What came before the smoothing* (art_mayfly28.py; fit left half, test right): with defaults locked, contrast boost (white cut + gain), then a
+  slight blur (sigma about 1.1 px), then G'MIC wins in all four runs: test 0.66, insect r 0.91. Without the smoothing 0.56, Gaussian instead 0.56.
+- *Do the defaults fit?* (art_mayfly28_check.py): changed singly, amplitude peaks at 60-80, sharpness 0.7-1.2, anisotropy 0.3-0.5. Tensor smoothness
+  does not: 2-2.5 beats the default 1.1 clearly, and brings the detached halo and its white gap (art_mayfly28_sigma.py). The star fits 0.6-6 alike.
+- *Final recipe* (art_mayfly28_final.py, results/art_mayfly28.png): contrast boost > blur 0.9-1.1 > G'MIC smooth with tensor smoothness 2.1-2.3,
+  rest default. Same order wins in four random starts; test 0.78 (insect 0.92-0.93, detail 0.81-0.84, blank paper 0.56-0.60, was 0.28).
+  Sharpening is not needed; this replaces the sharpen > smooth recipe above. A second smoothing or a contrast step afterwards does not help.
+- *Still off*: halo too common (0.68-0.79 of the paper marked, page 0.49), page has more fine rays and broken wing lines. JPEG specks in
+  the source could seed them; not tested. Contrast settings trade off and are not pinned down. The mayfly score hardly separates angles.
+
+## GIMP identified: image 74 (art_dots74.py, art_dots74_check.py, art_dissolve_*.py; results of the same names)
+- Image 74 is the filtered mayfly of image 41 as single-pixel dots on a 96 dpi grid, about one dot cell per native pixel of 41. The chance of a dot
+  equals darkness/255 of image 41 from 0.4 % to about 50 %, including the invisible halo (paper blank in the plate: 64 dots on the halo, 5 off it).
+  Image 41 predicts the dots better than the plate does (log-likelihood gain 3124 against 2532). So 74 was made after the filtering, by a random dissolve
+  (neighbouring dots uncorrelated; error diffusion would give -0.16).
+- GIMP's Dissolve mode seeds its random numbers with constants, so its pattern is the same for every user and depends on pixel position only.
+  Rendered in real GIMP 2.8.10 it matches the dots at one offset, 1 row and 2 columns from the image origin, not mirrored or turned: z 57.3, runner-up
+  5.3, 3.2 million offsets. 13 of 13 blocks away from the top edge match separately at that offset (z 16-28); random dots and a row-shuffled map
+  give about 5. From the art of image 41 plus GIMP's pattern, 90 % of predicted dots are on the page and 86 % of its dots are predicted (map
+  moved by a few pixels: 46 % and 44 %). results/art_dissolve.png: page left, prediction right.
+- art_dissolve_gimp.py first reported *no* match: it searched offsets from 0 up and the row offset is -1. Kept for the record.
+- Superseded below: the 90 %/86 % came from a fitted alignment; with exact pixels it is 99 % both ways.
+- Limits: GIMP 2.10 has 99.6 % the same pattern, so this does not date the version; forks of GIMP share it too. It shows GIMP was used on the
+  already filtered mayfly, not directly that the G'MIC step ran inside GIMP. The solid body has fewer dots than predicted (0.77).
+
+## What seeds the extra rays? (art_specks.py, art_ray_centres.py, art_reachable.py, art_reverse28.py)
+JPEG specks do not: the page is no darker at their positions (0.83 against 0.88), and specks put in wrong places improve the fit equally. The rays
+start at leg sides and line ends (nearer to ends than random, p 0.013), which hints at a rough-edged filter input; not confirmed. art_reachable.py
+(can any input give the page at a given angle?) cannot tell angles apart even on a known remake and is not evidence. Reversal with the final recipe
+recovers the input of the remake almost fully (r 0.998 detail) but still not the page's source (detail 0.71 -> 0.65): the recipe, not the method, is the limit.
+
+## gimp_dissolve_check.py (results/gimp_dissolve_check.txt)
+The simplest form of the GIMP proof, also printed on the public report. A black layer at 50 % Dissolve is exported from GIMP (400x400, layer at the
+origin); dots of image 74 in sparse areas must then lie on black pixels. 936 dots: 99.6 % (GIMP 2.8.10) and 99.7 % (2.10.36) do; with the pattern
+moved, even by one pixel, 48-54 %.
+
+## Exact pixels: image 41 -> image 74 at 99 % (art_dissolve_map.py, art_dissolve_exact.py, art_body_strip.py)
+art_dissolve_map.py gets GIMP's threshold for every pixel (all 256 levels, real GIMP 2.8.10). Images 41 and 74 share the same pixel grid: cell (r,c) of 74 is native
+pixel (r+12, c-15) of 41, 42 and 43. With only that shift, outside the body 99.1 % of the page's dots are predicted (10 missed of 1112) and 98.8 % of
+predicted dots are on the page (14 extra). Most misses are within a few levels of the threshold (JPEG); a few are 10-30 levels off. In the body all 642
+dots are predicted but 115 extra ones too: a strip that is light in 74, and in the plate, is filled in dark in 41-43. So 41-43 were retouched there, and
+earlier recipe scores counted the correct highlight as an error.
+
+## Plate -> image 41: still about 80 % (one entry per script; error = mean absolute sqrt-darkness difference, lower is better)
+- art_plate_same_scan.py: left-over shifts of 1-2 px looked like a different scan; the control (remake from the plate) shows the same shifts. Rejected.
+- art_recipe74.py: refit with the retouched body left out; no better (about 0.80 of dots, 0.71 of predictions).
+- art_prefilter_make.py, art_prefilter.py: 64 inputs (plate + GIMP 2.8 filters: cartoon, photocopy, unsharp, erode, oilify, ...) before the recipe. None closes the
+  gap (best 0.771 against 0.762 without). Done on the old bent alignment and with 40 runs each, so weak as a rejection.
+- art_native_plate.py, art_recipe_joint.py, art_exact_pixels.py: the bent, resampled input was hurting the fit. Untouched plate pixels, mirrored, at whole-pixel
+  offset (111,141) score 0.783 against 0.750/0.758 half a pixel off. Scale 0.997-1.003 and 0.1 deg rotation cannot be told apart.
+- art_residual.py: the fine speckle missing from the remake matches the plate's own detail at exactly zero shift (r 0.246, controls 0.024).
+  This supports use without resizing, and says some sharp detail survived the blur.
+- art_order_exact.py, art_smooth_params.py, art_blend.py, art_two_layers.py: contrast before blur is clearly needed (error 1.25 against 1.6 and up). Blend modes, sharp-over-blurred
+  layers, other interpolation, iterations and free filter controls gain little (best test error 1.155-1.21). Best dot scores about 0.78-0.81 and 0.79-0.85.
+- art_ceiling.py: trees trained on one half of the insect, with no recipe, reach 0.77/0.86 on the other half: the same ceiling. On a remake with a known recipe the
+  same learner reaches r 0.990 (page 0.934), though only 0.78 on fine detail, so it is a rough guide, not a proof that nothing is left to find.
+
+## GIMP filters after the contrast step, exact pixels (art_prefilter2_make.py, art_prefilter2.py; results art_prefilter2_scores.txt)
+122 of 128 inputs scored, 24 runs each. Best cartoon radius 3: test error 1.198 against 1.265 without a filter; no better than recipes already found (1.155-1.21).
+Missing step not found. Not scored: A_retinex, A_unsharp_5_2, B_dilate1, B_photocopy_r20_s0.5_b0.2_w0.2, B_retinex, B_unsharp_5_2.
+
+## Signposts, images 17-19 and 39
+- art_signposts.py: the four posts compared on 17 and 19 are one drawing, repeated and turned (r 0.996). 39 is a different drawing, so there is no second copy to combine.
+  About 9 % of pixels in the box on 17 still carry tone (mayfly 26 %); the inside of the post is clipped to black.
+- art_signpost_ring.py, art_signpost_outline.py: a plain solid shape through the smoothing gives a gap and a grey line, so the outlines might have been a boosted halo.
+  Rejected: on 17 a plain constant-distance line fits as well (r 0.61 both; error 50.6 against 52.8), and the page's lines are straight, crisp and open at the corners.
+- art_signpost_undo.py: page thresholded to black/white (rays removed), smoothed again. Over the whole post this does no better than distance from ink alone, and the remake has a
+  halo round the post that the page lacks.
+- art_signpost_dots.py: for the free dots of 39 (2 of 3 pass the distance limit) it works: ring and rays come back, r 0.72, rays beyond distance alone 0.61. It peaks at angle step 30
+  (15: 0.37, 45: -0.03, 60: 0.44) and tensor smoothness 2.3 (1.1: 0.38, 3: 0.29), the values found on the mayfly. T was chosen on this post, the angle was not.
+  So there the picture before the smoothing was just plain dots. Only two dots.
+
+## Signpost source search: not found
+results/signpost_shape_17.png and _39.png are cleaned shapes for a reverse image search. Commons throttled the search API and thumbnails (429), Geograph's robots.txt bars
+Anthropic agents, and the fandom wiki refused (403); none was worked around. Five Commons category pages list 354 photos, checked by title only; no lead.
+Both shapes have three bars that shorten in the same order (wide, medium, small) with similar spacing ratios (about 1.6 and 1.7), but the small bar tilts differently.
+They may be one kind of object, or one object from two sides; not tested.
+
+## Old Commons searched by title (art_commons_titles.py, art_commons_find.py, art_commons_page.py; results/art_commons_candidates.txt)
+The Internet Archive holds monthly copies of Wikimedia Commons with a title list per day. Lists for uploads before 2014 are fetched and searched for signpost-like titles in several
+languages; the candidates are year-dated file names, best titles first. No photo has been looked at yet: single photos cannot be taken out of the archives from this environment and Commons throttles
+it. Known gaps: September 2012 and some days of 2004-2007 were not served. A photo whose title does not mention a post or cross is missed.
+
+## Stars on the ladies, images 10-13 (art_ladies_stars.py; results/art_ladies_stars.txt, .png)
+One drawing on all four pages (r 0.98), one half mirrored to make the other (r 0.99), native pixels about 150 dpi. Taking the darkest-common part of the four pages and of the mirror
+image removes the text. That leaves about eight clear stars on the left of the text panel, each with its mirror twin, 1-6 levels deep. The eight were picked by eye. Their
+angles are too ragged to test: no step from 22.5 to 90 deg stands out (30 deg: p 0.26). So the look fits the smoothing filter, but the 30 deg signature is not confirmed here.
+Two earlier automatic counts (171 and 55 "specks") were mostly scraps of text and were discarded.
+The candidate page now links titles containing "^" to a Commons search, because the real character is unknown.
+
+## Is the ladies picture traced from Blake? (results/art_ladies_clean.png: the drawing with the text removed)
+Looked by eye through small page images of four public-domain books on archive.org: Jerusalem (1877 facsimile, 100 plates), America, The Drawings and Engravings of William Blake (1922) and
+The Engravings of William Blake (1912). Page images were picked by darkness, so a pale picture page could have been skipped. No match. Closest: Jerusalem plate 81 (nude, arm across the chest, but short
+hair, separate legs) and plate 32 (Vala under a raised veil, but in profile with the arm raised). This does not rule Blake out: Visions, Thel, Milton, Urizen, Night Thoughts, the Dante and
+Milton watercolours are not or only partly covered. The Blake Archive refuses automated visits and was not used.
+
+## Signposts by a stile or fence (art_commons_stiles.py; results/art_commons_stiles.txt)
+The 238 best titles of the first list were checked by eye by the project owner: none is the source. A half-remembered stile and fence gave a second list: 455 new titles with a stile, fence or gate and a
+sign or post, plus 62 that were in the first list's fold-out.
+
+## Undoing the smoothing on LP1 (art_lp1_native.py, art_lp1_collapse.py, art_lp1_grid.py, art_lp1_undo.py; results/art_lp1_*.txt, results/lp1_undone_*.png, lp1_undo_before_after.png)
+LP1 = images 0-16. Four soft-shaded drawings: tree (3-4), bearded man (6-9), ladies (10-13), lying figure (14-16). Hard-edged enlargement undone: ladies 900x1350 per page (150 dpi), tree 660x990 (110), man
+629x943 (105); the lying figure shows none. art_lp1_native.py found only the last enlargement of some (e.g. 1740 for the tree); art_lp1_collapse.py and art_lp1_grid.py give the sizes used.
+G'MIC 1.5.7.1 smoothing is undone by repeated correction; three different starts reach the same answer everywhere, so little is ambiguous under this recipe.
+Control with a known answer (public-domain drawing, same filter, enlargement and JPEG): mean error 4.1 -> 1.2 levels, fine detail r 0.982 -> 0.998, grain 8.7 -> 11.5 (truth 11.5) with the right strength;
+with a wrong strength error 1.9-3.8 and grain r 0.94-0.97.
+LP1 result: outlines hardly change (mean change 2-5 levels); streaks in the soft shading become grain.
+Leftover misfit falls from 0.5-1.6 levels at the menu strength 1.1 to 0.04-0.24 at 2.3 on man, ladies, cloth and tree; 1.6 does as well where tried (man, cloth). On controls a too-weak setting also leaves
+a large misfit (0.4) and a too-strong one does not, so this points to 'stronger than 1.1', not to an exact value.
+Limits: controls that were never smoothed (or only blurred) also gain grain when 'undone' (11.7 -> 17.7; blur 0.6: 7.5 -> 11.8), so the grain is evidence only if the filter was used. A blurred control
+can be fitted about as well (0.09-0.27) as the pages, so the fit does not prove the filter on LP1. Whatever came before the smoothing is not undone.
+
+## LP1: whole pages reversed (art_lp1_pages.py, art_lp1_fit.py, art_lp1_fit2.py, art_lp1_sides.py; results/lp1_reversed/NN.png, results/art_lp1_pages.txt, art_lp1_sides.txt, native_art/lp1_grids/)
+These replace the earlier cropped and blanked results/lp1_undone_*.png. Every page comes from its own pixels only: no mirroring, no blanked panel, nothing shared between pages.
+Mirroring would have been wrong for the tree (left against mirrored right r 0.969, 41-49 clear differences) and the bearded man (no mirror symmetry); only the ladies are true mirror copies (r 0.999, none).
+Only the correction from the native grid is added to the page, runes are left exactly as printed, and where the grid does not describe the page the correction is withheld (0-6 % of the art's ink; tree 11-13 %;
+image 10 12 %, because that page was resampled once more). The tree and the man were enlarged twice (660 -> 1740 and 630 -> 1771 -> page). Pages 0 and 2 hold only text.
+Strength 2.3 is a working value (see the section above), and the grain is real only if this filter was used. The cicadas and the vine (image 1) are clean black-and-white art with no sign of the filter: treat
+their reversal as a formality.
+
+## Halos in the reversed LP1 pages (art_lp1_halo.py, art_lp1_faint.py; results/art_lp1_halo.txt, art_lp1_faint.txt, lp1_halo_check.png)
+The first version of results/lp1_reversed sharpened a faint line that runs parallel to the ink (about 7-12 native pixels out) into visible dashes: on image 3 marks of 6+ levels in that band rose from 1.0 % to 5.6 %.
+The faint line itself is on the original pages (1-6 levels). Hardly anything was put on pure white paper (at most 0.2 % of it). art_lp1_faint.py, run after art_lp1_pages.py, puts near-blank paper back as printed;
+the band is at 1.0 % again. Grain in the soft shading is unchanged and still depends on the filter being the right one. lp1_halo_check.png: page left, reversed right, darkness x15.

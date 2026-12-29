@@ -1,0 +1,11 @@
+black share at opacity: {0.5: 0.004, 10.4: 0.102, 34.0: 0.337, 57.5: 0.577, 81.0: 0.812} | same pattern on repeat: True
+control, GIMP dissolve of the same density at a hidden offset (y 700, x 333): z 37.6 at (700, 333), runner-up 4.9
+control, page dots with shuffled rows: z 5.0 at (1211, 683), runner-up 4.8
+page dots, turned   0: z 5.3 at (y,x) (877, 1608), runner-up 5.0
+page dots, turned  90: z 4.8 at (y,x) (421, 1621), runner-up 4.8
+page dots, turned 180: z 5.0 at (y,x) (1454, 1463), runner-up 4.9
+page dots, turned 270: z 4.9 at (y,x) (149, 1318), runner-up 4.9
+page dots, mirrored, turned   0: z 5.1 at (y,x) (130, 1070), runner-up 5.0
+page dots, mirrored, turned  90: z 5.0 at (y,x) (546, 308), runner-up 4.9
+page dots, mirrored, turned 180: z 5.2 at (y,x) (1386, 1460), runner-up 4.8
+page dots, mirrored, turned 270: z 4.7 at (y,x) (1216, 1684), runner-up 4.7

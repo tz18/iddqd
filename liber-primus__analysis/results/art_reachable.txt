@@ -1,0 +1,24 @@
+step 15                                      unexplained: all 0.63, faint marks 0.917 levels, faint pixels wrong 68.1%
+step 22.5                                    unexplained: all 0.64, faint marks 0.928 levels, faint pixels wrong 68.4%
+step 30                                      unexplained: all 0.65, faint marks 0.920 levels, faint pixels wrong 68.0%
+step 36                                      unexplained: all 0.67, faint marks 0.941 levels, faint pixels wrong 68.5%
+step 45                                      unexplained: all 0.67, faint marks 0.948 levels, faint pixels wrong 68.6%
+step 60                                      unexplained: all 0.76, faint marks 0.991 levels, faint pixels wrong 68.6%
+step 15, tensor smoothness 1.1               unexplained: all 1.03, faint marks 1.585 levels, faint pixels wrong 73.1%
+step 22.5, tensor smoothness 1.1             unexplained: all 1.05, faint marks 1.601 levels, faint pixels wrong 73.2%
+step 30, tensor smoothness 1.1               unexplained: all 1.05, faint marks 1.586 levels, faint pixels wrong 72.8%
+step 36, tensor smoothness 1.1               unexplained: all 1.07, faint marks 1.604 levels, faint pixels wrong 73.5%
+step 45, tensor smoothness 1.1               unexplained: all 1.06, faint marks 1.589 levels, faint pixels wrong 73.5%
+step 60, tensor smoothness 1.1               unexplained: all 1.14, faint marks 1.633 levels, faint pixels wrong 73.9%
+tensor smoothness 0.6                        unexplained: all 1.65, faint marks 2.489 levels, faint pixels wrong 75.4%
+tensor smoothness 1.1                        unexplained: all 1.05, faint marks 1.586 levels, faint pixels wrong 72.8%
+tensor smoothness 1.6                        unexplained: all 0.74, faint marks 1.082 levels, faint pixels wrong 70.8%
+tensor smoothness 2.2                        unexplained: all 0.65, faint marks 0.920 levels, faint pixels wrong 68.0%
+tensor smoothness 3                          unexplained: all 0.62, faint marks 0.869 levels, faint pixels wrong 65.9%
+tensor smoothness 4                          unexplained: all 0.59, faint marks 0.834 levels, faint pixels wrong 64.4%
+CONTROL remake (made with 30): step 15       unexplained: all 0.33, faint marks 0.470 levels, faint pixels wrong 46.8%
+CONTROL remake (made with 30): step 22.5     unexplained: all 0.33, faint marks 0.469 levels, faint pixels wrong 46.7%
+CONTROL remake (made with 30): step 30       unexplained: all 0.32, faint marks 0.463 levels, faint pixels wrong 46.1%
+CONTROL remake (made with 30): step 36       unexplained: all 0.33, faint marks 0.475 levels, faint pixels wrong 47.0%
+CONTROL remake (made with 30): step 45       unexplained: all 0.34, faint marks 0.491 levels, faint pixels wrong 48.3%
+CONTROL remake (made with 30): step 60       unexplained: all 0.37, faint marks 0.519 levels, faint pixels wrong 50.5%

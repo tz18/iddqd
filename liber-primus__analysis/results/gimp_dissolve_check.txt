@@ -1,0 +1,14 @@
+GIMP 28
+dots tested: 936
+pattern moved by (0, 0) - dots on black: 99.6%
+pattern moved by (0, 1) - dots on black: 48.3%
+pattern moved by (1, 0) - dots on black: 48.3%
+pattern moved by (5, 9) - dots on black: 53.8%
+pattern moved by (40, 30) - dots on black: 51.4%
+GIMP 210
+dots tested: 936
+pattern moved by (0, 0) - dots on black: 99.7%
+pattern moved by (0, 1) - dots on black: 48.8%
+pattern moved by (1, 0) - dots on black: 49.0%
+pattern moved by (5, 9) - dots on black: 53.8%
+pattern moved by (40, 30) - dots on black: 51.9%

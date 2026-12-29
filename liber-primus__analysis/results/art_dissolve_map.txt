@@ -1,0 +1,1 @@
+monotone True | threshold range 1 255 | share at 256 (never a dot) 0.0

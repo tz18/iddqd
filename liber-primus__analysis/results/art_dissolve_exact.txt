@@ -1,0 +1,12 @@
+image 41 native (496, 227) best shift (12, -15) pixels wrong 0.00360
+image 42 native (497, 228) best shift (12, -15) pixels wrong 0.00377
+image 43 native (496, 227) best shift (12, -15) pixels wrong 0.00360
+image 41, by region:
+  all shared rows                    page dots predicted 0.9946 (11 missed of 2031), predicted dots on page 0.8875 (256 extra), pixels right 0.99561 of 60836
+  rows above 190 (before the copy)   page dots predicted 0.9943 (10 missed of 1754), predicted dots on page 0.9311 (129 extra), pixels right 0.99678 of 43130
+    of which body block              page dots predicted 1.0000 (0 missed of 642), predicted dots on page 0.8481 (115 extra), pixels right 0.88454 of 996
+    of which everything else         page dots predicted 0.9910 (10 missed of 1112), predicted dots on page 0.9875 (14 extra), pixels right 0.99943 of 42134
+extra by row (20s): [1, 2, 4, 16, 37, 36, 26, 7, 0, 0] missed: [0, 2, 4, 2, 2, 0, 0, 0, 0, 0]
+extra by column: {44: 1, 72: 1, 76: 1, 92: 1, 132: 28, 136: 92, 184: 1, 188: 2, 196: 1, 204: 1}
+extra outside body: (41 darkness, threshold) [(3, 3), (5, 5), (6, 5), (22, 22), (24, 24), (37, 37), (45, 45), (91, 73), (78, 75), (139, 129), (183, 153), (209, 195), (5, 5), (3, 3)]
+missed: (41 darkness, threshold) [(1, 2), (7, 8), (4, 5), (48, 60), (5, 6), (36, 38), (28, 29), (35, 36), (6, 7), (8, 9)]

@@ -1,0 +1,8 @@
+(1) share of dot edges on the grid: x 0.984 (spacing 4.1640), y 0.969 (spacing 4.1655)
+    re-enlarged dots against the page: identical black 0.9863, dots 2033 (earlier extraction 2033)
+(2) whole picture, 8 orientations, exact grid: max z 5.3 (simulated GIMP 41.1)
+    60x60 blocks: page max z [20.9, 27.5, 22.5, 14.7, 20.7, 19.5, 20.8] | simulated GIMP [10.9, 25.8, 9.8, 5.2, 21.3, 16.3, 15.2]
+(3) page                   neighbour correlation: right +0.018, below +0.001, diagonal -0.021 (n=9569, +-0.010)
+(3) random dissolve        neighbour correlation: right +0.004, below -0.010, diagonal +0.003 (n=9569, +-0.010)
+(3) error-diffusion dither neighbour correlation: right -0.160, below -0.122, diagonal -0.030 (n=9569, +-0.010)
+(4) dot share deep inside solid black: 0.769 of 186 pixels

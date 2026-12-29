@@ -1,0 +1,16 @@
+block y  0 x 60 dots  104: z   5.2 (next 4.8) mirror turn   0 map 1050, 999 minus block  1050,  939 | random dots z 5.1 (next 4.9) | shuffled map z 4.9
+block y  0 x150 dots  117: z   5.7 (next 4.8) mirror turn 180 map 1196, 880 minus block  1196,  730 | random dots z 5.0 (next 5.0) | shuffled map z 4.9
+block y  0 x180 dots  117: z   5.4 (next 4.7) plain  turn 180 map 1338,1669 minus block  1338, 1489 | random dots z 4.9 (next 4.8) | shuffled map z 4.8
+block y 30 x 30 dots  143: z  19.6 (next 4.9) plain  turn   0 map   29,  32 minus block    -1,    2 | random dots z 5.0 (next 4.8) | shuffled map z 5.5
+block y 30 x 60 dots  234: z  21.6 (next 4.6) plain  turn   0 map   29,  62 minus block    -1,    2 | random dots z 4.8 (next 4.7) | shuffled map z 5.0
+block y 30 x 90 dots  443: z  22.8 (next 5.0) plain  turn   0 map   29,  92 minus block    -1,    2 | random dots z 4.8 (next 4.7) | shuffled map z 4.8
+block y 30 x120 dots  433: z  24.9 (next 4.7) plain  turn   0 map   29, 122 minus block    -1,    2 | random dots z 5.0 (next 4.6) | shuffled map z 5.1
+block y 30 x150 dots  207: z  22.9 (next 5.1) plain  turn   0 map   29, 152 minus block    -1,    2 | random dots z 5.2 (next 5.0) | shuffled map z 5.0
+block y 30 x180 dots  184: z  20.5 (next 5.0) plain  turn   0 map   29, 182 minus block    -1,    2 | random dots z 5.3 (next 4.9) | shuffled map z 5.4
+block y 30 x210 dots  113: z  15.6 (next 4.9) plain  turn   0 map   29, 212 minus block    -1,    2 | random dots z 5.1 (next 4.9) | shuffled map z 5.1
+block y 60 x 30 dots   93: z  16.9 (next 4.9) plain  turn   0 map   59,  32 minus block    -1,    2 | random dots z 4.9 (next 4.8) | shuffled map z 5.2
+block y 60 x 60 dots  184: z  21.0 (next 5.2) plain  turn   0 map   59,  62 minus block    -1,    2 | random dots z 4.9 (next 4.6) | shuffled map z 5.0
+block y 60 x 90 dots  644: z  26.4 (next 4.9) plain  turn   0 map   59,  92 minus block    -1,    2 | random dots z 4.9 (next 4.7) | shuffled map z 4.9
+block y 60 x120 dots  666: z  28.3 (next 5.1) plain  turn   0 map   59, 122 minus block    -1,    2 | random dots z 4.9 (next 4.9) | shuffled map z 5.0
+block y 60 x150 dots  189: z  22.5 (next 5.2) plain  turn   0 map   59, 152 minus block    -1,    2 | random dots z 5.0 (next 4.8) | shuffled map z 4.9
+block y 60 x180 dots  105: z  17.1 (next 4.6) plain  turn   0 map   59, 182 minus block    -1,    2 | random dots z 5.3 (next 5.0) | shuffled map z 4.7

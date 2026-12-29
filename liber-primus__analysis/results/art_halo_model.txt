@@ -1,0 +1,39 @@
+(a) modulation of ray darkness at spacing s: |sum d*exp(2i pi angle/s)|/sum d, and the angle (mod s) of the rays
+   crossL17  spacing    20: modulation 0.013, ray angle mod s =   1.9
+   crossL17  spacing  22.5: modulation 0.159, ray angle mod s =   0.5
+   crossL17  spacing  25.7: modulation 0.007, ray angle mod s =   4.1
+   crossL17  spacing    30: modulation 0.584, ray angle mod s =  29.4
+   crossL17  spacing    36: modulation 0.225, ray angle mod s =  16.7
+   crossL17  spacing    45: modulation 0.091, ray angle mod s =  31.6
+   tree25    spacing    20: modulation 0.011, ray angle mod s =  18.7
+   tree25    spacing  22.5: modulation 0.041, ray angle mod s =   4.1
+   tree25    spacing  25.7: modulation 0.029, ray angle mod s =   9.3
+   tree25    spacing    30: modulation 0.057, ray angle mod s =   3.1
+   tree25    spacing    36: modulation 0.178, ray angle mod s =  31.6
+   tree25    spacing    45: modulation 0.061, ray angle mod s =  39.0
+
+(b) halo model, held-out correlation (native px 3-26 from ink), best settings by K
+   dragon41L
+      K= 2: fit r=0.219, held-out r=0.160 (L=11, sigma=4, b=1.5)
+      K= 3: fit r=0.253, held-out r=0.180 (L=11, sigma=4, b=1.5)
+      K= 4: fit r=0.275, held-out r=0.238 (L=11, sigma=4, b=1.5)
+      K= 6: fit r=0.322, held-out r=0.246 (L=11, sigma=3, b=2)
+      K= 8: fit r=0.361, held-out r=0.305 (L=11, sigma=4, b=1.5)
+      K=12: fit r=0.384, held-out r=0.305 (L=11, sigma=4, b=1.5)
+      no directions (difference of Gaussians): fit r=0.173, held-out r=0.194
+   tree25
+      K= 2: fit r=0.397, held-out r=0.439 (L=29, sigma=4, b=3)
+      K= 3: fit r=0.452, held-out r=0.476 (L=29, sigma=4, b=3)
+      K= 4: fit r=0.456, held-out r=0.485 (L=29, sigma=4, b=3)
+      K= 6: fit r=0.441, held-out r=0.460 (L=29, sigma=4, b=3)
+      K= 8: fit r=0.468, held-out r=0.483 (L=29, sigma=4, b=3)
+      K=12: fit r=0.449, held-out r=0.461 (L=29, sigma=4, b=3)
+      no directions (difference of Gaussians): fit r=0.476, held-out r=0.519
+   crossL17
+      K= 2: fit r=0.219, held-out r=0.185 (L=23, sigma=2, b=0.25)
+      K= 3: fit r=0.234, held-out r=0.195 (L=23, sigma=10, b=0.25)
+      K= 4: fit r=0.262, held-out r=0.279 (L=11, sigma=2, b=1)
+      K= 6: fit r=0.256, held-out r=0.232 (L=17, sigma=2, b=0.25)
+      K= 8: fit r=0.268, held-out r=0.288 (L=11, sigma=2, b=1)
+      K=12: fit r=0.265, held-out r=0.281 (L=11, sigma=2, b=1)
+      no directions (difference of Gaussians): fit r=0.256, held-out r=0.216

@@ -1,0 +1,11 @@
+(1) art outside the text panel, image 10 against 11/12/13: r [0.9828, 0.9828, 0.983]
+    mirrored left-right: r 0.988 with axis at x = 1203.5
+(2) native pixel across 2.666 page px (lock 0.26), down 2.666 (lock 0.22)
+(3) stars used: 8 and their mirror images; centre darkness [1, 6, 3, 1, 1, 2, 2, 2] ; reach of faint marks (native px) [13, 13, 13, 14, 29, 11, 12, 4]
+    step  22.5: mean lock +0.009 (chance spread 0.021, p 0.3210)
+    step    30: mean lock +0.022 (chance spread 0.032, p 0.2587)
+    step    36: mean lock +0.019 (chance spread 0.045, p 0.3443)
+    step    45: mean lock -0.024 (chance spread 0.041, p 0.7232)
+    step    60: mean lock -0.006 (chance spread 0.039, p 0.5625)
+    step    72: mean lock -0.054 (chance spread 0.046, p 0.8740)
+    step    90: mean lock +0.037 (chance spread 0.049, p 0.2365)
