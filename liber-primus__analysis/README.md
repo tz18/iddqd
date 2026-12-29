@@ -992,3 +992,11 @@ base 59 with f counted as a digit (4-5 components) are not trees, which is why b
 Transcription errors in lp.json, now FIXED there (checked on the JPGs: 'l' rises 6-7 px above the digits, 'I'/'L'/'1' do not):
 cell 45 '1L' is 1l, 50 '0L' is 0l, 165 '0l' is 0I, 172 '2s' is 2S, 246 '3i' is 3I. The tree holds with either reading.
 Earlier base-60 tests (base60_block_rsa, ec_points, ed448_points) used the 5 wrong cells and the base-60 values.
+
+## base59_tree_read.py (results/base59_tree_read.txt)
+The base-59 tree read in tree order: preorder, postorder, breadth-first and in-order walks from root 189, children
+ascending or descending; nodes visited and the values at them, rendered as GP runes (mod 29), letters (mod 26), ASCII.
+Composition is identical for every walk (each visits 0-255 once), so only order-sensitive scores are used: English
+bigram log-likelihood (Blake; real English -2.5, random -4.9), steps of +/-1, share of ascending steps; reference 2000
+uniform random rooted trees walked the same way. All 48 scores within |z| < 1.8; bigram scores -4.8 to -5.1. No text,
+no counting runs: read in walk order the block looks like any random tree.

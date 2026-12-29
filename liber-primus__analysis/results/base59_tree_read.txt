@@ -1,0 +1,57 @@
+children per node: max 4 | root children [67, 162, 247]
+
+=== preorder, children ascending ===
+  nodes : 189 67 203 103 164 2 182 198 82 100 20 125 206 174 75 47 205 202 74 128 224 169 250 56 208 88 195 25 27 66 90 246 166 70 132 170 26 84 147 239 ...
+    runes : S-N-F-T-M-TH-H-A-A-P-L-N-O-F-B-E-TH-EA-T-EO-NG-A-E-IA-C-U-NG-AE-IA-H-O-X-NG-EO-T-AE-Y-Y-TH-W-B-S-EO-L-C-EO-IA-J-T-X-X-J-N-AE-R-M-EO-G-C-IA ...
+    a-z   : hpvzicaqewuvysxvxuwyqnqeaknzbommkscoagrfgnbmivkgfurreihtevunuxljacmbktmfdblozfix
+    ascii : .C.g....Rd.}..K/..J....8.X...BZ..F...T......"cr..H+E.p!........=...5$.t9QO%(.mV.
+  bigram LL/letter (nodes) -4.884 (random trees -4.891+/-0.085, z +0.1); steps of 1 (nodes) 2.000 (random trees 2.131+/-1.455, z -0.1); ascending share (nodes) 0.537 (random trees 0.529+/-0.018, z +0.4); bigram LL (values) -5.078 (random trees -4.884+/-0.160, z -1.2); steps of 1 (values) 2.000 (random trees 1.663+/-1.370, z +0.2); ascending (values) 0.408 (random trees 0.430+/-0.018, z -1.2)
+
+=== postorder, children ascending ===
+  nodes : 2 182 164 47 205 75 174 74 202 206 125 20 100 82 128 198 103 203 27 66 25 90 70 132 166 246 195 88 208 56 26 84 147 239 170 250 169 224 67 162 ...
+    runes : TH-H-M-E-TH-B-F-T-EA-O-N-L-P-A-EO-A-T-F-IA-H-AE-O-EO-T-NG-X-NG-U-C-IA-Y-Y-TH-W-AE-E-A-NG-N-B-EO-C-IA-L-EO-X-N-J-IA-C-G-OE-EO-M-O-NG-W-H-D-EA ...
+    a-z   : caivxxswuyvuweyqzvbozmsckmnkaeagrfoqnqpgvikmbrernuvuetjtklxifxqbpzoqjzhkicwevase
+    ascii : .../.K.J..}.dR..g..B.ZF....X.8.T......C.c"r..+.E......=.$%.Vm1..w.(^.M....~....l
+  bigram LL/letter (nodes) -4.932 (random trees -4.889+/-0.084, z -0.5); steps of 1 (nodes) 3.000 (random trees 2.129+/-1.429, z +0.6); ascending share (nodes) 0.525 (random trees 0.529+/-0.018, z -0.2); bigram LL (values) -5.022 (random trees -4.888+/-0.159, z -0.8); steps of 1 (values) 2.000 (random trees 1.698+/-1.384, z +0.2); ascending (values) 0.431 (random trees 0.430+/-0.019, z +0.1)
+
+=== breadth-first, children ascending ===
+  nodes : 189 67 162 247 203 224 157 214 103 169 194 161 164 198 250 34 114 72 2 182 82 128 56 170 99 43 69 112 226 100 208 26 84 147 239 212 33 76 44 251 ...
+    runes : S-N-B-S-F-NG-EO-J-T-A-L-T-M-A-E-C-IA-X-TH-H-A-EO-IA-AE-EO-X-J-AE-D-P-C-Y-Y-TH-W-N-R-E-S-M-L-U-M-H-B-W-N-NG-EO-M-U-F-O-AE-O-X-G-OE-O-TH ...
+    a-z   : hpgnvqbgznmfiqqikucaeyeovrriswaagrfehysruktxjnvnelwdyzmmvujasubokucxwscnmvxbnfkm
+    ascii : .C......g......"rH..R.8.c+Ep.d..T...!L,..X...A}.......Z...=....B...KJF.../.5u.$t
+  bigram LL/letter (nodes) -5.029 (random trees -4.884+/-0.083, z -1.7); steps of 1 (nodes) 2.000 (random trees 2.209+/-1.534, z -0.1); ascending share (nodes) 0.600 (random trees 0.582+/-0.017, z +1.1); bigram LL (values) -5.026 (random trees -4.877+/-0.138, z -1.1); steps of 1 (values) 0.000 (random trees 1.343+/-1.172, z -1.1); ascending (values) 0.361 (random trees 0.347+/-0.017, z +0.8)
+
+=== in-order, children ascending ===
+  nodes : 2 164 182 103 47 75 205 174 206 74 202 125 20 100 82 198 128 203 67 27 25 66 195 90 70 166 132 246 88 208 56 250 26 170 84 147 239 169 224 189 ...
+    runes : TH-M-H-T-E-B-TH-F-O-T-EA-N-L-P-A-A-EO-F-N-IA-AE-H-NG-O-EO-NG-T-X-U-C-IA-E-Y-AE-Y-TH-W-A-NG-S-B-EO-C-L-IA-EO-S-X-X-N-J-IA-C-G-EO-OE-M-R-O-M ...
+    a-z   : ciazvxxsywuvuweqyvpbzonmskcmkaeqaogrfnqhgvimkbnruernuveuthjltkblbxifzxqpboqdjlzm
+    ascii : ...g/K...J.}.dR...C..B.ZF...X.8...T......c".r..+H.E......!=..$5%O.Vm.1.w.(^7..M.
+  bigram LL/letter (nodes) -4.956 (random trees -4.888+/-0.086, z -0.8); steps of 1 (nodes) 3.000 (random trees 1.998+/-1.398, z +0.7); ascending share (nodes) 0.490 (random trees 0.508+/-0.018, z -1.0); bigram LL (values) -5.051 (random trees -4.885+/-0.168, z -1.0); steps of 1 (values) 4.000 (random trees 1.940+/-1.471, z +1.4); ascending (values) 0.494 (random trees 0.487+/-0.017, z +0.4)
+
+=== preorder, children descending ===
+  nodes : 189 247 214 161 72 226 251 65 29 44 112 76 33 191 204 153 193 234 236 168 135 21 207 145 117 53 171 149 223 123 144 58 219 51 225 101 221 156 249 48 ...
+    runes : S-S-J-T-X-D-M-W-F-S-AE-E-R-B-U-H-M-TH-R-D-M-NG-R-F-U-A-Y-R-L-W-EA-F-T-OE-OE-X-E-J-B-M-R-U-S-N-R-P-D-N-A-P-X-TH-OE-P-N-O-B-U-H-G ...
+    a-z   : hngfusrndsiyhjwxlacmfvzpnbptptoglzrxnapwnqksenjhkijlcfbddeugclqxuzvsbpstjxiwklix
+    ascii : ....H..A.,pL!...........u5...{.:.3.e...0[..`.......YP.....|.....................
+  bigram LL/letter (nodes) -4.888 (random trees -4.888+/-0.085, z -0.0); steps of 1 (nodes) 3.000 (random trees 2.129+/-1.429, z +0.6); ascending share (nodes) 0.475 (random trees 0.471+/-0.018, z +0.2); bigram LL (values) -5.023 (random trees -4.885+/-0.158, z -0.9); steps of 1 (values) 2.000 (random trees 1.698+/-1.384, z +0.2); ascending (values) 0.420 (random trees 0.429+/-0.018, z -0.5)
+
+=== postorder, children descending ===
+  nodes : 29 65 251 44 226 76 204 191 145 207 21 135 117 223 149 171 219 101 225 221 89 217 216 187 3 183 80 140 241 133 30 139 210 6 124 13 4 96 11 218 ...
+    runes : F-W-M-S-D-E-U-B-F-R-NG-M-U-L-R-Y-T-X-OE-E-TH-X-P-P-O-N-OE-A-N-B-U-D-W-G-H-P-R-N-J-S-L-O-P-TH-EA-U-L-E-S-G-C-IA-U-H-R-M-B-J-OE-G ...
+    a-z   : dnrssywjpzvfnptplxrnljifdbckhdejcguneslksvzuxtjspbxqqinwpazehxydhpftapohdzgygjlt
+    ascii : .A.,.L......u....e..Y.....P.......|..`................[0..3....k.].a...o..nf q..
+  bigram LL/letter (nodes) -4.977 (random trees -4.891+/-0.088, z -1.0); steps of 1 (nodes) 2.000 (random trees 2.131+/-1.455, z -0.1); ascending share (nodes) 0.463 (random trees 0.471+/-0.018, z -0.4); bigram LL (values) -5.058 (random trees -4.884+/-0.158, z -1.1); steps of 1 (values) 2.000 (random trees 1.663+/-1.370, z +0.2); ascending (values) 0.427 (random trees 0.430+/-0.019, z -0.1)
+
+=== breadth-first, children descending ===
+  nodes : 189 247 162 67 214 157 224 203 161 194 169 103 72 114 34 250 198 164 226 112 69 43 99 170 56 128 82 182 2 251 44 76 33 212 239 147 84 26 208 100 ...
+    runes : S-S-B-N-J-EO-NG-F-T-L-A-T-X-IA-C-E-A-M-D-AE-J-X-EO-AE-IA-EO-A-H-TH-M-S-E-R-N-W-TH-Y-Y-C-P-W-B-H-M-U-L-F-U-M-EO-NG-N-TH-O-OE-G-X-O-AE-O ...
+    a-z   : hngpgbqvfmnzukiqqisirrvoeyeacrsyhefrgaawnjxtkudwlenvajuvmmzycukobusmncswxfnbxvvp
+    ascii : ...C.......gHr"....pE+c.8.R...,L!...T..dA...X......}.=...Z.....B......FJK.u5./..
+  bigram LL/letter (nodes) -4.786 (random trees -4.890+/-0.082, z +1.3); steps of 1 (nodes) 1.000 (random trees 2.235+/-1.536, z -0.8); ascending share (nodes) 0.396 (random trees 0.418+/-0.017, z -1.3); bigram LL (values) -4.918 (random trees -4.879+/-0.138, z -0.3); steps of 1 (values) 1.000 (random trees 1.344+/-1.161, z -0.3); ascending (values) 0.275 (random trees 0.283+/-0.017, z -0.5)
+
+=== in-order, children descending ===
+  nodes : 29 65 251 226 44 72 76 112 204 191 33 145 207 21 135 168 117 223 149 171 53 219 58 101 225 51 221 89 217 216 140 187 80 3 183 241 139 133 30 13 ...
+    runes : F-W-M-D-S-X-E-AE-U-B-R-F-R-NG-M-D-U-L-R-Y-A-T-F-X-OE-OE-E-TH-X-P-A-P-OE-O-N-N-D-B-U-P-W-G-H-R-N-S-J-U-L-O-P-TH-EA-IA-U-E-L-S-G-C ...
+    a-z   : dnrssuyiwjhpzvfmnptpblgxrznljikfcdbhjdencguesklqsvzuxqtsjpbxniwpaexhiydhfpfstahp
+    ascii : .A..,HLp..!.....u...5.:e.3.Y....P.........|.`...............[.0.......k.S]..a.U.
+  bigram LL/letter (nodes) -4.975 (random trees -4.891+/-0.088, z -1.0); steps of 1 (nodes) 3.000 (random trees 2.018+/-1.408, z +0.7); ascending share (nodes) 0.510 (random trees 0.491+/-0.018, z +1.0); bigram LL (values) -5.006 (random trees -4.884+/-0.166, z -0.7); steps of 1 (values) 3.000 (random trees 1.931+/-1.507, z +0.7); ascending (values) 0.506 (random trees 0.483+/-0.017, z +1.3)
