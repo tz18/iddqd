@@ -1,0 +1,5 @@
+real U23 winner (LLR, P, L, shift, kind): (np.float64(16.092457096091934), 101, 44, 23, 'sum')
+claimed cell: 450 pairs, LLR +16.1; expected if exact 19.7
+shuffles (400): best LLR mean 9.2 sd 1.4 max 15.5; P(best >= 16.1) = 0.002
+  u 0-505: 219 pairs, LLR +6.4
+  u 505-1021: 231 pairs, LLR +9.7

@@ -1040,3 +1040,17 @@ z +5.13 (pieces counted separately: 58 vs 33.3, z +4.36, still first). The z is 
 on 1,000 null texts (random runes in the same word lengths; runes shuffled among words) averages z 4.0 (sd 0.4), so
 search-adjusted p = 0.011-0.017 (joined) or 0.19 (split). Both halves show the excess (z +3.9 / +3.35 joined), but that
 is expected once the total is large, so it is not a replication. Middle tier: suggestive, not established.
+
+## four_zones_check.py, four_zones_u23.py, four_zones_u23_narrow.py (results/ same names)
+Check of an outside claim: four key-reuse zones, 1,729 pairs, LLR +59.1 nats vs solved-LP prime differences. Rebuilt
+here (his script was not available): U15 651 pairs +23.1, U33B (mirror +15, pages 33-39) 504 pairs +9.5 (19.3 expected
+if exact), U54 135 pairs +11.1 (5.2 expected); each claimed shift ranks 1 of 29. U23 (pages 23-26, listed as having no
+program in the author's December report): d[u] + d[u-44] - 23, u mod 101 in [0, 44), cyclic mod 1021: 440 pairs +16.5
+(450 with the last partial frame, +16.1). Pooled +60, so the numbers reproduce.
+Price of U23: broad scan (any lag, any phase, mirrors; period 101 and window 44 granted): shuffled sections average a
+best of 18.4, so it is noise-level; and it is not the winner there. Tidy family (window = lag, phase 0, P 50-120,
+L 14-60, sum or difference): it is the winner, P 0.002 (0 of 400 shuffles). The tidy family was defined after seeing the
+cell, so: suggestive. Both halves positive (+6.4, +9.7), as expected once the total is high.
+Deconvolution: difference histograms fix only |F(k)|. With phases borrowed from solved LP, uniform noise already gives
+r = +0.58 (5-95% 0.36 to 0.77); the three known zones give +0.95. Perfect magnitudes with random phases give r = 0.
+(Phase source in the author's method unknown.) chi2(56) = 30.8 is a better fit than 99.75% of draws from a true model.

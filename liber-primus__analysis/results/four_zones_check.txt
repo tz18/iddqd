@@ -1,0 +1,10 @@
+U15 start page 30 position in page 0 end page 37
+U23 start page 38 position in page 0 end page 41
+U33B start page 48 position in page 91 end page 54
+U54 start page 69 position in page 0 end page 70
+information if the relation is exact: 0.0383 nats/pair (difference), 0.0437 (sum)
+U15: 651 pairs, LLR +23.1, expected if exact 24.9; rank of shift 1/29
+U33B: 504 pairs, LLR +9.5, expected if exact 19.3; rank of shift 1/29
+U54: 135 pairs, LLR +11.1, expected if exact 5.2; rank of shift 1/29
+three zones: 1290 pairs, LLR +43.8; claim needs 439 pairs and +15.3 nats from U23
+chi2(56) = 30.8: P(a correct model fits this well or better) = 0.0025
