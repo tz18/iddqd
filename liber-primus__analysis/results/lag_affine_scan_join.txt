@@ -1,0 +1,15 @@
+words split at line ends are joined
+unsolved text: 2928 words; best relation L=6, a=24, b=27 (= -2) : 77 hits vs 43.7, z +5.13
+   best at L=1: a=3, b=26, 411 vs 345.8, z +3.57
+   best at L=2: a=0, b=2, 298 vs 248.2, z +3.21
+   best at L=3: a=11, b=22, 202 vs 166.7, z +2.78
+   best at L=4: a=28, b=24, 151 vs 110.2, z +3.95
+   best at L=5: a=15, b=23, 104 vs 71.5, z +3.91
+   best at L=6: a=24, b=27, 77 vs 43.7, z +5.13
+   best at L=7: a=4, b=11, 39 vs 24.6, z +2.96
+   best at L=8: a=7, b=24, 23 vs 12.9, z +2.88
+check L=6, a=24, b=27 (-2): 77 of 1267 pairs
+best z of the scan on uniform random runes: mean 4.03, sd 0.38, max 5.60; P(best >= 5.13) = 0.017; P(best >= 5.0) = 0.021
+best z of the scan on runes shuffled among words: mean 4.00, sd 0.37, max 5.71; P(best >= 5.13) = 0.011; P(best >= 5.0) = 0.017
+first half: L=6 a=24 b=-2 40 vs 22.0 (z +3.91); own scan winner L=1 a=3 b=26 z +3.99
+second half: L=6 a=24 b=-2 37 vs 21.7 (z +3.35); own scan winner L=5 a=7 b=16 z +4.10

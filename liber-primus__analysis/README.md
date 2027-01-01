@@ -1032,3 +1032,11 @@ Is the base-59 tree a factorization? A factor tree has no one-child nodes (this 
 product of its children (0 here). Along edges, one label divides the other 8 (labels 0-255; random 9.3) or 13 (labels
 1-256; random 9.4, P .14); labels differ by one prime factor 5 (random 3.8, P .33). Root 189 = 3^3 * 7. Not a factor
 or divisor tree.
+
+## lag_affine_scan.py (results/lag_affine_scan.txt, lag_affine_scan_join.txt)
+Check of a reported scan: c[i] = a + b*c[i-L] (mod 29) for pairs inside words, L 1-8, a 0-28, b 1-28 (6,496
+relations). Reproduced exactly with words split at line ends joined ('join'): L=6, a=24, b=-2, 77 hits vs 43.7,
+z +5.13 (pieces counted separately: 58 vs 33.3, z +4.36, still first). The z is for one relation; the best of the scan
+on 1,000 null texts (random runes in the same word lengths; runes shuffled among words) averages z 4.0 (sd 0.4), so
+search-adjusted p = 0.011-0.017 (joined) or 0.19 (split). Both halves show the excess (z +3.9 / +3.35 joined), but that
+is expected once the total is large, so it is not a replication. Middle tier: suggestive, not established.
