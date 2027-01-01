@@ -1,0 +1,12 @@
+U15: 61 shuffles. copy best 24.1 [sum?, lag, shift, P, phase, width] [0, 28, 24, 80, 6, 30]; mirror best 13.1 [sum?, off, shift, P, centre, k] [1, 1, 26, 88, 20, 11]
+   shuffled best: copy 15.7 sd 1.3 max 20.4; mirror 13.2 sd 1.4 max 18.4
+   claimed cell 23.1: P(shuffled best of either kind >= claim) = 0.016
+U33B: 40 shuffles. copy best 15.6 [sum?, lag, shift, P, phase, width] [1, 59, 1, 84, 70, 18]; mirror best 16.1 [sum?, off, shift, P, centre, k] [1, 1, 23, 47, 11, 12]
+   shuffled best: copy 15.8 sd 1.8 max 23.2; mirror 13.5 sd 1.4 max 17.3
+   claimed cell 9.5: P(shuffled best of either kind >= claim) = 1.000
+U23: 25 shuffles. copy best 15.5 [sum?, lag, shift, P, phase, width] [0, 23, 24, 55, 8, 22]; mirror best 12.2 [sum?, off, shift, P, centre, k] [1, 1, 8, 90, 15, 31]
+   shuffled best: copy 15.1 sd 0.9 max 17.0; mirror 13.5 sd 1.1 max 15.8
+   claimed cell 16.5: P(shuffled best of either kind >= claim) = 0.077
+U54: 12 shuffles. copy best 11.8 [sum?, lag, shift, P, phase, width] [1, 10, 25, 71, 14, 52]; mirror best 11.6 [sum?, off, shift, P, centre, k] [0, 0, 12, 119, 23, 48]
+   shuffled best: copy 12.2 sd 1.2 max 14.8; mirror 11.0 sd 0.5 max 11.9
+   claimed cell 11.1: P(shuffled best of either kind >= claim) = 1.000

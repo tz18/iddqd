@@ -1054,3 +1054,12 @@ cell, so: suggestive. Both halves positive (+6.4, +9.7), as expected once the to
 Deconvolution: difference histograms fix only |F(k)|. With phases borrowed from solved LP, uniform noise already gives
 r = +0.58 (5-95% 0.36 to 0.77); the three known zones give +0.95. Perfect magnitudes with random phases give r = 0.
 (Phase source in the author's method unknown.) chi2(56) = 30.8 is a better fit than 99.75% of draws from a true model.
+
+### zones_free_scan.c / .py (results/zones_free_scan.txt) - correction to the four-zone verdict above
+Everything free at once (lag 1-60, period 30-120, any phase, width 10-60, shift, sum or difference, plus mirrors),
+real vs shuffled sections. U15: real best 24.1 and it is the report's own rule (lag 28, +24, period 80); shuffled best
+15.7 sd 1.3, max 20.4 of 61 -> p < 0.017, ~1e-4 by Gumbel extrapolation, ~1e-3 over 13 sections. SURVIVES.
+U33B (9.5), U54 (11.1): shuffled sections beat the claimed score in every run (40, 12); the real sections' own winners
+are other, equally ordinary rules. U23 (16.5): P 0.08, and not found here (the scan does not wrap around the section).
+So only U15 stands on its own; the other three are not evidence unless their rules were fixed in advance. "Rank 1 of 29
+shifts" in the entry above is not support, since the shift was chosen by the same search.
